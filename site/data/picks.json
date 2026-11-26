@@ -67,7 +67,13 @@
       "cover_prob": 0.502,
       "ou_prob": 0.512,
       "home_qb": "Matthew Stafford",
-      "away_qb": "Jordan Love"
+      "away_qb": "Jordan Love",
+      "result": {
+        "home_score": 26,
+        "away_score": 13,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "Chicago Bears",
