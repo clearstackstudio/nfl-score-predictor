@@ -1,15 +1,15 @@
 {
   "sport": "nba",
   "season": 2027,
-  "asof": "2026-11-25",
-  "updated": "2026-11-25 04:39 PST",
+  "asof": "2026-11-26",
+  "updated": "2026-11-26 04:39 PST",
   "note": "Model-internal predictive ratings: the model's Elo ratings converted to expected margin vs an average team on a neutral court at the model's fitted rate (30 Elo points per point of margin), before nightly rest/star adjustments. Not a resume ranking; moves only on game results.",
   "teams": [
     {
       "rank": 1,
       "team": "San Antonio Spurs",
       "abbr": "San Antonio Spurs",
-      "rating": 6.7,
+      "rating": 6.4,
       "prev_rank": 1
     },
     {
@@ -30,7 +30,7 @@
       "rank": 4,
       "team": "Minnesota Timberwolves",
       "abbr": "Minnesota Timberwolves",
-      "rating": 4.5,
+      "rating": 4.9,
       "prev_rank": 4
     },
     {
@@ -44,70 +44,70 @@
       "rank": 6,
       "team": "Houston Rockets",
       "abbr": "Houston Rockets",
-      "rating": 3.9,
+      "rating": 4.2,
       "prev_rank": 6
     },
     {
       "rank": 7,
       "team": "New York Knicks",
       "abbr": "New York Knicks",
-      "rating": 3.8,
+      "rating": 4.2,
       "prev_rank": 7
     },
     {
       "rank": 8,
       "team": "Portland Trail Blazers",
       "abbr": "Portland Trail Blazers",
-      "rating": 3.5,
+      "rating": 3.8,
       "prev_rank": 8
     },
     {
       "rank": 9,
-      "team": "Oklahoma City Thunder",
-      "abbr": "Oklahoma City Thunder",
-      "rating": 3.1,
-      "prev_rank": 9
-    },
-    {
-      "rank": 10,
       "team": "Atlanta Hawks",
       "abbr": "Atlanta Hawks",
       "rating": 2.8,
       "prev_rank": 10
     },
     {
+      "rank": 10,
+      "team": "Oklahoma City Thunder",
+      "abbr": "Oklahoma City Thunder",
+      "rating": 2.7,
+      "prev_rank": 9
+    },
+    {
       "rank": 11,
-      "team": "Miami Heat",
-      "abbr": "Miami Heat",
+      "team": "Philadelphia 76ers",
+      "abbr": "Philadelphia 76ers",
       "rating": 2.1,
-      "prev_rank": 12
+      "prev_rank": 14
     },
     {
       "rank": 12,
-      "team": "Phoenix Suns",
-      "abbr": "Phoenix Suns",
-      "rating": 2.0,
+      "team": "Denver Nuggets",
+      "abbr": "Denver Nuggets",
+      "rating": 1.9,
       "prev_rank": 13
     },
     {
       "rank": 13,
-      "team": "Denver Nuggets",
-      "abbr": "Denver Nuggets",
-      "rating": 1.9,
+      "team": "Miami Heat",
+      "abbr": "Miami Heat",
+      "rating": 1.8,
       "prev_rank": 11
     },
     {
       "rank": 14,
-      "team": "Philadelphia 76ers",
-      "abbr": "Philadelphia 76ers",
-      "rating": 1.8,
-      "prev_rank": 14
+      "team": "Phoenix Suns",
+      "abbr": "Phoenix Suns",
+      "rating": 1.7,
+      "prev_rank": 12
     },
     {
       "rank": 15,
       "team": "Memphis Grizzlies",
       "abbr": "Memphis Grizzlies",
-      "rating": 0.9,
+      "rating": 1.2,
       "prev_rank": 15
     },
     {
@@ -115,14 +115,14 @@
       "team": "Dallas Mavericks",
       "abbr": "Dallas Mavericks",
       "rating": 0.7,
-      "prev_rank": 17
+      "prev_rank": 16
     },
     {
       "rank": 17,
       "team": "Cleveland Cavaliers",
       "abbr": "Cleveland Cavaliers",
-      "rating": 0.6,
-      "prev_rank": 16
+      "rating": 0.3,
+      "prev_rank": 17
     },
     {
       "rank": 18,
@@ -135,7 +135,7 @@
       "rank": 19,
       "team": "Golden State Warriors",
       "abbr": "Golden State Warriors",
-      "rating": -1.4,
+      "rating": -1.2,
       "prev_rank": 19
     },
     {
@@ -147,23 +147,23 @@
     },
     {
       "rank": 21,
-      "team": "Charlotte Hornets",
-      "abbr": "Charlotte Hornets",
-      "rating": -2.5,
-      "prev_rank": 21
+      "team": "Chicago Bulls",
+      "abbr": "Chicago Bulls",
+      "rating": -2.3,
+      "prev_rank": 22
     },
     {
       "rank": 22,
-      "team": "Chicago Bulls",
-      "abbr": "Chicago Bulls",
-      "rating": -2.6,
-      "prev_rank": 22
+      "team": "Charlotte Hornets",
+      "abbr": "Charlotte Hornets",
+      "rating": -2.8,
+      "prev_rank": 21
     },
     {
       "rank": 23,
       "team": "Los Angeles Clippers",
       "abbr": "Los Angeles Clippers",
-      "rating": -3.0,
+      "rating": -3.3,
       "prev_rank": 23
     },
     {
@@ -196,24 +196,24 @@
     },
     {
       "rank": 28,
-      "team": "Milwaukee Bucks",
-      "abbr": "Milwaukee Bucks",
-      "rating": -6.4,
-      "prev_rank": 28
+      "team": "Brooklyn Nets",
+      "abbr": "Brooklyn Nets",
+      "rating": -6.7,
+      "prev_rank": 30
     },
     {
       "rank": 29,
-      "team": "Sacramento Kings",
-      "abbr": "Sacramento Kings",
-      "rating": -6.9,
-      "prev_rank": 29
+      "team": "Milwaukee Bucks",
+      "abbr": "Milwaukee Bucks",
+      "rating": -6.8,
+      "prev_rank": 28
     },
     {
       "rank": 30,
-      "team": "Brooklyn Nets",
-      "abbr": "Brooklyn Nets",
-      "rating": -7.2,
-      "prev_rank": 30
+      "team": "Sacramento Kings",
+      "abbr": "Sacramento Kings",
+      "rating": -7.1,
+      "prev_rank": 29
     }
   ]
 }

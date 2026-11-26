@@ -9480,6 +9480,177 @@
         "fair_odds": "+669",
         "book_pays": "+600"
       }
+    },
+    "2026-11-27": {
+      "date": "2026-11-27",
+      "generated": "2026-11-26 04:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Miami Heat",
+          "home": "New York Knicks",
+          "away_abbr": "Miami Heat",
+          "home_abbr": "New York Knicks",
+          "gameday": "2026-11-27",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 3.5,
+          "line_total": 223.5,
+          "our_spread": 4.5,
+          "our_total": 229.4,
+          "spread_edge": 1.0,
+          "total_edge": 5.9,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "New York Knicks -3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "New York Knicks -3.5",
+            "away": "Miami Heat +3.5"
+          },
+          "cover_prob": 0.51,
+          "ou_prob": null
+        },
+        {
+          "away": "Philadelphia 76ers",
+          "home": "Indiana Pacers",
+          "away_abbr": "Philadelphia 76ers",
+          "home_abbr": "Indiana Pacers",
+          "gameday": "2026-11-27",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -4.5,
+          "line_total": 234.5,
+          "our_spread": -3.3,
+          "our_total": 234.6,
+          "spread_edge": 1.2,
+          "total_edge": 0.1,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Indiana Pacers +4.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Indiana Pacers +4.5",
+            "away": "Philadelphia 76ers -4.5"
+          },
+          "cover_prob": 0.509,
+          "ou_prob": null
+        },
+        {
+          "away": "Atlanta Hawks",
+          "home": "Boston Celtics",
+          "away_abbr": "Atlanta Hawks",
+          "home_abbr": "Boston Celtics",
+          "gameday": "2026-11-27",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 9.5,
+          "line_total": 220.5,
+          "our_spread": 3.5,
+          "our_total": 219.4,
+          "spread_edge": -6.0,
+          "total_edge": -1.1,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Atlanta Hawks +9.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Boston Celtics -9.5",
+            "away": "Atlanta Hawks +9.5"
+          },
+          "cover_prob": 0.522,
+          "ou_prob": null
+        },
+        {
+          "away": "Denver Nuggets",
+          "home": "Utah Jazz",
+          "away_abbr": "Denver Nuggets",
+          "home_abbr": "Utah Jazz",
+          "gameday": "2026-11-27",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -9.5,
+          "line_total": 228.5,
+          "our_spread": -4.3,
+          "our_total": 234.3,
+          "spread_edge": 5.2,
+          "total_edge": 5.8,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Utah Jazz +9.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Utah Jazz +9.5",
+            "away": "Denver Nuggets -9.5"
+          },
+          "cover_prob": 0.518,
+          "ou_prob": null
+        },
+        {
+          "away": "Los Angeles Lakers",
+          "home": "San Antonio Spurs",
+          "away_abbr": "Los Angeles Lakers",
+          "home_abbr": "San Antonio Spurs",
+          "gameday": "2026-11-27",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 6.5,
+          "line_total": 226.5,
+          "our_spread": 3.7,
+          "our_total": 228.1,
+          "spread_edge": -2.8,
+          "total_edge": 1.6,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Los Angeles Lakers +6.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "San Antonio Spurs -6.5",
+            "away": "Los Angeles Lakers +6.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Atlanta Hawks @ Boston Celtics",
+            "market": "spread",
+            "label": "Atlanta Hawks +9.5",
+            "prob": 0.522
+          },
+          {
+            "game": "Denver Nuggets @ Utah Jazz",
+            "market": "spread",
+            "label": "Utah Jazz +9.5",
+            "prob": 0.518
+          },
+          {
+            "game": "Miami Heat @ New York Knicks",
+            "market": "spread",
+            "label": "New York Knicks -3.5",
+            "prob": 0.51
+          }
+        ],
+        "combined_prob": 0.138,
+        "fair_odds": "+625",
+        "book_pays": "+600"
+      }
     }
   }
 }
