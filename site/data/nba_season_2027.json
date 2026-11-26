@@ -9208,8 +9208,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Miami Heat",
@@ -9236,7 +9236,11 @@
             "away": "Miami Heat +1.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 111.0,
+            "away_score": 104.0
+          }
         },
         {
           "away": "Chicago Bulls",
@@ -9263,7 +9267,12 @@
             "away": "Chicago Bulls +3.5"
           },
           "cover_prob": 0.507,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 105.0,
+            "away_score": 107.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Cleveland Cavaliers",
@@ -9290,7 +9299,12 @@
             "away": "Cleveland Cavaliers +3"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 121.0,
+            "away_score": 102.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Minnesota Timberwolves",
@@ -9317,7 +9331,11 @@
             "away": "Minnesota Timberwolves +1.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 106.0,
+            "away_score": 113.0
+          }
         },
         {
           "away": "Brooklyn Nets",
@@ -9344,7 +9362,12 @@
             "away": "Brooklyn Nets -0.5"
           },
           "cover_prob": 0.502,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 97.0,
+            "away_score": 104.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Los Angeles Clippers",
@@ -9371,7 +9394,11 @@
             "away": "Los Angeles Clippers +6.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 115.0,
+            "away_score": 97.0
+          }
         },
         {
           "away": "Phoenix Suns",
@@ -9398,7 +9425,12 @@
             "away": "Phoenix Suns +9"
           },
           "cover_prob": 0.506,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 116.0,
+            "away_score": 104.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Sacramento Kings",
@@ -9425,7 +9457,12 @@
             "away": "Sacramento Kings +6"
           },
           "cover_prob": 0.508,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 129.0,
+            "away_score": 110.0,
+            "ats": "win"
+          }
         },
         {
           "away": "San Antonio Spurs",
@@ -9452,7 +9489,12 @@
             "away": "San Antonio Spurs -3"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 116.0,
+            "away_score": 111.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -9476,10 +9518,9 @@
             "prob": 0.506
           }
         ],
-        "combined_prob": 0.13,
-        "fair_odds": "+669",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-11-26 14:39 PST"
     },
     "2026-11-27": {
       "date": "2026-11-27",
