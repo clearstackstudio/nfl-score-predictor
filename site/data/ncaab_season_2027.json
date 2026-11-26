@@ -11865,7 +11865,7 @@
       "generated": "2026-11-25 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
+      "graded": true,
       "complete": false,
       "picks": [
         {
@@ -11893,7 +11893,13 @@
             "away": "St. Bonaventure -4.25"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 68.0,
+            "away_score": 71.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Northern Iowa",
@@ -11920,7 +11926,13 @@
             "away": "Northern Iowa +8"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 85.0,
+            "away_score": 72.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Rice",
@@ -11947,7 +11959,13 @@
             "away": "Rice +4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.502
+          "ou_prob": 0.502,
+          "result": {
+            "home_score": 74.0,
+            "away_score": 82.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Virginia",
@@ -11974,7 +11992,13 @@
             "away": "Virginia -5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 54.0,
+            "away_score": 60.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Northern Colorado",
@@ -12001,7 +12025,8 @@
             "away": "Northern Colorado -5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": null
         },
         {
           "away": "Yale",
@@ -12028,7 +12053,13 @@
             "away": "Yale +6.25"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 72.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Eastern Kentucky",
@@ -12055,7 +12086,12 @@
             "away": "Eastern Kentucky +14.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 85.0,
+            "away_score": 72.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Lindenwood",
@@ -12082,7 +12118,13 @@
             "away": "Lindenwood +10.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 69.0,
+            "away_score": 63.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Southern Utah",
@@ -12109,7 +12151,13 @@
             "away": "Southern Utah +1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 65.0,
+            "away_score": 64.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Tulane",
@@ -12136,7 +12184,12 @@
             "away": "Tulane +8.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 74.0,
+            "away_score": 47.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Abilene Christian",
@@ -12163,7 +12216,13 @@
             "away": "Abilene Christian +7.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 95.0,
+            "away_score": 101.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "LSU",
@@ -12190,7 +12249,13 @@
             "away": "LSU -4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 92.0,
+            "away_score": 94.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Arkansas-Pine Bluff",
@@ -12217,7 +12282,13 @@
             "away": "Arkansas-Pine Bluff +21.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 50.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Saint Peter's",
@@ -12244,7 +12315,12 @@
             "away": "Saint Peter's +14.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 65.0,
+            "away_score": 44.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Manhattan",
@@ -12271,7 +12347,13 @@
             "away": "Manhattan +1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 81.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Ole Miss",
@@ -12298,7 +12380,13 @@
             "away": "Ole Miss +5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 84.0,
+            "away_score": 73.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Texas A&M",
@@ -12325,7 +12413,13 @@
             "away": "Texas A&M -5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 88.0,
+            "away_score": 83.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Akron",
@@ -12352,7 +12446,13 @@
             "away": "Akron -6.25"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 76.0,
+            "away_score": 66.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Jackson State",
@@ -12379,7 +12479,13 @@
             "away": "Jackson State +34.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 93.0,
+            "away_score": 58.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "SE Louisiana",
@@ -12406,7 +12512,13 @@
             "away": "SE Louisiana -0.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 72.0,
+            "away_score": 73.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Arkansas State",
@@ -12433,7 +12545,8 @@
             "away": "Arkansas State +1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": null
         },
         {
           "away": "Georgia State",
@@ -12460,7 +12573,13 @@
             "away": "Georgia State -3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 77.0,
+            "away_score": 72.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Grambling",
@@ -12487,7 +12606,11 @@
             "away": "Grambling +3.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 80.0,
+            "away_score": 81.0
+          }
         },
         {
           "away": "Princeton",
@@ -12514,7 +12637,13 @@
             "away": "Princeton +3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 72.0,
+            "away_score": 79.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "South Carolina",
@@ -12541,7 +12670,12 @@
             "away": "South Carolina +10.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 69.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Alcorn State",
@@ -12568,7 +12702,13 @@
             "away": "Alcorn State +23.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 97.0,
+            "away_score": 70.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Holy Cross",
@@ -12595,7 +12735,12 @@
             "away": "Holy Cross +11.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 65.0,
+            "away_score": 67.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Memphis",
@@ -12622,7 +12767,13 @@
             "away": "Memphis -4"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 83.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Southern",
@@ -12649,7 +12800,13 @@
             "away": "Southern +35.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 101.0,
+            "away_score": 72.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Portland State",
@@ -12676,7 +12833,13 @@
             "away": "Portland State +2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 65.0,
+            "away_score": 72.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "BYU",
@@ -12703,7 +12866,13 @@
             "away": "BYU -3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 82.0,
+            "away_score": 85.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "UAlbany",
@@ -12730,7 +12899,8 @@
             "away": "UAlbany +26.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": null
         },
         {
           "away": "Bethune-Cookman",
@@ -12757,7 +12927,13 @@
             "away": "Bethune-Cookman +11.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 79.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Cal State Northridge",
@@ -12784,7 +12960,12 @@
             "away": "Cal State Northridge -2.5"
           },
           "cover_prob": null,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 67.0,
+            "away_score": 89.0,
+            "ou": "loss"
+          }
         },
         {
           "away": "Bellarmine",
@@ -12811,7 +12992,12 @@
             "away": "Bellarmine +6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 52.0,
+            "away_score": 66.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Duke",
@@ -12838,7 +13024,13 @@
             "away": "Duke +2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 63.0,
+            "away_score": 77.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Longwood",
@@ -12865,7 +13057,13 @@
             "away": "Longwood +15.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 93.0,
+            "away_score": 58.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Norfolk State",
@@ -12892,7 +13090,13 @@
             "away": "Norfolk State +28.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 80.0,
+            "away_score": 49.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Northeastern",
@@ -12919,7 +13123,13 @@
             "away": "Northeastern +20"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 91.0,
+            "away_score": 54.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Northern Illinois",
@@ -12946,7 +13156,13 @@
             "away": "Northern Illinois -3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 65.0,
+            "away_score": 68.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Utah State",
@@ -12973,7 +13189,12 @@
             "away": "Utah State -4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 59.0,
+            "away_score": 93.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "South Carolina Upstate",
@@ -13000,7 +13221,13 @@
             "away": "South Carolina Upstate +3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 72.0,
+            "away_score": 54.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "St. Thomas-Minnesota",
@@ -13027,7 +13254,13 @@
             "away": "St. Thomas-Minnesota +6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 77.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Wake Forest",
@@ -13054,7 +13287,13 @@
             "away": "Wake Forest +4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 78.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Cal State Bakersfield",
@@ -13081,7 +13320,13 @@
             "away": "Cal State Bakersfield +10.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 68.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Omaha",
@@ -13108,7 +13353,12 @@
             "away": "Omaha +6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 80.0,
+            "away_score": 78.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Eastern Washington",
@@ -13135,7 +13385,13 @@
             "away": "Eastern Washington +7.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 81.0,
+            "away_score": 72.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Mississippi Valley State",
@@ -13162,7 +13418,8 @@
             "away": "Mississippi Valley State +36.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": null
         },
         {
           "away": "Washington",
@@ -13189,7 +13446,13 @@
             "away": "Washington +3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 80.0,
+            "away_score": 78.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Jacksonville State",
@@ -13216,7 +13479,13 @@
             "away": "Jacksonville State +5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 76.0,
+            "away_score": 83.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Incarnate Word",
@@ -13243,7 +13512,13 @@
             "away": "Incarnate Word +16.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 83.0,
+            "away_score": 81.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Clemson",
@@ -13270,7 +13545,13 @@
             "away": "Clemson -2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 77.0,
+            "away_score": 75.0,
+            "ats": "win",
+            "ou": "win"
+          }
         }
       ],
       "parlay": {
@@ -13294,10 +13575,9 @@
             "prob": 0.509
           }
         ],
-        "combined_prob": 0.132,
-        "fair_odds": "+658",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-11-26 06:40 PST"
     }
   }
 }
