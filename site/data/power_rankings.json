@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "week": 12,
-  "updated": "2026-11-25 02:41 PST",
+  "updated": "2026-11-26 17:41 PST",
   "note": "Model-internal predictive ratings: expected margin vs an average team on a neutral field, before weekly QB/weather adjustments. Not a resume ranking; moves only on game results.",
   "teams": [
     {
@@ -15,64 +15,64 @@
       "rank": 2,
       "team": "Jacksonville Jaguars",
       "abbr": "JAX",
-      "rating": 10.3,
+      "rating": 10.4,
       "prev_rank": 1
     },
     {
       "rank": 3,
       "team": "San Francisco 49ers",
       "abbr": "SF",
-      "rating": 8.9,
+      "rating": 9.0,
       "prev_rank": 5
     },
     {
       "rank": 4,
       "team": "Los Angeles Rams",
       "abbr": "LA",
-      "rating": 8.1,
+      "rating": 8.0,
       "prev_rank": 3
     },
     {
       "rank": 5,
       "team": "Seattle Seahawks",
       "abbr": "SEA",
-      "rating": 7.4,
+      "rating": 7.6,
       "prev_rank": 4
     },
     {
       "rank": 6,
-      "team": "Detroit Lions",
-      "abbr": "DET",
-      "rating": 4.9,
-      "prev_rank": 7
+      "team": "Cincinnati Bengals",
+      "abbr": "CIN",
+      "rating": 4.7,
+      "prev_rank": 6
     },
     {
       "rank": 7,
-      "team": "Cincinnati Bengals",
-      "abbr": "CIN",
-      "rating": 4.6,
-      "prev_rank": 6
+      "team": "Detroit Lions",
+      "abbr": "DET",
+      "rating": 4.5,
+      "prev_rank": 7
     },
     {
       "rank": 8,
       "team": "Houston Texans",
       "abbr": "HOU",
-      "rating": 4.1,
+      "rating": 4.2,
       "prev_rank": 10
     },
     {
       "rank": 9,
-      "team": "Kansas City Chiefs",
-      "abbr": "KC",
-      "rating": 3.5,
-      "prev_rank": 12
+      "team": "Chicago Bears",
+      "abbr": "CHI",
+      "rating": 4.1,
+      "prev_rank": 9
     },
     {
       "rank": 10,
-      "team": "Chicago Bears",
-      "abbr": "CHI",
-      "rating": 3.3,
-      "prev_rank": 9
+      "team": "Kansas City Chiefs",
+      "abbr": "KC",
+      "rating": 3.6,
+      "prev_rank": 12
     },
     {
       "rank": 11,
@@ -83,17 +83,17 @@
     },
     {
       "rank": 12,
-      "team": "Minnesota Vikings",
-      "abbr": "MIN",
-      "rating": 1.8,
-      "prev_rank": 8
+      "team": "New England Patriots",
+      "abbr": "NE",
+      "rating": 1.6,
+      "prev_rank": 14
     },
     {
       "rank": 13,
-      "team": "New England Patriots",
-      "abbr": "NE",
-      "rating": 1.7,
-      "prev_rank": 14
+      "team": "Minnesota Vikings",
+      "abbr": "MIN",
+      "rating": 1.6,
+      "prev_rank": 8
     },
     {
       "rank": 14,
@@ -106,14 +106,14 @@
       "rank": 15,
       "team": "New York Giants",
       "abbr": "NYG",
-      "rating": -0.3,
+      "rating": -0.2,
       "prev_rank": 18
     },
     {
       "rank": 16,
       "team": "Baltimore Ravens",
       "abbr": "BAL",
-      "rating": -0.5,
+      "rating": -0.4,
       "prev_rank": 17
     },
     {
@@ -134,63 +134,63 @@
       "rank": 19,
       "team": "New Orleans Saints",
       "abbr": "NO",
-      "rating": -2.0,
+      "rating": -1.9,
       "prev_rank": 19
     },
     {
       "rank": 20,
       "team": "Atlanta Falcons",
       "abbr": "ATL",
-      "rating": -2.0,
+      "rating": -1.9,
       "prev_rank": 20
     },
     {
       "rank": 21,
       "team": "Pittsburgh Steelers",
       "abbr": "PIT",
-      "rating": -2.3,
+      "rating": -2.2,
       "prev_rank": 21
     },
     {
       "rank": 22,
       "team": "Cleveland Browns",
       "abbr": "CLE",
-      "rating": -2.5,
+      "rating": -2.4,
       "prev_rank": 22
     },
     {
       "rank": 23,
       "team": "Dallas Cowboys",
       "abbr": "DAL",
-      "rating": -2.6,
+      "rating": -2.5,
       "prev_rank": 23
     },
     {
       "rank": 24,
       "team": "Washington Commanders",
       "abbr": "WAS",
-      "rating": -2.9,
+      "rating": -2.8,
       "prev_rank": 25
     },
     {
       "rank": 25,
       "team": "Philadelphia Eagles",
       "abbr": "PHI",
-      "rating": -4.8,
+      "rating": -4.7,
       "prev_rank": 27
     },
     {
       "rank": 26,
       "team": "Los Angeles Chargers",
       "abbr": "LAC",
-      "rating": -5.2,
+      "rating": -5.1,
       "prev_rank": 26
     },
     {
       "rank": 27,
       "team": "Indianapolis Colts",
       "abbr": "IND",
-      "rating": -5.7,
+      "rating": -5.6,
       "prev_rank": 24
     },
     {
@@ -204,28 +204,28 @@
       "rank": 29,
       "team": "Arizona Cardinals",
       "abbr": "ARI",
-      "rating": -6.9,
+      "rating": -7.0,
       "prev_rank": 29
     },
     {
       "rank": 30,
       "team": "Miami Dolphins",
       "abbr": "MIA",
-      "rating": -7.3,
+      "rating": -7.2,
       "prev_rank": 28
     },
     {
       "rank": 31,
       "team": "Tennessee Titans",
       "abbr": "TEN",
-      "rating": -8.4,
+      "rating": -8.2,
       "prev_rank": 30
     },
     {
       "rank": 32,
       "team": "New York Jets",
       "abbr": "NYJ",
-      "rating": -8.9,
+      "rating": -8.8,
       "prev_rank": 32
     }
   ]
