@@ -105,7 +105,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.514,
       "home_qb": "Jared Goff",
-      "away_qb": "Caleb Williams"
+      "away_qb": "Caleb Williams",
+      "result": {
+        "home_score": 35,
+        "away_score": 39,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Philadelphia Eagles",
@@ -137,7 +143,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.525,
       "home_qb": "Dak Prescott",
-      "away_qb": "Joe Milton III"
+      "away_qb": "Joe Milton III",
+      "result": {
+        "home_score": 38,
+        "away_score": 39,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Kansas City Chiefs",
