@@ -32,7 +32,12 @@
         "away": "TCU +13.75"
       },
       "cover_prob": 0.507,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 48,
+        "away_score": 27,
+        "ats": "loss"
+      }
     },
     {
       "away": "Mississippi State",
