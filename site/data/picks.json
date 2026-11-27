@@ -34,7 +34,7 @@
     "fair_odds": "+594",
     "book_pays": "+600",
     "calibration": "empirical-2026-10-09",
-    "result": null
+    "result": "win"
   },
   "picks": [
     {
@@ -109,8 +109,7 @@
       "result": {
         "home_score": 35,
         "away_score": 39,
-        "ats": "loss",
-        "ou": "loss"
+        "ou": "win"
       }
     },
     {
@@ -181,7 +180,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.514,
       "home_qb": "Josh Allen",
-      "away_qb": "Patrick Mahomes"
+      "away_qb": "Patrick Mahomes",
+      "result": {
+        "home_score": 13,
+        "away_score": 10,
+        "ats": "push",
+        "ou": "win"
+      }
     },
     {
       "away": "Denver Broncos",
