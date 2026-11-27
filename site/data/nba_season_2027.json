@@ -9528,7 +9528,7 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
+      "graded": true,
       "complete": false,
       "picks": [
         {
@@ -9556,7 +9556,8 @@
             "away": "Miami Heat +3.5"
           },
           "cover_prob": 0.51,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Philadelphia 76ers",
@@ -9583,7 +9584,8 @@
             "away": "Philadelphia 76ers -4.5"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Atlanta Hawks",
@@ -9610,7 +9612,8 @@
             "away": "Atlanta Hawks +9.5"
           },
           "cover_prob": 0.522,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Denver Nuggets",
@@ -9637,7 +9640,8 @@
             "away": "Denver Nuggets -9.5"
           },
           "cover_prob": 0.518,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Los Angeles Lakers",
@@ -9664,7 +9668,8 @@
             "away": "Los Angeles Lakers +6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         }
       ],
       "parlay": {
@@ -9688,10 +9693,9 @@
             "prob": 0.51
           }
         ],
-        "combined_prob": 0.138,
-        "fair_odds": "+625",
-        "book_pays": "+600"
-      }
+        "result": null
+      },
+      "graded_at": "2026-11-27 07:40 PST"
     }
   }
 }
