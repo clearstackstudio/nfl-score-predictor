@@ -9529,7 +9529,7 @@
       "warming_up": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Miami Heat",
@@ -9557,7 +9557,11 @@
           },
           "cover_prob": 0.51,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 105.0,
+            "away_score": 108.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Philadelphia 76ers",
@@ -9585,7 +9589,11 @@
           },
           "cover_prob": 0.509,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 87.0,
+            "away_score": 111.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Atlanta Hawks",
@@ -9613,7 +9621,11 @@
           },
           "cover_prob": 0.522,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 86.0,
+            "away_score": 87.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Denver Nuggets",
@@ -9641,7 +9653,11 @@
           },
           "cover_prob": 0.518,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 107.0,
+            "away_score": 120.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Los Angeles Lakers",
@@ -9669,7 +9685,11 @@
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 99.0,
+            "away_score": 96.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -9693,9 +9713,9 @@
             "prob": 0.51
           }
         ],
-        "result": null
+        "result": "loss"
       },
-      "graded_at": "2026-11-27 07:40 PST"
+      "graded_at": "2026-11-28 14:39 PST"
     }
   }
 }
