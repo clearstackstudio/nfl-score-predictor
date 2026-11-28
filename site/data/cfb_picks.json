@@ -65,7 +65,11 @@
         "away": "Mississippi State +17.5"
       },
       "cover_prob": null,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 41,
+        "away_score": 17
+      }
     },
     {
       "away": "Toledo",
@@ -93,7 +97,13 @@
         "away": "Toledo -3"
       },
       "cover_prob": 0.5,
-      "ou_prob": 0.5
+      "ou_prob": 0.5,
+      "result": {
+        "home_score": 31,
+        "away_score": 34,
+        "ats": "push",
+        "ou": "win"
+      }
     },
     {
       "away": "Tulsa",
@@ -121,7 +131,12 @@
         "away": "Tulsa -1.25"
       },
       "cover_prob": 0.501,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 28,
+        "away_score": 22,
+        "ats": "loss"
+      }
     },
     {
       "away": "Nebraska",
@@ -149,7 +164,13 @@
         "away": "Nebraska +3.75"
       },
       "cover_prob": 0.508,
-      "ou_prob": 0.519
+      "ou_prob": 0.519,
+      "result": {
+        "home_score": 31,
+        "away_score": 7,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Buffalo",
@@ -177,7 +198,13 @@
         "away": "Buffalo -7.5"
       },
       "cover_prob": 0.501,
-      "ou_prob": 0.517
+      "ou_prob": 0.517,
+      "result": {
+        "home_score": 9,
+        "away_score": 17,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "App State",
@@ -205,7 +232,13 @@
         "away": "App State +3.25"
       },
       "cover_prob": 0.502,
-      "ou_prob": 0.503
+      "ou_prob": 0.503,
+      "result": {
+        "home_score": 20,
+        "away_score": 13,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Florida",
@@ -233,7 +266,13 @@
         "away": "Florida -6.5"
       },
       "cover_prob": 0.5,
-      "ou_prob": 0.502
+      "ou_prob": 0.502,
+      "result": {
+        "home_score": 10,
+        "away_score": 26,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Temple",
@@ -261,7 +300,13 @@
         "away": "Temple +18.5"
       },
       "cover_prob": 0.5,
-      "ou_prob": 0.518
+      "ou_prob": 0.518,
+      "result": {
+        "home_score": 31,
+        "away_score": 35,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "North Dakota State",
@@ -289,7 +334,12 @@
         "away": "North Dakota State -8"
       },
       "cover_prob": 0.504,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 31,
+        "away_score": 38,
+        "ats": "loss"
+      }
     },
     {
       "away": "Air Force",
@@ -317,7 +367,13 @@
         "away": "Air Force +6.5"
       },
       "cover_prob": 0.503,
-      "ou_prob": 0.516
+      "ou_prob": 0.516,
+      "result": {
+        "home_score": 42,
+        "away_score": 19,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Minnesota",
@@ -345,7 +401,13 @@
         "away": "Minnesota +8.75"
       },
       "cover_prob": 0.5,
-      "ou_prob": 0.52
+      "ou_prob": 0.52,
+      "result": {
+        "home_score": 28,
+        "away_score": 5,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Texas",
@@ -373,7 +435,13 @@
         "away": "Texas -11"
       },
       "cover_prob": 0.508,
-      "ou_prob": 0.502
+      "ou_prob": 0.502,
+      "result": {
+        "home_score": 6,
+        "away_score": 16,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "West Virginia",
@@ -401,7 +469,13 @@
         "away": "West Virginia +26.25"
       },
       "cover_prob": 0.5,
-      "ou_prob": 0.5
+      "ou_prob": 0.5,
+      "result": {
+        "home_score": 52,
+        "away_score": 28,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "NC State",
