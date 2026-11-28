@@ -34,7 +34,7 @@
     "fair_odds": "+594",
     "book_pays": "+600",
     "calibration": "empirical-2026-10-09",
-    "result": "win"
+    "result": null
   },
   "picks": [
     {
@@ -184,8 +184,7 @@
       "result": {
         "home_score": 13,
         "away_score": 10,
-        "ats": "push",
-        "ou": "win"
+        "ats": "push"
       }
     },
     {
@@ -218,7 +217,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Mason Rudolph",
-      "away_qb": "Bo Nix"
+      "away_qb": "Bo Nix",
+      "result": {
+        "home_score": 27,
+        "away_score": 5,
+        "ats": "loss"
+      }
     },
     {
       "away": "New Orleans Saints",
