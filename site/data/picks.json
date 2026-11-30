@@ -254,7 +254,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.51,
       "home_qb": "Joe Burrow",
-      "away_qb": "Tyler Shough"
+      "away_qb": "Tyler Shough",
+      "result": {
+        "home_score": 19,
+        "away_score": 9,
+        "ats": "push",
+        "ou": "loss"
+      }
     },
     {
       "away": "Baltimore Ravens",
@@ -286,7 +292,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.5,
       "home_qb": "C.J. Stroud",
-      "away_qb": "Jacoby Brissett"
+      "away_qb": "Jacoby Brissett",
+      "result": {
+        "home_score": 26,
+        "away_score": 23,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "New York Giants",
@@ -318,7 +330,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Anthony Richardson",
-      "away_qb": "J.J. McCarthy"
+      "away_qb": "J.J. McCarthy",
+      "result": {
+        "home_score": 30,
+        "away_score": 34,
+        "ats": "win"
+      }
     },
     {
       "away": "Tennessee Titans",
@@ -350,7 +367,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Trevor Lawrence",
-      "away_qb": "Cam Ward"
+      "away_qb": "Cam Ward",
+      "result": {
+        "home_score": 37,
+        "away_score": 20,
+        "ats": "win"
+      }
     },
     {
       "away": "New York Jets",
@@ -382,7 +404,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Kyle McCord",
-      "away_qb": "Geno Smith"
+      "away_qb": "Geno Smith",
+      "result": {
+        "home_score": 12,
+        "away_score": 23,
+        "ats": "loss"
+      }
     },
     {
       "away": "Atlanta Falcons",
@@ -414,7 +441,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Kirk Cousins",
-      "away_qb": "Michael Penix Jr."
+      "away_qb": "Michael Penix Jr.",
+      "result": {
+        "home_score": 28,
+        "away_score": 14,
+        "ats": "loss"
+      }
     },
     {
       "away": "New England Patriots",
@@ -446,7 +478,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.521,
       "home_qb": "DJ Uiagalelei",
-      "away_qb": "Tommy DeVito"
+      "away_qb": "Tommy DeVito",
+      "result": {
+        "home_score": 10,
+        "away_score": 35,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Washington Commanders",
@@ -478,7 +516,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Josh Johnson",
-      "away_qb": "Jayden Daniels"
+      "away_qb": "Jayden Daniels",
+      "result": {
+        "home_score": 17,
+        "away_score": 27,
+        "ats": "win"
+      }
     },
     {
       "away": "Seattle Seahawks",
@@ -510,7 +553,11 @@
       "cover_prob": null,
       "ou_prob": null,
       "home_qb": "Mac Jones",
-      "away_qb": "Sam Darnold"
+      "away_qb": "Sam Darnold",
+      "result": {
+        "home_score": 20,
+        "away_score": 17
+      }
     },
     {
       "away": "Las Vegas Raiders",
@@ -542,7 +589,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Deshaun Watson",
-      "away_qb": "Fernando Mendoza"
+      "away_qb": "Fernando Mendoza",
+      "result": {
+        "home_score": 13,
+        "away_score": 16,
+        "ats": "loss"
+      }
     },
     {
       "away": "Carolina Panthers",
