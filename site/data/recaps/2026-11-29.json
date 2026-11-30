@@ -1,0 +1,177 @@
+{
+  "id": "2026-11-29",
+  "title": "Weekly recap \u2014 Nov 29, 2026",
+  "period_label": "NFL Week 11 \u00b7 CFB Week 12 \u00b7 NBA 2026-11-27 \u00b7 NCAAB 2026-11-26",
+  "published": "2026-11-29",
+  "covers": [
+    {
+      "sport": "nfl",
+      "period": "11"
+    },
+    {
+      "sport": "cfb",
+      "period": "12"
+    },
+    {
+      "sport": "nba",
+      "period": "2026-11-27"
+    },
+    {
+      "sport": "ncaab",
+      "period": "2026-11-26"
+    }
+  ],
+  "overall": {
+    "ats": [
+      51,
+      43,
+      1
+    ],
+    "ou": [
+      34,
+      29,
+      0
+    ]
+  },
+  "sports": [
+    {
+      "sport": "nfl",
+      "label": "NFL",
+      "period": "Week 11",
+      "ats": [
+        6,
+        6,
+        0
+      ],
+      "ou": [
+        6,
+        5,
+        0
+      ],
+      "n_picks": 13
+    },
+    {
+      "sport": "cfb",
+      "label": "CFB",
+      "period": "Week 12",
+      "ats": [
+        32,
+        25,
+        1
+      ],
+      "ou": [
+        18,
+        18,
+        0
+      ],
+      "n_picks": 61
+    },
+    {
+      "sport": "nba",
+      "label": "NBA",
+      "period": "2026-11-27",
+      "ats": [
+        2,
+        3,
+        0
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ],
+      "n_picks": 5
+    },
+    {
+      "sport": "ncaab",
+      "label": "NCAAB",
+      "period": "2026-11-26",
+      "ats": [
+        11,
+        9,
+        0
+      ],
+      "ou": [
+        10,
+        6,
+        0
+      ],
+      "n_picks": 21
+    }
+  ],
+  "best_call": {
+    "label": "Notre Dame -20.5",
+    "kind": "spread",
+    "edge": 22.9,
+    "prob": 0.5,
+    "game": "SMU at Notre Dame",
+    "score": "3\u201324",
+    "sport": "CFB",
+    "period": "Week 12"
+  },
+  "worst_miss": {
+    "label": "Under 66.5",
+    "kind": "total",
+    "edge": -8.0,
+    "prob": 0.527,
+    "game": "South Alabama at Southern Miss",
+    "score": "40\u201335",
+    "sport": "CFB",
+    "period": "Week 12"
+  },
+  "observation": "About what you'd expect from a coin-flip operation: 85-72. Totals detail: NFL totals 6-5; CFB totals 18-18; NCAAB totals 10-6.",
+  "season_to_date": {
+    "nfl": {
+      "label": "NFL",
+      "ats": [
+        49,
+        59,
+        14
+      ],
+      "ou": [
+        36,
+        34,
+        4
+      ]
+    },
+    "cfb": {
+      "label": "CFB",
+      "ats": [
+        214,
+        198,
+        12
+      ],
+      "ou": [
+        136,
+        152,
+        7
+      ]
+    },
+    "nba": {
+      "label": "NBA",
+      "ats": [
+        114,
+        118,
+        0
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ncaab": {
+      "label": "NCAAB",
+      "ats": [
+        184,
+        171,
+        38
+      ],
+      "ou": [
+        128,
+        129,
+        28
+      ]
+    }
+  }
+}
