@@ -12569,7 +12569,7 @@
     },
     "13": {
       "generated": "2026-11-26 17:43 PST",
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "TCU",
@@ -14676,7 +14676,13 @@
             "away": "Arizona State +7.75"
           },
           "cover_prob": 0.513,
-          "ou_prob": 0.527
+          "ou_prob": 0.527,
+          "result": {
+            "home_score": 42,
+            "away_score": 21,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Texas State",
@@ -14704,7 +14710,13 @@
             "away": "Texas State -7"
           },
           "cover_prob": 0.514,
-          "ou_prob": 0.524
+          "ou_prob": 0.524,
+          "result": {
+            "home_score": 37,
+            "away_score": 31,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Baylor",
@@ -14732,7 +14744,13 @@
             "away": "Baylor +4.5"
           },
           "cover_prob": 0.511,
-          "ou_prob": 0.51
+          "ou_prob": 0.51,
+          "result": {
+            "home_score": 30,
+            "away_score": 27,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Oregon State",
@@ -14760,7 +14778,12 @@
             "away": "Oregon State +3"
           },
           "cover_prob": null,
-          "ou_prob": 0.514
+          "ou_prob": 0.514,
+          "result": {
+            "home_score": 10,
+            "away_score": 38,
+            "ou": "win"
+          }
         },
         {
           "away": "Sacramento State",
@@ -14788,7 +14811,13 @@
             "away": "Sacramento State +13.5"
           },
           "cover_prob": 0.512,
-          "ou_prob": 0.515
+          "ou_prob": 0.515,
+          "result": {
+            "home_score": 16,
+            "away_score": 13,
+            "ats": "win",
+            "ou": "loss"
+          }
         }
       ],
       "parlay": null
