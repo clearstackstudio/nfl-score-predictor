@@ -9723,7 +9723,7 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
+      "graded": true,
       "complete": false,
       "picks": [
         {
@@ -9751,7 +9751,8 @@
             "away": "Indiana Pacers +3.5"
           },
           "cover_prob": 0.523,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Memphis Grizzlies",
@@ -9778,7 +9779,8 @@
             "away": "Memphis Grizzlies +5.5"
           },
           "cover_prob": 0.504,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Atlanta Hawks",
@@ -9805,7 +9807,8 @@
             "away": "Atlanta Hawks +1.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "New York Knicks",
@@ -9832,7 +9835,8 @@
             "away": "New York Knicks -7.75"
           },
           "cover_prob": 0.523,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Toronto Raptors",
@@ -9859,7 +9863,8 @@
             "away": "Toronto Raptors +6.25"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Los Angeles Clippers",
@@ -9886,7 +9891,8 @@
             "away": "Los Angeles Clippers +6.5"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Utah Jazz",
@@ -9913,7 +9919,8 @@
             "away": "Utah Jazz +4.25"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Minnesota Timberwolves",
@@ -9940,7 +9947,8 @@
             "away": "Minnesota Timberwolves +3"
           },
           "cover_prob": 0.507,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         }
       ],
       "parlay": {
@@ -9964,10 +9972,9 @@
             "prob": 0.509
           }
         ],
-        "combined_prob": 0.139,
-        "fair_odds": "+619",
-        "book_pays": "+600"
-      }
+        "result": null
+      },
+      "graded_at": "2026-12-01 07:40 PST"
     }
   }
 }
