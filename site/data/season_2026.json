@@ -4533,7 +4533,7 @@
     },
     "12": {
       "generated": "2026-11-27 16:40 PST",
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Green Bay Packers",
@@ -5124,7 +5124,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.51,
           "home_qb": "Baker Mayfield",
-          "away_qb": "Bryce Young"
+          "away_qb": "Bryce Young",
+          "result": {
+            "home_score": 20,
+            "away_score": 38,
+            "ats": "loss",
+            "ou": "win"
+          }
         }
       ],
       "parlay": {
