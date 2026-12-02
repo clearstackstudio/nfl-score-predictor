@@ -9724,7 +9724,7 @@
       "warming_up": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Indiana Pacers",
@@ -9752,7 +9752,11 @@
           },
           "cover_prob": 0.523,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 107.0,
+            "away_score": 124.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Memphis Grizzlies",
@@ -9780,7 +9784,11 @@
           },
           "cover_prob": 0.504,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 103.0,
+            "away_score": 97.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Atlanta Hawks",
@@ -9808,7 +9816,10 @@
           },
           "cover_prob": null,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 105.0,
+            "away_score": 100.0
+          }
         },
         {
           "away": "New York Knicks",
@@ -9836,7 +9847,11 @@
           },
           "cover_prob": 0.523,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 123.0,
+            "away_score": 117.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Toronto Raptors",
@@ -9864,7 +9879,11 @@
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 119.0,
+            "away_score": 114.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Los Angeles Clippers",
@@ -9892,7 +9911,11 @@
           },
           "cover_prob": 0.509,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 94.0,
+            "away_score": 104.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Utah Jazz",
@@ -9920,7 +9943,11 @@
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 110.0,
+            "away_score": 114.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Minnesota Timberwolves",
@@ -9948,7 +9975,11 @@
           },
           "cover_prob": 0.507,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 104.0,
+            "away_score": 113.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -9972,9 +10003,9 @@
             "prob": 0.509
           }
         ],
-        "result": null
+        "result": "loss"
       },
-      "graded_at": "2026-12-01 07:40 PST"
+      "graded_at": "2026-12-02 14:39 PST"
     },
     "2026-12-02": {
       "date": "2026-12-02",
