@@ -10356,7 +10356,7 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
+      "graded": true,
       "complete": false,
       "picks": [
         {
@@ -10384,7 +10384,8 @@
             "away": "Washington Wizards +10.5"
           },
           "cover_prob": 0.516,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Cleveland Cavaliers",
@@ -10411,7 +10412,8 @@
             "away": "Cleveland Cavaliers -3.5"
           },
           "cover_prob": 0.514,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Utah Jazz",
@@ -10438,7 +10440,8 @@
             "away": "Utah Jazz +10.5"
           },
           "cover_prob": 0.506,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         }
       ],
       "parlay": {
@@ -10462,10 +10465,9 @@
             "prob": 0.506
           }
         ],
-        "combined_prob": 0.134,
-        "fair_odds": "+646",
-        "book_pays": "+600"
-      }
+        "result": null
+      },
+      "graded_at": "2026-12-03 07:40 PST"
     }
   }
 }
