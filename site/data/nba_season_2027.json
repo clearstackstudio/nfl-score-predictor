@@ -10349,6 +10349,123 @@
         "result": null
       },
       "graded_at": "2026-12-02 07:40 PST"
+    },
+    "2026-12-03": {
+      "date": "2026-12-03",
+      "generated": "2026-12-03 05:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Washington Wizards",
+          "home": "Miami Heat",
+          "away_abbr": "Washington Wizards",
+          "home_abbr": "Miami Heat",
+          "gameday": "2026-12-03",
+          "weekday": "Thursday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 10.5,
+          "line_total": 230.5,
+          "our_spread": 5.5,
+          "our_total": 239.4,
+          "spread_edge": -5.0,
+          "total_edge": 8.9,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Washington Wizards +10.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Miami Heat -10.5",
+            "away": "Washington Wizards +10.5"
+          },
+          "cover_prob": 0.516,
+          "ou_prob": null
+        },
+        {
+          "away": "Cleveland Cavaliers",
+          "home": "Chicago Bulls",
+          "away_abbr": "Cleveland Cavaliers",
+          "home_abbr": "Chicago Bulls",
+          "gameday": "2026-12-03",
+          "weekday": "Thursday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -3.5,
+          "line_total": 237.5,
+          "our_spread": 1.4,
+          "our_total": 246.0,
+          "spread_edge": 4.9,
+          "total_edge": 8.5,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Chicago Bulls +3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Chicago Bulls +3.5",
+            "away": "Cleveland Cavaliers -3.5"
+          },
+          "cover_prob": 0.514,
+          "ou_prob": null
+        },
+        {
+          "away": "Utah Jazz",
+          "home": "Portland Trail Blazers",
+          "away_abbr": "Utah Jazz",
+          "home_abbr": "Portland Trail Blazers",
+          "gameday": "2026-12-03",
+          "weekday": "Thursday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 10.5,
+          "line_total": 224.5,
+          "our_spread": 12.0,
+          "our_total": 224.8,
+          "spread_edge": 1.5,
+          "total_edge": 0.3,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Portland Trail Blazers -10.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Portland Trail Blazers -10.5",
+            "away": "Utah Jazz +10.5"
+          },
+          "cover_prob": 0.506,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Washington Wizards @ Miami Heat",
+            "market": "spread",
+            "label": "Washington Wizards +10.5",
+            "prob": 0.516
+          },
+          {
+            "game": "Cleveland Cavaliers @ Chicago Bulls",
+            "market": "spread",
+            "label": "Chicago Bulls +3.5",
+            "prob": 0.514
+          },
+          {
+            "game": "Utah Jazz @ Portland Trail Blazers",
+            "market": "spread",
+            "label": "Portland Trail Blazers -10.5",
+            "prob": 0.506
+          }
+        ],
+        "combined_prob": 0.134,
+        "fair_odds": "+646",
+        "book_pays": "+600"
+      }
     }
   }
 }
