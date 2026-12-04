@@ -1,8 +1,8 @@
 {
   "sport": "nba",
   "season": 2027,
-  "asof": "2026-12-03",
-  "updated": "2026-12-03 05:39 PST",
+  "asof": "2026-12-04",
+  "updated": "2026-12-04 05:39 PST",
   "note": "Model-internal predictive ratings: the model's Elo ratings converted to expected margin vs an average team on a neutral court at the model's fitted rate (30 Elo points per point of margin), before nightly rest/star adjustments. Not a resume ranking; moves only on game results.",
   "teams": [
     {
@@ -17,14 +17,14 @@
       "team": "Detroit Pistons",
       "abbr": "Detroit Pistons",
       "rating": 5.3,
-      "prev_rank": 3
+      "prev_rank": 2
     },
     {
       "rank": 3,
       "team": "Boston Celtics",
       "abbr": "Boston Celtics",
       "rating": 5.1,
-      "prev_rank": 2
+      "prev_rank": 3
     },
     {
       "rank": 4,
@@ -59,35 +59,35 @@
       "team": "Philadelphia 76ers",
       "abbr": "Philadelphia 76ers",
       "rating": 3.2,
-      "prev_rank": 10
+      "prev_rank": 8
     },
     {
       "rank": 9,
       "team": "New York Knicks",
       "abbr": "New York Knicks",
       "rating": 2.8,
-      "prev_rank": 8
+      "prev_rank": 9
     },
     {
       "rank": 10,
       "team": "Atlanta Hawks",
       "abbr": "Atlanta Hawks",
       "rating": 2.3,
-      "prev_rank": 9
+      "prev_rank": 10
     },
     {
       "rank": 11,
       "team": "Miami Heat",
       "abbr": "Miami Heat",
       "rating": 2.3,
-      "prev_rank": 12
+      "prev_rank": 11
     },
     {
       "rank": 12,
       "team": "Oklahoma City Thunder",
       "abbr": "Oklahoma City Thunder",
       "rating": 2.2,
-      "prev_rank": 11
+      "prev_rank": 12
     },
     {
       "rank": 13,
@@ -108,14 +108,14 @@
       "team": "Phoenix Suns",
       "abbr": "Phoenix Suns",
       "rating": 0.9,
-      "prev_rank": 16
+      "prev_rank": 15
     },
     {
       "rank": 16,
       "team": "Dallas Mavericks",
       "abbr": "Dallas Mavericks",
       "rating": 0.5,
-      "prev_rank": 15
+      "prev_rank": 16
     },
     {
       "rank": 17,
@@ -136,21 +136,21 @@
       "team": "Orlando Magic",
       "abbr": "Orlando Magic",
       "rating": -1.4,
-      "prev_rank": 21
+      "prev_rank": 19
     },
     {
       "rank": 20,
       "team": "Golden State Warriors",
       "abbr": "Golden State Warriors",
       "rating": -1.8,
-      "prev_rank": 19
+      "prev_rank": 20
     },
     {
       "rank": 21,
       "team": "Chicago Bulls",
       "abbr": "Chicago Bulls",
       "rating": -1.9,
-      "prev_rank": 20
+      "prev_rank": 21
     },
     {
       "rank": 22,

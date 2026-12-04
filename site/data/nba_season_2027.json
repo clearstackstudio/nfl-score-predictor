@@ -10511,6 +10511,90 @@
         "result": null
       },
       "graded_at": "2026-12-03 07:40 PST"
+    },
+    "2026-12-04": {
+      "date": "2026-12-04",
+      "generated": "2026-12-04 05:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Philadelphia 76ers",
+          "home": "Atlanta Hawks",
+          "away_abbr": "Philadelphia 76ers",
+          "home_abbr": "Atlanta Hawks",
+          "gameday": "2026-12-04",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -1.5,
+          "line_total": 227.0,
+          "our_spread": 1.8,
+          "our_total": 226.0,
+          "spread_edge": 3.3,
+          "total_edge": -1.0,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Atlanta Hawks +1.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Atlanta Hawks +1.5",
+            "away": "Philadelphia 76ers -1.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        },
+        {
+          "away": "San Antonio Spurs",
+          "home": "Dallas Mavericks",
+          "away_abbr": "San Antonio Spurs",
+          "home_abbr": "Dallas Mavericks",
+          "gameday": "2026-12-04",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -8.5,
+          "line_total": 225.0,
+          "our_spread": -3.3,
+          "our_total": 222.7,
+          "spread_edge": 5.2,
+          "total_edge": -2.3,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Dallas Mavericks +8.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Dallas Mavericks +8.5",
+            "away": "San Antonio Spurs -8.5"
+          },
+          "cover_prob": 0.518,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "San Antonio Spurs @ Dallas Mavericks",
+            "market": "spread",
+            "label": "Dallas Mavericks +8.5",
+            "prob": 0.518
+          },
+          {
+            "game": "Philadelphia 76ers @ Atlanta Hawks",
+            "market": "spread",
+            "label": "Atlanta Hawks +1.5",
+            "prob": 0.5
+          }
+        ],
+        "combined_prob": 0.259,
+        "fair_odds": "+286",
+        "book_pays": "+260"
+      }
     }
   }
 }
