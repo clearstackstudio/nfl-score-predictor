@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-04T14:40:36.231492-08:00",
-  "games_logged": 294,
-  "games_graded": 278,
+  "generated_at": "2026-12-05T14:40:37.837882-08:00",
+  "games_logged": 300,
+  "games_graded": 282,
   "dates_graded": [
     "2026-10-21",
     "2026-10-22",
@@ -40,13 +40,14 @@
     "2026-11-25",
     "2026-11-27",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "moneyline": {
-    "brier_raw": 0.2388,
-    "brier_cal": 0.2385,
+    "brier_raw": 0.238,
+    "brier_cal": 0.2376,
     "market_brier": 0.2428,
-    "su_acc_cal": 0.5755
+    "su_acc_cal": 0.578
   },
   "totals_flagged": {
     "w": 34,
@@ -60,5 +61,5 @@
     "p": 8,
     "win_pct": 0.5694
   },
-  "totals_rmse": 2.377
+  "totals_rmse": 2.392
 }
