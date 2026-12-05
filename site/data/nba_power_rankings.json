@@ -1,8 +1,8 @@
 {
   "sport": "nba",
   "season": 2027,
-  "asof": "2026-12-04",
-  "updated": "2026-12-04 05:39 PST",
+  "asof": "2026-12-05",
+  "updated": "2026-12-05 05:39 PST",
   "note": "Model-internal predictive ratings: the model's Elo ratings converted to expected margin vs an average team on a neutral court at the model's fitted rate (30 Elo points per point of margin), before nightly rest/star adjustments. Not a resume ranking; moves only on game results.",
   "teams": [
     {
@@ -70,17 +70,17 @@
     },
     {
       "rank": 10,
+      "team": "Miami Heat",
+      "abbr": "Miami Heat",
+      "rating": 2.4,
+      "prev_rank": 11
+    },
+    {
+      "rank": 11,
       "team": "Atlanta Hawks",
       "abbr": "Atlanta Hawks",
       "rating": 2.3,
       "prev_rank": 10
-    },
-    {
-      "rank": 11,
-      "team": "Miami Heat",
-      "abbr": "Miami Heat",
-      "rating": 2.3,
-      "prev_rank": 11
     },
     {
       "rank": 12,
@@ -121,7 +121,7 @@
       "rank": 17,
       "team": "Cleveland Cavaliers",
       "abbr": "Cleveland Cavaliers",
-      "rating": -0.5,
+      "rating": 0.0,
       "prev_rank": 17
     },
     {
@@ -149,7 +149,7 @@
       "rank": 21,
       "team": "Chicago Bulls",
       "abbr": "Chicago Bulls",
-      "rating": -1.9,
+      "rating": -2.5,
       "prev_rank": 21
     },
     {
@@ -191,7 +191,7 @@
       "rank": 27,
       "team": "Utah Jazz",
       "abbr": "Utah Jazz",
-      "rating": -5.7,
+      "rating": -5.8,
       "prev_rank": 27
     },
     {

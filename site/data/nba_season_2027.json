@@ -10607,6 +10607,90 @@
         "fair_odds": "+286",
         "book_pays": "+260"
       }
+    },
+    "2026-12-05": {
+      "date": "2026-12-05",
+      "generated": "2026-12-05 05:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Boston Celtics",
+          "home": "Detroit Pistons",
+          "away_abbr": "Boston Celtics",
+          "home_abbr": "Detroit Pistons",
+          "gameday": "2026-12-05",
+          "weekday": "Saturday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -5.5,
+          "line_total": 207.0,
+          "our_spread": 2.9,
+          "our_total": 208.7,
+          "spread_edge": 8.4,
+          "total_edge": 1.7,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Detroit Pistons +5.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Detroit Pistons +5.5",
+            "away": "Boston Celtics -5.5"
+          },
+          "cover_prob": 0.513,
+          "ou_prob": null
+        },
+        {
+          "away": "Memphis Grizzlies",
+          "home": "Portland Trail Blazers",
+          "away_abbr": "Memphis Grizzlies",
+          "home_abbr": "Portland Trail Blazers",
+          "gameday": "2026-12-05",
+          "weekday": "Saturday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 3.5,
+          "line_total": 224.0,
+          "our_spread": 4.6,
+          "our_total": 225.4,
+          "spread_edge": 1.1,
+          "total_edge": 1.4,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Portland Trail Blazers -3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Portland Trail Blazers -3.5",
+            "away": "Memphis Grizzlies +3.5"
+          },
+          "cover_prob": 0.509,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Boston Celtics @ Detroit Pistons",
+            "market": "spread",
+            "label": "Detroit Pistons +5.5",
+            "prob": 0.513
+          },
+          {
+            "game": "Memphis Grizzlies @ Portland Trail Blazers",
+            "market": "spread",
+            "label": "Portland Trail Blazers -3.5",
+            "prob": 0.509
+          }
+        ],
+        "combined_prob": 0.261,
+        "fair_odds": "+283",
+        "book_pays": "+260"
+      }
     }
   }
 }

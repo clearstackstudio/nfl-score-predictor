@@ -1,86 +1,86 @@
 {
   "sport": "nba",
   "season": 2027,
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "preseason": false,
   "warming_up": false,
   "experimental_note": null,
-  "generated": "2026-12-04 05:39 PST",
+  "generated": "2026-12-05 05:39 PST",
   "disclaimer": "Model probabilities for entertainment. Our backtest shows no proven edge vs the closing line \u2014 track record published openly.",
   "parlay": {
     "legs": [
       {
-        "game": "San Antonio Spurs @ Dallas Mavericks",
+        "game": "Boston Celtics @ Detroit Pistons",
         "market": "spread",
-        "label": "Dallas Mavericks +8.5",
-        "prob": 0.518
+        "label": "Detroit Pistons +5.5",
+        "prob": 0.513
       },
       {
-        "game": "Philadelphia 76ers @ Atlanta Hawks",
+        "game": "Memphis Grizzlies @ Portland Trail Blazers",
         "market": "spread",
-        "label": "Atlanta Hawks +1.5",
-        "prob": 0.5
+        "label": "Portland Trail Blazers -3.5",
+        "prob": 0.509
       }
     ],
-    "combined_prob": 0.259,
-    "fair_odds": "+286",
+    "combined_prob": 0.261,
+    "fair_odds": "+283",
     "book_pays": "+260"
   },
   "picks": [
     {
-      "away": "Philadelphia 76ers",
-      "home": "Atlanta Hawks",
-      "away_abbr": "Philadelphia 76ers",
-      "home_abbr": "Atlanta Hawks",
-      "gameday": "2026-12-04",
-      "weekday": "Friday",
+      "away": "Boston Celtics",
+      "home": "Detroit Pistons",
+      "away_abbr": "Boston Celtics",
+      "home_abbr": "Detroit Pistons",
+      "gameday": "2026-12-05",
+      "weekday": "Saturday",
       "neutral": false,
       "preseason": false,
-      "line_spread": -1.5,
-      "line_total": 227.0,
-      "our_spread": 1.8,
-      "our_total": 226.0,
-      "spread_edge": 3.3,
-      "total_edge": -1.0,
+      "line_spread": -5.5,
+      "line_total": 207.0,
+      "our_spread": 2.9,
+      "our_total": 208.7,
+      "spread_edge": 8.4,
+      "total_edge": 1.7,
       "pick_spread": "home",
       "pick_total": null,
-      "pick_spread_label": "Atlanta Hawks +1.5",
+      "pick_spread_label": "Detroit Pistons +5.5",
       "pick_total_label": null,
       "pick_total_note": null,
       "spread_labels": {
-        "home": "Atlanta Hawks +1.5",
-        "away": "Philadelphia 76ers -1.5"
+        "home": "Detroit Pistons +5.5",
+        "away": "Boston Celtics -5.5"
       },
-      "cover_prob": 0.5,
+      "cover_prob": 0.513,
       "ou_prob": null
     },
     {
-      "away": "San Antonio Spurs",
-      "home": "Dallas Mavericks",
-      "away_abbr": "San Antonio Spurs",
-      "home_abbr": "Dallas Mavericks",
-      "gameday": "2026-12-04",
-      "weekday": "Friday",
+      "away": "Memphis Grizzlies",
+      "home": "Portland Trail Blazers",
+      "away_abbr": "Memphis Grizzlies",
+      "home_abbr": "Portland Trail Blazers",
+      "gameday": "2026-12-05",
+      "weekday": "Saturday",
       "neutral": false,
       "preseason": false,
-      "line_spread": -8.5,
-      "line_total": 225.0,
-      "our_spread": -3.3,
-      "our_total": 222.7,
-      "spread_edge": 5.2,
-      "total_edge": -2.3,
+      "line_spread": 3.5,
+      "line_total": 224.0,
+      "our_spread": 4.6,
+      "our_total": 225.4,
+      "spread_edge": 1.1,
+      "total_edge": 1.4,
       "pick_spread": "home",
       "pick_total": null,
-      "pick_spread_label": "Dallas Mavericks +8.5",
+      "pick_spread_label": "Portland Trail Blazers -3.5",
       "pick_total_label": null,
       "pick_total_note": null,
       "spread_labels": {
-        "home": "Dallas Mavericks +8.5",
-        "away": "San Antonio Spurs -8.5"
+        "home": "Portland Trail Blazers -3.5",
+        "away": "Memphis Grizzlies +3.5"
       },
-      "cover_prob": 0.518,
+      "cover_prob": 0.509,
       "ou_prob": null
     }
   ],
-  "odds_snapshot": "2026-12-04"
+  "odds_snapshot": "2026-12-05"
 }
