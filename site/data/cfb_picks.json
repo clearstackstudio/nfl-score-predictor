@@ -32,7 +32,13 @@
         "away": "Jacksonville State +12"
       },
       "cover_prob": 0.5,
-      "ou_prob": 0.515
+      "ou_prob": 0.515,
+      "result": {
+        "home_score": 17,
+        "away_score": 20,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Louisiana Tech",
@@ -60,7 +66,13 @@
         "away": "Louisiana Tech +3"
       },
       "cover_prob": 0.5,
-      "ou_prob": 0.5
+      "ou_prob": 0.5,
+      "result": {
+        "home_score": 41,
+        "away_score": 17,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "Texas Tech",
@@ -88,7 +100,12 @@
         "away": "Texas Tech +2.5"
       },
       "cover_prob": 0.507,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 34,
+        "away_score": 33,
+        "ats": "loss"
+      }
     },
     {
       "away": "San Diego State",
@@ -116,7 +133,13 @@
         "away": "San Diego State +17.5"
       },
       "cover_prob": 0.506,
-      "ou_prob": 0.526
+      "ou_prob": 0.526,
+      "result": {
+        "home_score": 28,
+        "away_score": 17,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "North Dakota State",
