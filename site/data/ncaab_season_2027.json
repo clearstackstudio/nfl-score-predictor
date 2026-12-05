@@ -18857,8 +18857,8 @@
       "generated": "2026-12-04 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Brown",
@@ -18885,7 +18885,13 @@
             "away": "Brown +1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 64.0,
+            "away_score": 67.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Columbia",
@@ -18912,7 +18918,13 @@
             "away": "Columbia -8.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 64.0,
+            "away_score": 79.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Tennessee State",
@@ -18939,7 +18951,13 @@
             "away": "Tennessee State -7.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 56.0,
+            "away_score": 64.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Mount St. Mary's",
@@ -18966,7 +18984,13 @@
             "away": "Mount St. Mary's +2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 64.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Rider",
@@ -18993,7 +19017,12 @@
             "away": "Rider +3"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 59.0,
+            "away_score": 70.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Harvard",
@@ -19020,7 +19049,13 @@
             "away": "Harvard +32.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 78.0,
+            "away_score": 46.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Manhattan",
@@ -19047,7 +19082,13 @@
             "away": "Manhattan +7.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 81.0,
+            "away_score": 70.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Lafayette",
@@ -19074,7 +19115,13 @@
             "away": "Lafayette -1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 78.0,
+            "away_score": 74.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Wagner",
@@ -19101,7 +19148,12 @@
             "away": "Wagner +27.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 79.0,
+            "away_score": 46.0,
+            "ats": "win"
+          }
         },
         {
           "away": "UConn",
@@ -19128,7 +19180,13 @@
             "away": "UConn +5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 90.0,
+            "away_score": 68.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Quinnipiac",
@@ -19155,7 +19213,13 @@
             "away": "Quinnipiac +3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 82.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Kansas State",
@@ -19182,7 +19246,13 @@
             "away": "Kansas State +9"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 72.0,
+            "away_score": 57.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Sacred Heart",
@@ -19209,7 +19279,13 @@
             "away": "Sacred Heart +3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 54.0,
+            "away_score": 63.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Merrimack",
@@ -19236,7 +19312,13 @@
             "away": "Merrimack +4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 78.0,
+            "away_score": 75.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Bradley",
@@ -19263,7 +19345,13 @@
             "away": "Bradley +9"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 76.0,
+            "away_score": 49.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Sam Houston",
@@ -19290,7 +19378,13 @@
             "away": "Sam Houston -1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 79.0,
+            "away_score": 71.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Florida A&M",
@@ -19317,7 +19411,13 @@
             "away": "Florida A&M +6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 59.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Hawai'i",
@@ -19344,7 +19444,13 @@
             "away": "Hawai'i +3.75"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 56.0,
+            "away_score": 61.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         }
       ],
       "parlay": {
@@ -19368,10 +19474,9 @@
             "prob": 0.509
           }
         ],
-        "combined_prob": 0.132,
-        "fair_odds": "+658",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-05 06:40 PST"
     }
   }
 }
