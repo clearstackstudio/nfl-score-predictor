@@ -14824,7 +14824,7 @@
     },
     "14": {
       "generated": "2026-12-03 17:42 PST",
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Jacksonville State",
@@ -14987,7 +14987,12 @@
             "away": "North Dakota State +9.5"
           },
           "cover_prob": 0.501,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 30,
+            "away_score": 27,
+            "ats": "win"
+          }
         },
         {
           "away": "Wake Forest",
@@ -15015,7 +15020,12 @@
             "away": "Wake Forest +3"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 31,
+            "away_score": 34,
+            "ats": "win"
+          }
         },
         {
           "away": "Toledo",
@@ -15043,7 +15053,13 @@
             "away": "Toledo -7.5"
           },
           "cover_prob": 0.513,
-          "ou_prob": 0.5
+          "ou_prob": 0.5,
+          "result": {
+            "home_score": 16,
+            "away_score": 17,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Texas",
@@ -15071,7 +15087,13 @@
             "away": "Texas +7.75"
           },
           "cover_prob": 0.513,
-          "ou_prob": 0.523
+          "ou_prob": 0.523,
+          "result": {
+            "home_score": 34,
+            "away_score": 17,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "North Texas",
@@ -15099,7 +15121,12 @@
             "away": "North Texas +4.75"
           },
           "cover_prob": 0.506,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 39,
+            "away_score": 38,
+            "ats": "win"
+          }
         },
         {
           "away": "UCLA",
@@ -15127,7 +15154,13 @@
             "away": "UCLA +14"
           },
           "cover_prob": 0.513,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 31,
+            "away_score": 21,
+            "ats": "win",
+            "ou": "win"
+          }
         }
       ],
       "parlay": null
