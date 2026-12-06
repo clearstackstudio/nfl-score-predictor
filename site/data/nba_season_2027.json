@@ -10623,8 +10623,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Boston Celtics",
@@ -10651,7 +10651,12 @@
             "away": "Boston Celtics -5.5"
           },
           "cover_prob": 0.513,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 103.0,
+            "away_score": 117.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Memphis Grizzlies",
@@ -10678,7 +10683,12 @@
             "away": "Memphis Grizzlies +3.5"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 88.0,
+            "away_score": 102.0,
+            "ats": "loss"
+          }
         }
       ],
       "parlay": {
@@ -10696,10 +10706,9 @@
             "prob": 0.509
           }
         ],
-        "combined_prob": 0.261,
-        "fair_odds": "+283",
-        "book_pays": "+260"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-06 14:44 PST"
     },
     "2026-12-06": {
       "date": "2026-12-06",
