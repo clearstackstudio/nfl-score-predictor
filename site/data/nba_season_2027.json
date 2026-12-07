@@ -10716,8 +10716,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Phoenix Suns",
@@ -10744,7 +10744,12 @@
             "away": "Phoenix Suns +9.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 121.0,
+            "away_score": 110.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Milwaukee Bucks",
@@ -10771,7 +10776,12 @@
             "away": "Milwaukee Bucks +3.5"
           },
           "cover_prob": 0.508,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 136.0,
+            "away_score": 109.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Orlando Magic",
@@ -10798,7 +10808,12 @@
             "away": "Orlando Magic +2"
           },
           "cover_prob": 0.505,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 105.0,
+            "away_score": 118.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Washington Wizards",
@@ -10825,7 +10840,11 @@
             "away": "Washington Wizards +10.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 112.0,
+            "away_score": 115.0
+          }
         },
         {
           "away": "Los Angeles Clippers",
@@ -10852,7 +10871,12 @@
             "away": "Los Angeles Clippers +7.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 105.0,
+            "away_score": 104.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Los Angeles Lakers",
@@ -10879,7 +10903,12 @@
             "away": "Los Angeles Lakers -2"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 113.0,
+            "away_score": 117.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Sacramento Kings",
@@ -10906,7 +10935,12 @@
             "away": "Sacramento Kings +14"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 115.0,
+            "away_score": 102.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -10930,10 +10964,9 @@
             "prob": 0.5
           }
         ],
-        "combined_prob": 0.128,
-        "fair_odds": "+681",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-07 14:39 PST"
     },
     "2026-12-07": {
       "date": "2026-12-07",
