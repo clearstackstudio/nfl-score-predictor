@@ -1,0 +1,177 @@
+{
+  "id": "2026-12-06",
+  "title": "Weekly recap \u2014 Dec 6, 2026",
+  "period_label": "NFL Week 12 \u00b7 CFB Week 14 \u00b7 NBA 2026-12-05 \u00b7 NCAAB 2026-12-04",
+  "published": "2026-12-06",
+  "covers": [
+    {
+      "sport": "nfl",
+      "period": "12"
+    },
+    {
+      "sport": "cfb",
+      "period": "14"
+    },
+    {
+      "sport": "nba",
+      "period": "2026-12-05"
+    },
+    {
+      "sport": "ncaab",
+      "period": "2026-12-04"
+    }
+  ],
+  "overall": {
+    "ats": [
+      21,
+      21,
+      2
+    ],
+    "ou": [
+      15,
+      14,
+      0
+    ]
+  },
+  "sports": [
+    {
+      "sport": "nfl",
+      "label": "NFL",
+      "period": "Week 12",
+      "ats": [
+        5,
+        7,
+        2
+      ],
+      "ou": [
+        4,
+        3,
+        0
+      ],
+      "n_picks": 16
+    },
+    {
+      "sport": "cfb",
+      "label": "CFB",
+      "period": "Week 14",
+      "ats": [
+        7,
+        3,
+        0
+      ],
+      "ou": [
+        4,
+        2,
+        0
+      ],
+      "n_picks": 10
+    },
+    {
+      "sport": "nba",
+      "label": "NBA",
+      "period": "2026-12-05",
+      "ats": [
+        0,
+        2,
+        0
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ],
+      "n_picks": 2
+    },
+    {
+      "sport": "ncaab",
+      "label": "NCAAB",
+      "period": "2026-12-04",
+      "ats": [
+        9,
+        9,
+        0
+      ],
+      "ou": [
+        7,
+        9,
+        0
+      ],
+      "n_picks": 18
+    }
+  ],
+  "best_call": {
+    "label": "Illinois -5.5",
+    "kind": "spread",
+    "edge": 14.8,
+    "prob": 0.5,
+    "game": "UConn at Illinois",
+    "score": "68.0\u201390.0",
+    "sport": "NCAAB",
+    "period": "2026-12-04"
+  },
+  "worst_miss": {
+    "label": "Over 50.75",
+    "kind": "total",
+    "edge": 4.8,
+    "prob": 0.515,
+    "game": "Jacksonville State at Liberty",
+    "score": "20\u201317",
+    "sport": "CFB",
+    "period": "Week 14"
+  },
+  "observation": "About what you'd expect from a coin-flip operation: 36-35. Totals detail: NFL totals 4-3; CFB totals 4-2; NCAAB totals 7-9. CFB spreads carried the week at 7-3.",
+  "season_to_date": {
+    "nfl": {
+      "label": "NFL",
+      "ats": [
+        52,
+        66,
+        17
+      ],
+      "ou": [
+        39,
+        36,
+        7
+      ]
+    },
+    "cfb": {
+      "label": "CFB",
+      "ats": [
+        224,
+        202,
+        8
+      ],
+      "ou": [
+        142,
+        157,
+        2
+      ]
+    },
+    "nba": {
+      "label": "NBA",
+      "ats": [
+        125,
+        131,
+        6
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ncaab": {
+      "label": "NCAAB",
+      "ats": [
+        312,
+        281,
+        47
+      ],
+      "ou": [
+        217,
+        225,
+        36
+      ]
+    }
+  }
+}
