@@ -11382,8 +11382,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "San Jose Sharks",
@@ -11409,7 +11409,16 @@
           "pick_label": "Pittsburgh Penguins -137",
           "pick_prob": 0.5972,
           "edge_pp": 4.3,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 2,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.174808,
+            "brier_cal": 0.162248,
+            "market_brier": 0.198827,
+            "total_error": 1.9141
+          }
         },
         {
           "away": "Nashville Predators",
@@ -11435,7 +11444,16 @@
           "pick_label": "St. Louis Blues -152",
           "pick_prob": 0.5232,
           "edge_pp": -5.8,
-          "result": null
+          "result": {
+            "home_score": 5,
+            "away_score": 4,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.226957,
+            "brier_cal": 0.227338,
+            "market_brier": 0.175477,
+            "total_error": -2.686
+          }
         },
         {
           "away": "Ottawa Senators",
@@ -11461,7 +11479,16 @@
           "pick_label": "Ottawa Senators +100",
           "pick_prob": 0.5578,
           "edge_pp": -8.0,
-          "result": null
+          "result": {
+            "home_score": 1,
+            "away_score": 2,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.2116,
+            "brier_cal": 0.195541,
+            "market_brier": 0.272171,
+            "total_error": 3.4872
+          }
         },
         {
           "away": "Edmonton Oilers",
@@ -11487,7 +11514,16 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": -1.7,
-          "result": null
+          "result": {
+            "home_score": 2,
+            "away_score": 4,
+            "su": null,
+            "model_correct": true,
+            "brier_raw": 0.133298,
+            "brier_cal": 0.105235,
+            "market_brier": 0.116896,
+            "total_error": 0.1357
+          }
         },
         {
           "away": "Winnipeg Jets",
@@ -11513,7 +11549,16 @@
           "pick_label": "Anaheim Ducks -145",
           "pick_prob": 0.5243,
           "edge_pp": -4.7,
-          "result": null
+          "result": {
+            "home_score": 4,
+            "away_score": 3,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.2261,
+            "brier_cal": 0.22629,
+            "market_brier": 0.183955,
+            "total_error": -0.0848
+          }
         },
         {
           "away": "Buffalo Sabres",
@@ -11539,10 +11584,20 @@
           "pick_label": "Buffalo Sabres -160",
           "pick_prob": 0.5444,
           "edge_pp": 4.8,
-          "result": null
+          "result": {
+            "home_score": 5,
+            "away_score": 3,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.280264,
+            "brier_cal": 0.296371,
+            "market_brier": 0.350701,
+            "total_error": -1.5943
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-07 14:41 PST"
     },
     "2026-12-07": {
       "date": "2026-12-07",
