@@ -10934,6 +10934,150 @@
         "fair_odds": "+681",
         "book_pays": "+600"
       }
+    },
+    "2026-12-07": {
+      "date": "2026-12-07",
+      "generated": "2026-12-07 05:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Miami Heat",
+          "home": "Indiana Pacers",
+          "away_abbr": "Miami Heat",
+          "home_abbr": "Indiana Pacers",
+          "gameday": "2026-12-07",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 1.5,
+          "line_total": 236.5,
+          "our_spread": -2.8,
+          "our_total": 241.4,
+          "spread_edge": -4.3,
+          "total_edge": 4.9,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Miami Heat +1.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Indiana Pacers -1.5",
+            "away": "Miami Heat +1.5"
+          },
+          "cover_prob": 0.506,
+          "ou_prob": null
+        },
+        {
+          "away": "Charlotte Hornets",
+          "home": "Toronto Raptors",
+          "away_abbr": "Charlotte Hornets",
+          "home_abbr": "Toronto Raptors",
+          "gameday": "2026-12-07",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 6.0,
+          "line_total": 208.5,
+          "our_spread": 3.2,
+          "our_total": 215.2,
+          "spread_edge": -2.8,
+          "total_edge": 6.7,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Charlotte Hornets +6",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Toronto Raptors -6",
+            "away": "Charlotte Hornets +6"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        },
+        {
+          "away": "Brooklyn Nets",
+          "home": "Chicago Bulls",
+          "away_abbr": "Brooklyn Nets",
+          "home_abbr": "Chicago Bulls",
+          "gameday": "2026-12-07",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 3.5,
+          "line_total": 230.5,
+          "our_spread": 4.6,
+          "our_total": 241.3,
+          "spread_edge": 1.1,
+          "total_edge": 10.8,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Chicago Bulls -3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Chicago Bulls -3.5",
+            "away": "Brooklyn Nets +3.5"
+          },
+          "cover_prob": 0.509,
+          "ou_prob": null
+        },
+        {
+          "away": "Golden State Warriors",
+          "home": "New Orleans Pelicans",
+          "away_abbr": "Golden State Warriors",
+          "home_abbr": "New Orleans Pelicans",
+          "gameday": "2026-12-07",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -3.5,
+          "line_total": 231.5,
+          "our_spread": -1.2,
+          "our_total": 233.3,
+          "spread_edge": 2.3,
+          "total_edge": 1.8,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "New Orleans Pelicans +3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "New Orleans Pelicans +3.5",
+            "away": "Golden State Warriors -3.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Brooklyn Nets @ Chicago Bulls",
+            "market": "spread",
+            "label": "Chicago Bulls -3.5",
+            "prob": 0.509
+          },
+          {
+            "game": "Miami Heat @ Indiana Pacers",
+            "market": "spread",
+            "label": "Miami Heat +1.5",
+            "prob": 0.506
+          },
+          {
+            "game": "Charlotte Hornets @ Toronto Raptors",
+            "market": "spread",
+            "label": "Charlotte Hornets +6",
+            "prob": 0.5
+          }
+        ],
+        "combined_prob": 0.129,
+        "fair_odds": "+675",
+        "book_pays": "+600"
+      }
     }
   }
 }
