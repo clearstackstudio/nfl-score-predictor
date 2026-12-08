@@ -24294,8 +24294,8 @@
       "generated": "2026-12-07 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Alabama A&M",
@@ -24322,7 +24322,12 @@
             "away": "Alabama A&M +26.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 89.0,
+            "away_score": 57.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Mercyhurst",
@@ -24349,7 +24354,12 @@
             "away": "Mercyhurst -1.5"
           },
           "cover_prob": null,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 87.0,
+            "away_score": 89.0,
+            "ou": "win"
+          }
         },
         {
           "away": "East Texas A&M",
@@ -24376,7 +24386,12 @@
             "away": "East Texas A&M +11.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 90.0,
+            "away_score": 74.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Fairleigh Dickinson",
@@ -24403,7 +24418,13 @@
             "away": "Fairleigh Dickinson +15.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 89.0,
+            "away_score": 88.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Houston Christian",
@@ -24430,7 +24451,13 @@
             "away": "Houston Christian -2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 84.0,
+            "away_score": 77.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Indiana",
@@ -24457,7 +24484,13 @@
             "away": "Indiana +2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 91.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Pennsylvania",
@@ -24484,7 +24517,13 @@
             "away": "Pennsylvania -4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 75.0,
+            "away_score": 82.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "NJIT",
@@ -24511,7 +24550,12 @@
             "away": "NJIT +26.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 33.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "North Carolina Central",
@@ -24538,7 +24582,13 @@
             "away": "North Carolina Central +31.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 93.0,
+            "away_score": 63.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Florida Gulf Coast",
@@ -24565,7 +24615,13 @@
             "away": "Florida Gulf Coast +7.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 73.0,
+            "away_score": 69.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Incarnate Word",
@@ -24592,7 +24648,13 @@
             "away": "Incarnate Word +17.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 64.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Texas",
@@ -24619,7 +24681,12 @@
             "away": "Texas -3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 77.0,
+            "away_score": 86.0,
+            "ats": "win"
+          }
         },
         {
           "away": "William & Mary",
@@ -24646,7 +24713,13 @@
             "away": "William & Mary +21.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 93.0,
+            "away_score": 72.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Alabama State",
@@ -24673,7 +24746,13 @@
             "away": "Alabama State +25.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 45.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         }
       ],
       "parlay": {
@@ -24697,10 +24776,9 @@
             "prob": 0.506
           }
         ],
-        "combined_prob": 0.131,
-        "fair_odds": "+663",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-08 06:40 PST"
     }
   }
 }
