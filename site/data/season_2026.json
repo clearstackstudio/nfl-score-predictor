@@ -5169,7 +5169,7 @@
     },
     "13": {
       "generated": "2026-12-05 16:40 PST",
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Kansas City Chiefs",
@@ -5689,7 +5689,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "home_qb": "Sam Darnold",
-          "away_qb": "Dak Prescott"
+          "away_qb": "Dak Prescott",
+          "result": {
+            "home_score": 36,
+            "away_score": 10,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
