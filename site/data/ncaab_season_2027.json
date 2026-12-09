@@ -24779,6 +24779,149 @@
         "result": "loss"
       },
       "graded_at": "2026-12-08 06:40 PST"
+    },
+    "2026-12-08": {
+      "date": "2026-12-08",
+      "generated": "2026-12-08 21:39 PST",
+      "preseason": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "USC",
+          "home": "San Diego",
+          "away_abbr": "USC",
+          "home_abbr": "San Diego",
+          "gameday": "2026-12-08",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -5.5,
+          "line_total": 123.5,
+          "our_spread": -1.5,
+          "our_total": 149.1,
+          "spread_edge": 4.0,
+          "total_edge": 25.6,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "San Diego +5.5",
+          "pick_total_label": null,
+          "pick_total_note": "No play -- our total is too far from the market to trust.",
+          "spread_labels": {
+            "home": "San Diego +5.5",
+            "away": "USC -5.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        },
+        {
+          "away": "Long Beach State",
+          "home": "San Jos\u00e9 State",
+          "away_abbr": "Long Beach State",
+          "home_abbr": "San Jos\u00e9 State",
+          "gameday": "2026-12-08",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 9.5,
+          "line_total": 148.5,
+          "our_spread": 6.3,
+          "our_total": 159.2,
+          "spread_edge": -3.2,
+          "total_edge": 10.7,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Long Beach State +9.5",
+          "pick_total_label": null,
+          "pick_total_note": "No play -- our total is too far from the market to trust.",
+          "spread_labels": {
+            "home": "San Jos\u00e9 State -9.5",
+            "away": "Long Beach State +9.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        },
+        {
+          "away": "Southern Utah",
+          "home": "Washington",
+          "away_abbr": "Southern Utah",
+          "home_abbr": "Washington",
+          "gameday": "2026-12-08",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 30.5,
+          "line_total": 150.5,
+          "our_spread": 12.1,
+          "our_total": 156.9,
+          "spread_edge": -18.4,
+          "total_edge": 6.4,
+          "pick_spread": "away",
+          "pick_total": "over",
+          "pick_spread_label": "Southern Utah +30.5",
+          "pick_total_label": "Over 150.5",
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Washington -30.5",
+            "away": "Southern Utah +30.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": 0.504
+        },
+        {
+          "away": "Mercer",
+          "home": "Arizona State",
+          "away_abbr": "Mercer",
+          "home_abbr": "Arizona State",
+          "gameday": "2026-12-08",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 17.5,
+          "line_total": 152.5,
+          "our_spread": 9.9,
+          "our_total": 157.6,
+          "spread_edge": -7.6,
+          "total_edge": 5.1,
+          "pick_spread": "away",
+          "pick_total": "over",
+          "pick_spread_label": "Mercer +17.5",
+          "pick_total_label": "Over 152.5",
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Arizona State -17.5",
+            "away": "Mercer +17.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": 0.506
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Mercer @ Arizona State",
+            "market": "total",
+            "label": "Over 152.5",
+            "prob": 0.506
+          },
+          {
+            "game": "Southern Utah @ Washington",
+            "market": "total",
+            "label": "Over 150.5",
+            "prob": 0.504
+          },
+          {
+            "game": "USC @ San Diego",
+            "market": "spread",
+            "label": "San Diego +5.5",
+            "prob": 0.5
+          }
+        ],
+        "combined_prob": 0.128,
+        "fair_odds": "+681",
+        "book_pays": "+600"
+      }
     }
   }
 }
