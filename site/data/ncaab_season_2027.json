@@ -24785,8 +24785,8 @@
       "generated": "2026-12-08 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "USC",
@@ -24813,7 +24813,12 @@
             "away": "USC -5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 59.0,
+            "away_score": 66.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Long Beach State",
@@ -24840,7 +24845,12 @@
             "away": "Long Beach State +9.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 80.0,
+            "away_score": 71.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Southern Utah",
@@ -24867,7 +24877,13 @@
             "away": "Southern Utah +30.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 87.0,
+            "away_score": 63.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Mercer",
@@ -24894,7 +24910,13 @@
             "away": "Mercer +17.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 88.0,
+            "away_score": 63.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         }
       ],
       "parlay": {
@@ -24918,10 +24940,9 @@
             "prob": 0.5
           }
         ],
-        "combined_prob": 0.128,
-        "fair_odds": "+681",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-09 06:40 PST"
     }
   }
 }
