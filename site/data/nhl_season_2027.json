@@ -11758,8 +11758,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Detroit Red Wings",
@@ -11785,7 +11785,16 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": 1.1,
-          "result": null
+          "result": {
+            "home_score": 7,
+            "away_score": 1,
+            "su": null,
+            "model_correct": true,
+            "brier_raw": 0.128881,
+            "brier_cal": 0.108438,
+            "market_brier": 0.115668,
+            "total_error": -1.6199
+          }
         },
         {
           "away": "Toronto Maple Leafs",
@@ -11811,7 +11820,16 @@
           "pick_label": "Dallas Stars -185",
           "pick_prob": 0.6967,
           "edge_pp": 7.2,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 0,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.114041,
+            "brier_cal": 0.091991,
+            "market_brier": 0.140475,
+            "total_error": 3.0401
+          }
         },
         {
           "away": "San Jose Sharks",
@@ -11837,10 +11855,20 @@
           "pick_label": "Los Angeles Kings -208",
           "pick_prob": 0.7107,
           "edge_pp": 5.8,
-          "result": null
+          "result": {
+            "home_score": 6,
+            "away_score": 3,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.106276,
+            "brier_cal": 0.083694,
+            "market_brier": 0.120756,
+            "total_error": -2.7805
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-10 06:41 PST"
     },
     "2026-12-10": {
       "date": "2026-12-10",

@@ -91,18 +91,19 @@
         "2026-12-04",
         "2026-12-05",
         "2026-12-06",
-        "2026-12-07"
+        "2026-12-07",
+        "2026-12-09"
       ],
-      "games": 313,
-      "straight_up_pct": 0.6006,
-      "paired_games": 307,
-      "brier_raw": 0.2335,
-      "brier_cal": 0.232,
-      "market_brier": 0.2346,
-      "pick_w": 159,
+      "games": 316,
+      "straight_up_pct": 0.6044,
+      "paired_games": 310,
+      "brier_raw": 0.2323,
+      "brier_cal": 0.2307,
+      "market_brier": 0.2335,
+      "pick_w": 161,
       "pick_l": 106,
-      "pick_pct": 0.6,
-      "totals_rmse": 2.402
+      "pick_pct": 0.603,
+      "totals_rmse": 2.404
     }
   ]
 }
