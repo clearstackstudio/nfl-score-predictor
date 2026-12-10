@@ -24943,6 +24943,122 @@
         "result": "loss"
       },
       "graded_at": "2026-12-09 06:40 PST"
+    },
+    "2026-12-09": {
+      "date": "2026-12-09",
+      "generated": "2026-12-09 21:39 PST",
+      "preseason": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Utah State",
+          "home": "BYU",
+          "away_abbr": "Utah State",
+          "home_abbr": "BYU",
+          "gameday": "2026-12-09",
+          "weekday": "Wednesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -9.5,
+          "line_total": 182.5,
+          "our_spread": -7.5,
+          "our_total": 169.4,
+          "spread_edge": 2.0,
+          "total_edge": -13.1,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "BYU +9.5",
+          "pick_total_label": null,
+          "pick_total_note": "No play -- our total is too far from the market to trust.",
+          "spread_labels": {
+            "home": "BYU +9.5",
+            "away": "Utah State -9.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        },
+        {
+          "away": "Loyola Marymount",
+          "home": "Nevada",
+          "away_abbr": "Loyola Marymount",
+          "home_abbr": "Nevada",
+          "gameday": "2026-12-09",
+          "weekday": "Wednesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 6.5,
+          "line_total": 150.0,
+          "our_spread": 11.0,
+          "our_total": 145.8,
+          "spread_edge": 4.5,
+          "total_edge": -4.2,
+          "pick_spread": "home",
+          "pick_total": "under",
+          "pick_spread_label": "Nevada -6.5",
+          "pick_total_label": "Under 150",
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Nevada -6.5",
+            "away": "Loyola Marymount +6.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": 0.508
+        },
+        {
+          "away": "New Mexico",
+          "home": "Saint Mary's",
+          "away_abbr": "New Mexico",
+          "home_abbr": "Saint Mary's",
+          "gameday": "2026-12-09",
+          "weekday": "Wednesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 3.5,
+          "line_total": 150.5,
+          "our_spread": 13.8,
+          "our_total": 159.8,
+          "spread_edge": 10.3,
+          "total_edge": 9.3,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Saint Mary's -3.5",
+          "pick_total_label": null,
+          "pick_total_note": "No play -- our total is too far from the market to trust.",
+          "spread_labels": {
+            "home": "Saint Mary's -3.5",
+            "away": "New Mexico +3.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Loyola Marymount @ Nevada",
+            "market": "total",
+            "label": "Under 150",
+            "prob": 0.508
+          },
+          {
+            "game": "Utah State @ BYU",
+            "market": "spread",
+            "label": "BYU +9.5",
+            "prob": 0.5
+          },
+          {
+            "game": "Loyola Marymount @ Nevada",
+            "market": "spread",
+            "label": "Nevada -6.5",
+            "prob": 0.5
+          }
+        ],
+        "combined_prob": 0.127,
+        "fair_odds": "+687",
+        "book_pays": "+600"
+      }
     }
   }
 }
