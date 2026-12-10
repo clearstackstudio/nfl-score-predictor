@@ -24949,8 +24949,8 @@
       "generated": "2026-12-09 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Utah State",
@@ -24977,7 +24977,12 @@
             "away": "Utah State -9.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 82.0,
+            "away_score": 95.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Loyola Marymount",
@@ -25004,7 +25009,13 @@
             "away": "Loyola Marymount +6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 78.0,
+            "away_score": 68.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "New Mexico",
@@ -25031,7 +25042,12 @@
             "away": "New Mexico +3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 77.0,
+            "away_score": 73.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -25055,10 +25071,9 @@
             "prob": 0.5
           }
         ],
-        "combined_prob": 0.127,
-        "fair_odds": "+687",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-10 06:40 PST"
     }
   }
 }
