@@ -1,15 +1,15 @@
 {
   "sport": "nba",
   "season": 2027,
-  "asof": "2026-12-08",
-  "updated": "2026-12-08 21:39 PST",
+  "asof": "2026-12-09",
+  "updated": "2026-12-09 21:39 PST",
   "note": "Model-internal predictive ratings: the model's Elo ratings converted to expected margin vs an average team on a neutral court at the model's fitted rate (30 Elo points per point of margin), before nightly rest/star adjustments. Not a resume ranking; moves only on game results.",
   "teams": [
     {
       "rank": 1,
       "team": "San Antonio Spurs",
       "abbr": "San Antonio Spurs",
-      "rating": 6.8,
+      "rating": 7.4,
       "prev_rank": 1
     },
     {
@@ -91,17 +91,17 @@
     },
     {
       "rank": 13,
-      "team": "Memphis Grizzlies",
-      "abbr": "Memphis Grizzlies",
-      "rating": 1.9,
-      "prev_rank": 13
-    },
-    {
-      "rank": 14,
       "team": "Oklahoma City Thunder",
       "abbr": "Oklahoma City Thunder",
       "rating": 1.9,
       "prev_rank": 14
+    },
+    {
+      "rank": 14,
+      "team": "Memphis Grizzlies",
+      "abbr": "Memphis Grizzlies",
+      "rating": 1.4,
+      "prev_rank": 13
     },
     {
       "rank": 15,
