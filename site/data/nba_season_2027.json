@@ -11517,6 +11517,45 @@
         "fair_odds": "+609",
         "book_pays": "+600"
       }
+    },
+    "2026-12-11": {
+      "date": "2026-12-11",
+      "generated": "2026-12-10 21:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "San Antonio Spurs",
+          "home": "Boston Celtics",
+          "away_abbr": "San Antonio Spurs",
+          "home_abbr": "Boston Celtics",
+          "gameday": "2026-12-11",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -2.0,
+          "line_total": 212.5,
+          "our_spread": 2.9,
+          "our_total": 214.1,
+          "spread_edge": 4.9,
+          "total_edge": 1.6,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Boston Celtics +2",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Boston Celtics +2",
+            "away": "San Antonio Spurs -2"
+          },
+          "cover_prob": 0.515,
+          "ou_prob": null
+        }
+      ],
+      "parlay": null
     }
   }
 }
