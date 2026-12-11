@@ -11137,7 +11137,7 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
+      "graded": true,
       "complete": false,
       "picks": [
         {
@@ -11165,7 +11165,8 @@
             "away": "New York Knicks -4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Chicago Bulls",
@@ -11192,7 +11193,8 @@
             "away": "Chicago Bulls +7.5"
           },
           "cover_prob": 0.505,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Detroit Pistons",
@@ -11219,7 +11221,8 @@
             "away": "Detroit Pistons +5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Indiana Pacers",
@@ -11246,7 +11249,8 @@
             "away": "Indiana Pacers -5.5"
           },
           "cover_prob": 0.522,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "New Orleans Pelicans",
@@ -11273,7 +11277,8 @@
             "away": "New Orleans Pelicans +0.5"
           },
           "cover_prob": 0.51,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Cleveland Cavaliers",
@@ -11300,7 +11305,8 @@
             "away": "Cleveland Cavaliers +1.5"
           },
           "cover_prob": 0.523,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Portland Trail Blazers",
@@ -11327,7 +11333,8 @@
             "away": "Portland Trail Blazers +1.5"
           },
           "cover_prob": 0.508,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Toronto Raptors",
@@ -11354,7 +11361,8 @@
             "away": "Toronto Raptors -6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Oklahoma City Thunder",
@@ -11381,7 +11389,8 @@
             "away": "Oklahoma City Thunder -3.5"
           },
           "cover_prob": 0.517,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Denver Nuggets",
@@ -11408,7 +11417,8 @@
             "away": "Denver Nuggets -1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Utah Jazz",
@@ -11435,7 +11445,8 @@
             "away": "Utah Jazz +6.5"
           },
           "cover_prob": 0.501,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Minnesota Timberwolves",
@@ -11462,7 +11473,8 @@
             "away": "Minnesota Timberwolves -9.5"
           },
           "cover_prob": 0.508,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Houston Rockets",
@@ -11489,7 +11501,8 @@
             "away": "Houston Rockets -8.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         }
       ],
       "parlay": {
@@ -11513,10 +11526,9 @@
             "prob": 0.517
           }
         ],
-        "combined_prob": 0.141,
-        "fair_odds": "+609",
-        "book_pays": "+600"
-      }
+        "result": null
+      },
+      "graded_at": "2026-12-10 23:48 PST"
     },
     "2026-12-11": {
       "date": "2026-12-11",
