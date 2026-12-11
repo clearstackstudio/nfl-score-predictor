@@ -25080,8 +25080,8 @@
       "generated": "2026-12-10 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "SE Louisiana",
@@ -25108,10 +25108,16 @@
             "away": "SE Louisiana +11.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 77.0,
+            "away_score": 62.0,
+            "ats": "win"
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-11 06:40 PST"
     }
   }
 }
