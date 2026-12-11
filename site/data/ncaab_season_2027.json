@@ -25074,6 +25074,44 @@
         "result": "loss"
       },
       "graded_at": "2026-12-10 06:40 PST"
+    },
+    "2026-12-10": {
+      "date": "2026-12-10",
+      "generated": "2026-12-10 21:39 PST",
+      "preseason": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "SE Louisiana",
+          "home": "California",
+          "away_abbr": "SE Louisiana",
+          "home_abbr": "California",
+          "gameday": "2026-12-10",
+          "weekday": "Thursday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 11.5,
+          "line_total": 135.5,
+          "our_spread": 15.8,
+          "our_total": 151.4,
+          "spread_edge": 4.3,
+          "total_edge": 15.9,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "California -11.5",
+          "pick_total_label": null,
+          "pick_total_note": "No play -- our total is too far from the market to trust.",
+          "spread_labels": {
+            "home": "California -11.5",
+            "away": "SE Louisiana +11.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        }
+      ],
+      "parlay": null
     }
   }
 }
