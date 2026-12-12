@@ -1,40 +1,118 @@
 {
   "sport": "ncaab",
   "season": 2027,
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "preseason": false,
   "experimental_note": null,
-  "generated": "2026-12-10 21:39 PST",
+  "generated": "2026-12-11 21:39 PST",
   "disclaimer": "Model probabilities for entertainment. Our backtest shows no proven edge vs the closing line \u2014 track record published openly.",
-  "parlay": null,
+  "parlay": {
+    "legs": [
+      {
+        "game": "Montana State @ San Diego State",
+        "market": "total",
+        "label": "Over 146.5",
+        "prob": 0.508
+      },
+      {
+        "game": "Lamar @ Oregon State",
+        "market": "spread",
+        "label": "Lamar +29.5",
+        "prob": 0.5
+      },
+      {
+        "game": "Montana State @ San Diego State",
+        "market": "spread",
+        "label": "San Diego State -14.5",
+        "prob": 0.5
+      }
+    ],
+    "combined_prob": 0.127,
+    "fair_odds": "+687",
+    "book_pays": "+600"
+  },
   "picks": [
     {
-      "away": "SE Louisiana",
-      "home": "California",
-      "away_abbr": "SE Louisiana",
-      "home_abbr": "California",
-      "gameday": "2026-12-10",
-      "weekday": "Thursday",
+      "away": "Lamar",
+      "home": "Oregon State",
+      "away_abbr": "Lamar",
+      "home_abbr": "Oregon State",
+      "gameday": "2026-12-11",
+      "weekday": "Friday",
       "neutral": false,
       "preseason": false,
-      "line_spread": 11.5,
-      "line_total": 135.5,
-      "our_spread": 15.8,
-      "our_total": 151.4,
-      "spread_edge": 4.3,
-      "total_edge": 15.9,
-      "pick_spread": "home",
+      "line_spread": 29.5,
+      "line_total": 205.5,
+      "our_spread": 20.5,
+      "our_total": 171.8,
+      "spread_edge": -9.0,
+      "total_edge": -33.7,
+      "pick_spread": "away",
       "pick_total": null,
-      "pick_spread_label": "California -11.5",
+      "pick_spread_label": "Lamar +29.5",
       "pick_total_label": null,
       "pick_total_note": "No play -- our total is too far from the market to trust.",
       "spread_labels": {
-        "home": "California -11.5",
-        "away": "SE Louisiana +11.5"
+        "home": "Oregon State -29.5",
+        "away": "Lamar +29.5"
+      },
+      "cover_prob": 0.5,
+      "ou_prob": null
+    },
+    {
+      "away": "Montana State",
+      "home": "San Diego State",
+      "away_abbr": "Montana State",
+      "home_abbr": "San Diego State",
+      "gameday": "2026-12-11",
+      "weekday": "Friday",
+      "neutral": false,
+      "preseason": false,
+      "line_spread": 14.5,
+      "line_total": 146.5,
+      "our_spread": 16.5,
+      "our_total": 149.8,
+      "spread_edge": 2.0,
+      "total_edge": 3.3,
+      "pick_spread": "home",
+      "pick_total": "over",
+      "pick_spread_label": "San Diego State -14.5",
+      "pick_total_label": "Over 146.5",
+      "pick_total_note": null,
+      "spread_labels": {
+        "home": "San Diego State -14.5",
+        "away": "Montana State +14.5"
+      },
+      "cover_prob": 0.5,
+      "ou_prob": 0.508
+    },
+    {
+      "away": "Northern Iowa",
+      "home": "UC Irvine",
+      "away_abbr": "Northern Iowa",
+      "home_abbr": "UC Irvine",
+      "gameday": "2026-12-11",
+      "weekday": "Friday",
+      "neutral": false,
+      "preseason": false,
+      "line_spread": 7.5,
+      "line_total": 174.0,
+      "our_spread": 16.0,
+      "our_total": 147.2,
+      "spread_edge": 8.5,
+      "total_edge": -26.8,
+      "pick_spread": "home",
+      "pick_total": null,
+      "pick_spread_label": "UC Irvine -7.5",
+      "pick_total_label": null,
+      "pick_total_note": "No play -- our total is too far from the market to trust.",
+      "spread_labels": {
+        "home": "UC Irvine -7.5",
+        "away": "Northern Iowa +7.5"
       },
       "cover_prob": 0.5,
       "ou_prob": null
     }
   ],
-  "odds_snapshot": "2026-12-10"
+  "odds_snapshot": "2026-12-11"
 }
