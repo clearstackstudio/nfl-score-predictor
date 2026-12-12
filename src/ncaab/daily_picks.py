@@ -11,6 +11,13 @@ site/data/ncaab_season_2027.json, which grade_day.py later grades.
 Honesty rules (same as the rest of this repo):
   - The betting line is NEVER a model input, anywhere. It is only the
     benchmark the picks are compared against.
+  - A game that has already tipped -- at odds-capture time or at
+    generation time -- is NEVER published (commence-time guard, added
+    2026-12-12 after the Dec 8-11 boards were built from an 8:39 PM PT
+    capture of games that had tipped at 6:30-7:02 PM PT, i.e. in-game
+    lines published as pregame picks; Bryant chose fix-only, so the
+    Dec 8-11 record stands as published and this guard prevents a
+    recurrence).
   - Prediction precedes update; games train in chronological order.
   - Exhibition/preseason games are excluded from training and flagged
     experimental in the output (the model was validated on
@@ -394,14 +401,51 @@ def main() -> None:
         sys.exit(1)
     snap_date, odds = snap
 
+    # Commence-time guard (2026-12-12): a game is publishable only if it
+    # tips AFTER both the odds capture and this generation run. The
+    # cutoff is the later of the two, so a line captured pre-tip still
+    # cannot be published post-tip.
+    now_pt = datetime.datetime.now(PT)
+    cutoff = now_pt
+    cap_raw = odds.get("captured_at_utc") or odds.get("odds_captured_at_utc")
+    if cap_raw:
+        cap = datetime.datetime.fromisoformat(cap_raw)
+        if cap.tzinfo is None:
+            cap = cap.replace(tzinfo=datetime.timezone.utc)
+        if cap > cutoff:
+            cutoff = cap
+    cutoff_pt = cutoff.astimezone(PT)
+    cand_days = (target, target + datetime.timedelta(days=1))
+    unstarted_by_day: dict[datetime.date, list[dict]] = {}
+    started_skips = 0
+    for g in odds.get("games", []):
+        if not g.get("commence_time"):
+            continue
+        ct = datetime.datetime.fromisoformat(g["commence_time"])
+        if ct <= cutoff:
+            if pt_date(g["commence_time"]) in cand_days:
+                started_skips += 1
+                print(f"  GUARD: skip {g['away_team']} @ {g['home_team']} "
+                      f"-- tipped {ct.astimezone(PT):%Y-%m-%d %H:%M %Z}, "
+                      f"not after the {cutoff_pt:%Y-%m-%d %H:%M %Z} cutoff")
+            continue
+        unstarted_by_day.setdefault(pt_date(g["commence_time"]),
+                                    []).append(g)
+    if started_skips:
+        print(f"GUARD: excluded {started_skips} already-started game(s) "
+              f"from snapshot {snap_date}")
+
     game_date = None
     day_games: list[dict] = []
-    for cand in (target, target + datetime.timedelta(days=1)):
-        gs = [g for g in odds.get("games", [])
-              if g.get("commence_time") and pt_date(g["commence_time"]) == cand]
-        if gs:
-            game_date, day_games = cand, gs
+    for cand in cand_days:
+        if unstarted_by_day.get(cand):
+            game_date, day_games = cand, unstarted_by_day[cand]
             break
+    if game_date is not None:
+        # Fail loud rather than publish a started game if the filter
+        # above is ever bypassed or edited away.
+        assert all(datetime.datetime.fromisoformat(g["commence_time"]) > cutoff
+                   for g in day_games), "board contains a started game"
     if game_date is None:
         # Rankings still refresh on no-game days: they are the model's
         # current state (e.g. preseason ratings carried across the
