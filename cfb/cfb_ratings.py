@@ -16,10 +16,12 @@ College-specific parameters (empirically tunable, documented honestly):
     WINDOW_GAMES   = 12   (about one college season of trailing games)
     CARRYOVER      = 0.4  (portal-era roster turnover -> less prior weight
                            than the NFL's 0.5)
-    TOTAL_SHRINKAGE = 0.7 (predicted totals are shrunk 30% toward the
-                           scoring mean; validated walk-forward 2014-2025
-                           in the 2026-10-12 improvement diagnostic —
-                           total RMSE improved in 11/11 seasons)
+    TOTAL_SHRINKAGE = 0.4 (predicted totals are shrunk 60% toward the
+                           scoring mean; 0.7 adopted 2026-10-12 on the
+                           walk-forward diagnostic, tightened to 0.4 on
+                           2026-12-11 after the pre-registered C1 live
+                           shadow, Weeks 10-14: totals RMSE 16.17 -> 15.93,
+                           O/U winners +1.0/week vs live)
 
 Ordering note (corrected 2026-10-12): all chronological sorts in this
 module are by (season, date, game_id) — NOT week number. CFBD postseason
@@ -47,9 +49,15 @@ CARRYOVER = 0.4
 # total = epa_const + TOTAL_SHRINKAGE * (ppa_sum * exp_plays). Adopted
 # 2026-10-12 (Bryant, on the pre-registered CFB improvement diagnostic):
 # walk-forward s=0.7 improved total RMSE in 11/11 seasons (18.73 -> 17.73
-# pooled) with OU% unchanged. Margins are unaffected (the spread uses
-# the PPA difference, which shrinkage does not touch).
-TOTAL_SHRINKAGE = 0.7
+# pooled) with OU% unchanged. Tightened to s=0.4 on 2026-12-11 (Bryant,
+# adopting CFB Study #1 arm C1 after its pre-registered live shadow,
+# Weeks 10-14, 248 games: totals RMSE 16.17 -> 15.93 and O/U winners
+# 15.6 -> 16.6/week vs live; caveat: C1 fires more totals plays than
+# live, 180 vs 155 over the window). Margins are unaffected (the spread
+# uses the PPA difference, which shrinkage does not touch). The C2 arm
+# (margin shrinkage to 0.75) was killed at the same settle: margin RMSE
+# improved but ATS winners fell 2.4/week, outside the 1.0 guardrail.
+TOTAL_SHRINKAGE = 0.4
 # Recency: a game's weight halves every 8 games (same as the NFL model).
 RECENCY_HALF_LIFE = 8
 _RECENCY_DECAY = 0.5 ** (1.0 / RECENCY_HALF_LIFE)
