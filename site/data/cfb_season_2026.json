@@ -15164,6 +15164,41 @@
         }
       ],
       "parlay": null
+    },
+    "15": {
+      "generated": "2026-12-11 09:42 PST",
+      "complete": false,
+      "picks": [
+        {
+          "away": "Navy",
+          "home": "Army",
+          "away_abbr": "Navy",
+          "home_abbr": "Army",
+          "gameday": "2026-12-12",
+          "weekday": "Saturday",
+          "neutral": true,
+          "line_spread": -2.8,
+          "line_total": 37.25,
+          "our_spread": -0.7,
+          "our_total": 63.5,
+          "wind_mph": null,
+          "wind_adj_pts": 0.0,
+          "spread_edge": 2.1,
+          "total_edge": 26.2,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Army +2.75",
+          "pick_total_label": null,
+          "pick_total_note": "No play \u2014 our total is too far from the market to trust.",
+          "spread_labels": {
+            "home": "Army +2.75",
+            "away": "Navy -2.75"
+          },
+          "cover_prob": 0.502,
+          "ou_prob": null
+        }
+      ],
+      "parlay": null
     }
   }
 }
