@@ -11588,8 +11588,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "San Antonio Spurs",
@@ -11616,10 +11616,16 @@
             "away": "San Antonio Spurs -2"
           },
           "cover_prob": 0.515,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 94.0,
+            "away_score": 84.0,
+            "ats": "win"
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-11 23:40 PST"
     },
     "2026-12-12": {
       "date": "2026-12-12",
