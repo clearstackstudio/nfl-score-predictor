@@ -7,12 +7,23 @@ probabilities. Output: site/data/picks.json for the website.
 
 The market line comes from the nflverse schedule (spread_line/total_line).
 Our numbers never use the line as an input.
+
+Freeze rule (2026-12-13): on a re-run, a game that has already kicked
+off -- final or in progress -- keeps its previously published card
+byte-for-byte. A refresh may never recompute a started game's line,
+pick, or probabilities: the public record must show the pick exactly as
+published. (Week 14 instance: the Friday refresh rewrote Thursday's
+MIN @ NE card from the published NE +5.5 / our total 36.5 to NE +4.5 /
+36.4 with the grade already attached. Bryant chose guards-forward, so
+that card stays as it now shows; this freeze prevents a recurrence.)
 """
 from __future__ import annotations
 
+import datetime
 import json
 import math
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import pandas as pd
 
@@ -30,6 +41,25 @@ SEASON = 2026
 
 def normal_cdf(x: float) -> float:
     return 0.5 * (1.0 + math.erf(x / math.sqrt(2.0)))
+
+
+def kickoff_passed(gameday: str, gametime) -> bool:
+    """True once the game's scheduled kickoff is not in the future.
+
+    nflverse gametime is Eastern ("13:00" = 1 PM ET), the same
+    convention the wind fetcher uses. A missing/unparseable time
+    returns False (regenerate) rather than freezing on a guess.
+    """
+    if gametime is None or (isinstance(gametime, float)
+                             and math.isnan(gametime)):
+        gametime = "13:00"
+    hhmm = str(gametime)[:5]
+    try:
+        ko = datetime.datetime.fromisoformat(
+            f"{gameday}T{hhmm}").replace(tzinfo=ZoneInfo("America/New_York"))
+    except ValueError:
+        return False
+    return ko <= datetime.datetime.now(datetime.timezone.utc)
 
 
 MARGIN_SD = 14.5  # backtest RMSE of (actual margin - our margin), 2021-2024
@@ -440,6 +470,16 @@ def main() -> None:
     kickoff_winds = fetch_kickoff_winds(wx_games)
     for _, g in upcoming.sort_values("gameday").iterrows():
         home, away = g["home_team"], g["away_team"]
+        # Freeze rule (see module docstring): a game that has already
+        # kicked off keeps its previously published card byte-for-byte.
+        # Only unstarted games regenerate.
+        old = old_results.get((home, away, str(g["gameday"])))
+        if old and (old.get("result")
+                    or kickoff_passed(str(g["gameday"]), g.get("gametime"))):
+            picks.append(old)
+            print(f"  frozen as published (already kicked off): "
+                  f"{away} @ {home}")
+            continue
         if home not in off or away not in off:
             continue
         exp_home_off = off[home] + deff[away] + qadj.get(home, 0.0)
@@ -529,12 +569,9 @@ def main() -> None:
             "home_qb": qb_over_names.get(g["home_team"]) or g.get("home_qb_name"),
             "away_qb": qb_over_names.get(g["away_team"]) or g.get("away_qb_name"),
         }
-        # Game identity is teams + gameday. A graded result carries over
-        # even when the line moved — the final score is already decided
-        # (graded against the line at publish time).
-        old = old_results.get((home, away, str(g["gameday"])))
-        if old and old.get("result"):
-            pick["result"] = old["result"]
+        # No result carry-over at this point: a game with a result has
+        # kicked off, so the freeze above already kept its published
+        # card verbatim. An unstarted game has no result to carry.
         picks.append(pick)
 
     # Parlay consistency rule (Bryant, 2026-10-19): the parlay must never

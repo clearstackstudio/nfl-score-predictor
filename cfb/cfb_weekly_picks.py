@@ -124,6 +124,23 @@ def _gameday_et(start: str) -> dict:
         return {"gameday": str(start)[:10], "weekday": ""}
 
 
+def _started(start: str, now: pd.Timestamp) -> bool:
+    """True once a game's CFBD startDate (UTC) is not in the future.
+
+    Start-time guard (2026-12-13): a kicked-off game that CFBD has not
+    yet marked completed must be frozen, not regenerated with fresh
+    in-game lines. An unparseable startDate returns False (regenerate)
+    rather than freezing on a guess.
+    """
+    try:
+        dt = pd.Timestamp(start)
+        if dt.tzinfo is None:
+            dt = dt.tz_localize("UTC")
+        return bool(dt <= now)
+    except Exception:
+        return False
+
+
 def pick_spread_label(pick_side, line_margin, home, away):
     if not pick_side:
         return None
@@ -314,8 +331,16 @@ def main() -> None:
 
     import statistics
     picks = []
+    # Start-time guard (2026-12-13): a game that has kicked off but is
+    # not yet marked completed is frozen, same as a completed game --
+    # the carry-over below preserves its published card instead of this
+    # loop regenerating it with fresh (in-game) lines. Bowl season's
+    # weekday daytime kickoffs are the case this protects.
+    frozen_keys = set()
+    now_utc = pd.Timestamp.now("UTC")
     for g in sched:
-        if g.get("completed"):
+        if g.get("completed") or _started(g.get("startDate", ""), now_utc):
+            frozen_keys.add((g["awayTeam"], g["homeTeam"]))
             continue
         if g.get("homeClassification") != "fbs" or g.get("awayClassification") != "fbs":
             continue
@@ -403,8 +428,13 @@ def main() -> None:
     if same_week:
         have = {(p["away"], p["home"]) for p in picks}
         for op in old_doc.get("picks", []):
-            if op.get("result") and (op["away"], op["home"]) not in have:
-                picks.append(op)  # already final: keep published pick + grade
+            key = (op["away"], op["home"])
+            if key in have:
+                continue
+            if op.get("result") or key in frozen_keys:
+                # Already final, or kicked off and still in progress:
+                # keep the published card exactly as published.
+                picks.append(op)
 
     if not PUBLISH_PARLAY:
         parlay = None
@@ -418,8 +448,8 @@ def main() -> None:
         # Parlay of the week: 3 highest-probability legs.
         legs = []
         for p in picks:
-            if p.get("result"):
-                continue  # already final: never a live parlay leg
+            if p.get("result") or (p["away"], p["home"]) in frozen_keys:
+                continue  # already started: never a live parlay leg
             game = f"{p['away']} @ {p['home']}"
             if p["pick_spread"]:
                 legs.append({"game": game, "market": "spread",
