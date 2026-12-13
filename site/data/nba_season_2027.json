@@ -11878,6 +11878,204 @@
         "fair_odds": "+663",
         "book_pays": "+600"
       }
+    },
+    "2026-12-13": {
+      "date": "2026-12-13",
+      "generated": "2026-12-12 21:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Boston Celtics",
+          "home": "Brooklyn Nets",
+          "away_abbr": "Boston Celtics",
+          "home_abbr": "Brooklyn Nets",
+          "gameday": "2026-12-13",
+          "weekday": "Sunday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -8.5,
+          "line_total": 212.0,
+          "our_spread": -8.9,
+          "our_total": 221.4,
+          "spread_edge": -0.4,
+          "total_edge": 9.4,
+          "pick_spread": null,
+          "pick_total": null,
+          "pick_spread_label": null,
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Brooklyn Nets +8.5",
+            "away": "Boston Celtics -8.5"
+          },
+          "cover_prob": null,
+          "ou_prob": null
+        },
+        {
+          "away": "Toronto Raptors",
+          "home": "Oklahoma City Thunder",
+          "away_abbr": "Toronto Raptors",
+          "home_abbr": "Oklahoma City Thunder",
+          "gameday": "2026-12-13",
+          "weekday": "Sunday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 4.5,
+          "line_total": 223.5,
+          "our_spread": 4.4,
+          "our_total": 228.9,
+          "spread_edge": -0.1,
+          "total_edge": 5.4,
+          "pick_spread": null,
+          "pick_total": null,
+          "pick_spread_label": null,
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Oklahoma City Thunder -4.5",
+            "away": "Toronto Raptors +4.5"
+          },
+          "cover_prob": null,
+          "ou_prob": null
+        },
+        {
+          "away": "Detroit Pistons",
+          "home": "Indiana Pacers",
+          "away_abbr": "Detroit Pistons",
+          "home_abbr": "Indiana Pacers",
+          "gameday": "2026-12-13",
+          "weekday": "Sunday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 1.0,
+          "line_total": 218.0,
+          "our_spread": -2.0,
+          "our_total": 227.4,
+          "spread_edge": -3.0,
+          "total_edge": 9.4,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Detroit Pistons +1",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Indiana Pacers -1",
+            "away": "Detroit Pistons +1"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        },
+        {
+          "away": "Houston Rockets",
+          "home": "Chicago Bulls",
+          "away_abbr": "Houston Rockets",
+          "home_abbr": "Chicago Bulls",
+          "gameday": "2026-12-13",
+          "weekday": "Sunday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -10.5,
+          "line_total": 226.0,
+          "our_spread": -5.2,
+          "our_total": 244.1,
+          "spread_edge": 5.3,
+          "total_edge": 18.1,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Chicago Bulls +10.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Chicago Bulls +10.5",
+            "away": "Houston Rockets -10.5"
+          },
+          "cover_prob": 0.521,
+          "ou_prob": null
+        },
+        {
+          "away": "Los Angeles Clippers",
+          "home": "San Antonio Spurs",
+          "away_abbr": "Los Angeles Clippers",
+          "home_abbr": "San Antonio Spurs",
+          "gameday": "2026-12-13",
+          "weekday": "Sunday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 7.0,
+          "line_total": 221.5,
+          "our_spread": 12.0,
+          "our_total": 226.2,
+          "spread_edge": 5.0,
+          "total_edge": 4.7,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "San Antonio Spurs -7",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "San Antonio Spurs -7",
+            "away": "Los Angeles Clippers +7"
+          },
+          "cover_prob": 0.516,
+          "ou_prob": null
+        },
+        {
+          "away": "New Orleans Pelicans",
+          "home": "Sacramento Kings",
+          "away_abbr": "New Orleans Pelicans",
+          "home_abbr": "Sacramento Kings",
+          "gameday": "2026-12-13",
+          "weekday": "Sunday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -3.5,
+          "line_total": 230.5,
+          "our_spread": -0.6,
+          "our_total": 238.2,
+          "spread_edge": 2.9,
+          "total_edge": 7.7,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Sacramento Kings +3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Sacramento Kings +3.5",
+            "away": "New Orleans Pelicans -3.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Houston Rockets @ Chicago Bulls",
+            "market": "spread",
+            "label": "Chicago Bulls +10.5",
+            "prob": 0.521
+          },
+          {
+            "game": "Los Angeles Clippers @ San Antonio Spurs",
+            "market": "spread",
+            "label": "San Antonio Spurs -7",
+            "prob": 0.516
+          },
+          {
+            "game": "Detroit Pistons @ Indiana Pacers",
+            "market": "spread",
+            "label": "Detroit Pistons +1",
+            "prob": 0.5
+          }
+        ],
+        "combined_prob": 0.134,
+        "fair_odds": "+646",
+        "book_pays": "+600"
+      }
     }
   }
 }
