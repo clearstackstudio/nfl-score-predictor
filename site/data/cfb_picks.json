@@ -32,7 +32,12 @@
         "away": "Navy -2.75"
       },
       "cover_prob": 0.502,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 27,
+        "away_score": 24,
+        "ats": "win"
+      }
     }
   ]
 }

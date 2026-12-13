@@ -15167,7 +15167,7 @@
     },
     "15": {
       "generated": "2026-12-11 09:42 PST",
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Navy",
@@ -15195,7 +15195,12 @@
             "away": "Navy -2.75"
           },
           "cover_prob": 0.502,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 27,
+            "away_score": 24,
+            "ats": "win"
+          }
         }
       ],
       "parlay": null
