@@ -1,0 +1,177 @@
+{
+  "id": "2026-12-14",
+  "title": "Weekly recap \u2014 Dec 14, 2026",
+  "period_label": "NFL Week 13 \u00b7 CFB Week 15 \u00b7 NBA 2026-12-13 \u00b7 NCAAB 2026-12-13",
+  "published": "2026-12-14",
+  "covers": [
+    {
+      "sport": "nfl",
+      "period": "13"
+    },
+    {
+      "sport": "cfb",
+      "period": "15"
+    },
+    {
+      "sport": "nba",
+      "period": "2026-12-13"
+    },
+    {
+      "sport": "ncaab",
+      "period": "2026-12-13"
+    }
+  ],
+  "overall": {
+    "ats": [
+      13,
+      31,
+      0
+    ],
+    "ou": [
+      15,
+      14,
+      0
+    ]
+  },
+  "sports": [
+    {
+      "sport": "nfl",
+      "label": "NFL",
+      "period": "Week 13",
+      "ats": [
+        5,
+        8,
+        0
+      ],
+      "ou": [
+        5,
+        3,
+        0
+      ],
+      "n_picks": 14
+    },
+    {
+      "sport": "cfb",
+      "label": "CFB",
+      "period": "Week 15",
+      "ats": [
+        1,
+        0,
+        0
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ],
+      "n_picks": 1
+    },
+    {
+      "sport": "nba",
+      "label": "NBA",
+      "period": "2026-12-13",
+      "ats": [
+        1,
+        3,
+        0
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ],
+      "n_picks": 6
+    },
+    {
+      "sport": "ncaab",
+      "label": "NCAAB",
+      "period": "2026-12-13",
+      "ats": [
+        6,
+        20,
+        0
+      ],
+      "ou": [
+        10,
+        11,
+        0
+      ],
+      "n_picks": 27
+    }
+  ],
+  "best_call": {
+    "label": "Western Illinois +32.5",
+    "kind": "spread",
+    "edge": -12.9,
+    "prob": 0.5,
+    "game": "Western Illinois at Iowa",
+    "score": "49.0\u201376.0",
+    "sport": "NCAAB",
+    "period": "2026-12-13"
+  },
+  "worst_miss": {
+    "label": "Under 43.5",
+    "kind": "total",
+    "edge": -4.2,
+    "prob": 0.526,
+    "game": "GB at NO",
+    "score": "33\u201320",
+    "sport": "NFL",
+    "period": "Week 13"
+  },
+  "observation": "Rough week \u2014 28-45 across 73 decided picks. No spin: the model was wrong more than it was right. Totals detail: NFL totals 5-3; NCAAB totals 10-11. NCAAB spreads were the damage at 6-20.",
+  "season_to_date": {
+    "nfl": {
+      "label": "NFL",
+      "ats": [
+        64,
+        78,
+        5
+      ],
+      "ou": [
+        51,
+        42,
+        0
+      ]
+    },
+    "cfb": {
+      "label": "CFB",
+      "ats": [
+        225,
+        202,
+        8
+      ],
+      "ou": [
+        142,
+        157,
+        2
+      ]
+    },
+    "nba": {
+      "label": "NBA",
+      "ats": [
+        138,
+        151,
+        8
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ncaab": {
+      "label": "NCAAB",
+      "ats": [
+        386,
+        369,
+        60
+      ],
+      "ou": [
+        272,
+        283,
+        49
+      ]
+    }
+  }
+}
