@@ -12113,6 +12113,231 @@
         "fair_odds": "+646",
         "book_pays": "+600"
       }
+    },
+    "2026-12-14": {
+      "date": "2026-12-14",
+      "generated": "2026-12-13 21:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Toronto Raptors",
+          "home": "Charlotte Hornets",
+          "away_abbr": "Toronto Raptors",
+          "home_abbr": "Charlotte Hornets",
+          "gameday": "2026-12-14",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -1.5,
+          "line_total": 210.5,
+          "our_spread": 3.2,
+          "our_total": 210.7,
+          "spread_edge": 4.7,
+          "total_edge": 0.2,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Charlotte Hornets +1.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Charlotte Hornets +1.5",
+            "away": "Toronto Raptors -1.5"
+          },
+          "cover_prob": 0.512,
+          "ou_prob": null
+        },
+        {
+          "away": "Philadelphia 76ers",
+          "home": "Orlando Magic",
+          "away_abbr": "Philadelphia 76ers",
+          "home_abbr": "Orlando Magic",
+          "gameday": "2026-12-14",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -2.5,
+          "line_total": 210.5,
+          "our_spread": 4.0,
+          "our_total": 221.5,
+          "spread_edge": 6.5,
+          "total_edge": 11.0,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Orlando Magic +2.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Orlando Magic +2.5",
+            "away": "Philadelphia 76ers -2.5"
+          },
+          "cover_prob": 0.52,
+          "ou_prob": null
+        },
+        {
+          "away": "Washington Wizards",
+          "home": "Boston Celtics",
+          "away_abbr": "Washington Wizards",
+          "home_abbr": "Boston Celtics",
+          "gameday": "2026-12-14",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 11.5,
+          "line_total": 213.5,
+          "our_spread": 13.6,
+          "our_total": 212.8,
+          "spread_edge": 2.1,
+          "total_edge": -0.7,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Boston Celtics -11.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Boston Celtics -11.5",
+            "away": "Washington Wizards +11.5"
+          },
+          "cover_prob": 0.501,
+          "ou_prob": null
+        },
+        {
+          "away": "Miami Heat",
+          "home": "Chicago Bulls",
+          "away_abbr": "Miami Heat",
+          "home_abbr": "Chicago Bulls",
+          "gameday": "2026-12-14",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -8.0,
+          "line_total": 235.5,
+          "our_spread": -2.1,
+          "our_total": 243.2,
+          "spread_edge": 5.9,
+          "total_edge": 7.7,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Chicago Bulls +8",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Chicago Bulls +8",
+            "away": "Miami Heat -8"
+          },
+          "cover_prob": 0.523,
+          "ou_prob": null
+        },
+        {
+          "away": "Milwaukee Bucks",
+          "home": "Dallas Mavericks",
+          "away_abbr": "Milwaukee Bucks",
+          "home_abbr": "Dallas Mavericks",
+          "gameday": "2026-12-14",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 7.5,
+          "line_total": 230.5,
+          "our_spread": 13.8,
+          "our_total": 233.6,
+          "spread_edge": 6.3,
+          "total_edge": 3.1,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Dallas Mavericks -7.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Dallas Mavericks -7.5",
+            "away": "Milwaukee Bucks +7.5"
+          },
+          "cover_prob": 0.521,
+          "ou_prob": null
+        },
+        {
+          "away": "Golden State Warriors",
+          "home": "Memphis Grizzlies",
+          "away_abbr": "Golden State Warriors",
+          "home_abbr": "Memphis Grizzlies",
+          "gameday": "2026-12-14",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -1.5,
+          "line_total": 223.5,
+          "our_spread": 5.9,
+          "our_total": 222.7,
+          "spread_edge": 7.4,
+          "total_edge": -0.8,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Memphis Grizzlies +1.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Memphis Grizzlies +1.5",
+            "away": "Golden State Warriors -1.5"
+          },
+          "cover_prob": 0.516,
+          "ou_prob": null
+        },
+        {
+          "away": "Atlanta Hawks",
+          "home": "Phoenix Suns",
+          "away_abbr": "Atlanta Hawks",
+          "home_abbr": "Phoenix Suns",
+          "gameday": "2026-12-14",
+          "weekday": "Monday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 2.5,
+          "line_total": 222.5,
+          "our_spread": 1.5,
+          "our_total": 224.6,
+          "spread_edge": -1.0,
+          "total_edge": 2.1,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Atlanta Hawks +2.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Phoenix Suns -2.5",
+            "away": "Atlanta Hawks +2.5"
+          },
+          "cover_prob": 0.51,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Miami Heat @ Chicago Bulls",
+            "market": "spread",
+            "label": "Chicago Bulls +8",
+            "prob": 0.523
+          },
+          {
+            "game": "Milwaukee Bucks @ Dallas Mavericks",
+            "market": "spread",
+            "label": "Dallas Mavericks -7.5",
+            "prob": 0.521
+          },
+          {
+            "game": "Philadelphia 76ers @ Orlando Magic",
+            "market": "spread",
+            "label": "Orlando Magic +2.5",
+            "prob": 0.52
+          }
+        ],
+        "combined_prob": 0.142,
+        "fair_odds": "+604",
+        "book_pays": "+600"
+      }
     }
   }
 }
