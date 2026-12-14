@@ -5732,7 +5732,7 @@
       }
     },
     "14": {
-      "generated": "2026-12-11 09:41 PST",
+      "generated": "2026-12-13 01:03 PST",
       "complete": false,
       "picks": [
         {
@@ -5788,8 +5788,8 @@
           "total_edge": 5.1,
           "qb_adj_home": -0.3,
           "qb_adj_away": 3.1,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 9,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "away",
           "pick_total": "over",
@@ -5803,7 +5803,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.524,
           "home_qb": "Jacoby Brissett",
-          "away_qb": "Baker Mayfield"
+          "away_qb": "Baker Mayfield",
+          "result": {
+            "home_score": 32,
+            "away_score": 33,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "New Orleans Saints",
@@ -5820,8 +5826,8 @@
           "total_edge": -1.5,
           "qb_adj_home": 0.0,
           "qb_adj_away": -3.2,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 4,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": null,
           "pick_total": "under",
@@ -5835,7 +5841,12 @@
           "cover_prob": null,
           "ou_prob": 0.51,
           "home_qb": "Bryce Young",
-          "away_qb": "Spencer Rattler"
+          "away_qb": "Spencer Rattler",
+          "result": {
+            "home_score": 52,
+            "away_score": 35,
+            "ou": "loss"
+          }
         },
         {
           "away": "Atlanta Falcons",
@@ -5845,15 +5856,15 @@
           "gameday": "2026-12-13",
           "weekday": "Sunday",
           "line_spread": 3.0,
-          "line_total": 35.5,
+          "line_total": 36.5,
           "our_spread": 5.9,
           "our_total": 36.1,
           "spread_edge": 2.9,
-          "total_edge": 0.6,
+          "total_edge": -0.4,
           "qb_adj_home": 1.2,
           "qb_adj_away": -0.7,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 9,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "home",
           "pick_total": null,
@@ -5867,7 +5878,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "home_qb": "Shedeur Sanders",
-          "away_qb": "Andy Dalton"
+          "away_qb": "Andy Dalton",
+          "result": {
+            "home_score": 27,
+            "away_score": 13,
+            "ats": "win"
+          }
         },
         {
           "away": "Tennessee Titans",
@@ -5899,7 +5915,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.51,
           "home_qb": "Jared Goff",
-          "away_qb": "Cam Ward"
+          "away_qb": "Cam Ward",
+          "result": {
+            "home_score": 31,
+            "away_score": 24,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Chicago Bears",
@@ -5908,30 +5930,34 @@
           "home_abbr": "MIA",
           "gameday": "2026-12-13",
           "weekday": "Sunday",
-          "line_spread": -15.5,
-          "line_total": 40.5,
+          "line_spread": -16.5,
+          "line_total": 39.5,
           "our_spread": -16.1,
-          "our_total": 46.0,
-          "spread_edge": -0.6,
-          "total_edge": 5.5,
+          "our_total": 40.3,
+          "spread_edge": 0.4,
+          "total_edge": 0.8,
           "qb_adj_home": 0.0,
           "qb_adj_away": 3.1,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 16,
+          "wind_adj_pts": -5.7,
           "indoor_adj_pts": 0.0,
-          "pick_spread": "away",
-          "pick_total": "over",
+          "pick_spread": null,
+          "pick_total": null,
           "pick_total_note": null,
-          "pick_spread_label": "CHI -15.5",
-          "pick_total_label": "Over 40.5",
+          "pick_spread_label": null,
+          "pick_total_label": null,
           "spread_labels": {
-            "home": "MIA +15.5",
-            "away": "CHI -15.5"
+            "home": "MIA +16.5",
+            "away": "CHI -16.5"
           },
-          "cover_prob": 0.5,
-          "ou_prob": 0.512,
+          "cover_prob": null,
+          "ou_prob": null,
           "home_qb": "Kyle McCord",
-          "away_qb": "Caleb Williams"
+          "away_qb": "Caleb Williams",
+          "result": {
+            "home_score": 23,
+            "away_score": 29
+          }
         },
         {
           "away": "Denver Broncos",
@@ -5948,8 +5974,8 @@
           "total_edge": 5.5,
           "qb_adj_home": 3.1,
           "qb_adj_away": 0.0,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 9,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "away",
           "pick_total": "over",
@@ -5963,7 +5989,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.512,
           "home_qb": "Geno Smith",
-          "away_qb": "Bo Nix"
+          "away_qb": "Bo Nix",
+          "result": {
+            "home_score": 22,
+            "away_score": 24,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Indianapolis Colts",
@@ -5980,8 +6012,8 @@
           "total_edge": -5.1,
           "qb_adj_home": -0.8,
           "qb_adj_away": 3.0,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 8,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "away",
           "pick_total": "under",
@@ -5995,7 +6027,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.524,
           "home_qb": "Joe Milton III",
-          "away_qb": "Anthony Richardson"
+          "away_qb": "Anthony Richardson",
+          "result": {
+            "home_score": 0,
+            "away_score": 27,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Houston Texans",
@@ -6005,29 +6043,35 @@
           "gameday": "2026-12-13",
           "weekday": "Sunday",
           "line_spread": -3.0,
-          "line_total": 44.5,
+          "line_total": 45.5,
           "our_spread": -8.4,
-          "our_total": 39.3,
+          "our_total": 38.8,
           "spread_edge": -5.4,
-          "total_edge": -5.2,
+          "total_edge": -6.7,
           "qb_adj_home": -3.1,
           "qb_adj_away": 0.0,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 10,
+          "wind_adj_pts": -0.5,
           "indoor_adj_pts": 0.0,
           "pick_spread": "away",
           "pick_total": "under",
           "pick_total_note": null,
           "pick_spread_label": "HOU -3",
-          "pick_total_label": "Under 44.5",
+          "pick_total_label": "Under 45.5",
           "spread_labels": {
             "home": "WAS +3",
             "away": "HOU -3"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.521,
+          "ou_prob": 0.5,
           "home_qb": "Jayden Daniels",
-          "away_qb": "C.J. Stroud"
+          "away_qb": "C.J. Stroud",
+          "result": {
+            "home_score": 22,
+            "away_score": 19,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Los Angeles Chargers",
@@ -6059,7 +6103,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.515,
           "home_qb": "Fernando Mendoza",
-          "away_qb": "Justin Herbert"
+          "away_qb": "Justin Herbert",
+          "result": {
+            "home_score": 18,
+            "away_score": 41,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Kansas City Chiefs",
@@ -6069,21 +6119,21 @@
           "gameday": "2026-12-13",
           "weekday": "Sunday",
           "line_spread": -2.5,
-          "line_total": 47.5,
+          "line_total": 48.5,
           "our_spread": -4.7,
           "our_total": 54.5,
           "spread_edge": -2.2,
-          "total_edge": 7.0,
+          "total_edge": 6.0,
           "qb_adj_home": 0.0,
           "qb_adj_away": 3.1,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 5,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "away",
           "pick_total": "over",
           "pick_total_note": null,
           "pick_spread_label": "KC -2.5",
-          "pick_total_label": "Over 47.5",
+          "pick_total_label": "Over 48.5",
           "spread_labels": {
             "home": "CIN +2.5",
             "away": "KC -2.5"
@@ -6091,7 +6141,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.5,
           "home_qb": "Joe Burrow",
-          "away_qb": "Patrick Mahomes"
+          "away_qb": "Patrick Mahomes",
+          "result": {
+            "home_score": 30,
+            "away_score": 20,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "New York Giants",
@@ -6100,30 +6156,36 @@
           "home_abbr": "SEA",
           "gameday": "2026-12-13",
           "weekday": "Sunday",
-          "line_spread": 8.5,
+          "line_spread": 9.5,
           "line_total": 39.5,
           "our_spread": 10.6,
           "our_total": 38.2,
-          "spread_edge": 2.1,
+          "spread_edge": 1.1,
           "total_edge": -1.3,
           "qb_adj_home": 0.2,
           "qb_adj_away": 0.8,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 5,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "home",
           "pick_total": "under",
           "pick_total_note": null,
-          "pick_spread_label": "SEA -8.5",
+          "pick_spread_label": "SEA -9.5",
           "pick_total_label": "Under 39.5",
           "spread_labels": {
-            "home": "SEA -8.5",
-            "away": "NYG +8.5"
+            "home": "SEA -9.5",
+            "away": "NYG +9.5"
           },
           "cover_prob": 0.5,
           "ou_prob": 0.509,
           "home_qb": "Sam Darnold",
-          "away_qb": "J.J. McCarthy"
+          "away_qb": "J.J. McCarthy",
+          "result": {
+            "home_score": 38,
+            "away_score": 10,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Los Angeles Rams",
@@ -6140,8 +6202,8 @@
           "total_edge": 8.4,
           "qb_adj_home": 0.0,
           "qb_adj_away": 0.0,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 8,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "away",
           "pick_total": null,
@@ -6155,7 +6217,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "home_qb": "Brock Purdy",
-          "away_qb": "Matthew Stafford"
+          "away_qb": "Matthew Stafford",
+          "result": {
+            "home_score": 27,
+            "away_score": 12,
+            "ats": "loss"
+          }
         },
         {
           "away": "Buffalo Bills",
@@ -6172,8 +6239,8 @@
           "total_edge": -1.0,
           "qb_adj_home": 0.0,
           "qb_adj_away": 0.0,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 5,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": "away",
           "pick_total": "under",
@@ -6187,7 +6254,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.507,
           "home_qb": "Jordan Love",
-          "away_qb": "Josh Allen"
+          "away_qb": "Josh Allen",
+          "result": {
+            "home_score": 37,
+            "away_score": 40,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Pittsburgh Steelers",
@@ -6197,15 +6270,15 @@
           "gameday": "2026-12-14",
           "weekday": "Monday",
           "line_spread": 6.5,
-          "line_total": 38.5,
+          "line_total": 37.5,
           "our_spread": 6.8,
           "our_total": 46.0,
           "spread_edge": 0.3,
-          "total_edge": 7.5,
+          "total_edge": 8.5,
           "qb_adj_home": 0.0,
           "qb_adj_away": 3.1,
-          "wind_mph": null,
-          "wind_adj_pts": 0.0,
+          "wind_mph": 3,
+          "wind_adj_pts": -0.0,
           "indoor_adj_pts": 0.0,
           "pick_spread": null,
           "pick_total": null,
@@ -6241,19 +6314,19 @@
             "prob": 0.524
           },
           {
-            "game": "HOU @ WAS",
-            "away_abbr": "HOU",
-            "home_abbr": "WAS",
+            "game": "LAC @ LV",
+            "away_abbr": "LAC",
+            "home_abbr": "LV",
             "market": "total",
-            "label": "Under 44.5",
-            "prob": 0.521
+            "label": "Over 43.5",
+            "prob": 0.515
           }
         ],
-        "combined_prob": 0.143,
-        "fair_odds": "+599",
+        "combined_prob": 0.141,
+        "fair_odds": "+609",
         "book_pays": "+600",
         "calibration": "empirical-2026-10-09",
-        "result": null
+        "result": "win"
       }
     }
   }

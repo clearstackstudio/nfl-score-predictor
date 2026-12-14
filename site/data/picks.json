@@ -33,7 +33,8 @@
     "combined_prob": 0.141,
     "fair_odds": "+609",
     "book_pays": "+600",
-    "calibration": "empirical-2026-10-09"
+    "calibration": "empirical-2026-10-09",
+    "result": "win"
   },
   "picks": [
     {
@@ -104,7 +105,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.524,
       "home_qb": "Jacoby Brissett",
-      "away_qb": "Baker Mayfield"
+      "away_qb": "Baker Mayfield",
+      "result": {
+        "home_score": 32,
+        "away_score": 33,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "New Orleans Saints",
@@ -136,7 +143,12 @@
       "cover_prob": null,
       "ou_prob": 0.51,
       "home_qb": "Bryce Young",
-      "away_qb": "Spencer Rattler"
+      "away_qb": "Spencer Rattler",
+      "result": {
+        "home_score": 52,
+        "away_score": 35,
+        "ou": "loss"
+      }
     },
     {
       "away": "Atlanta Falcons",
@@ -168,7 +180,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Shedeur Sanders",
-      "away_qb": "Andy Dalton"
+      "away_qb": "Andy Dalton",
+      "result": {
+        "home_score": 27,
+        "away_score": 13,
+        "ats": "win"
+      }
     },
     {
       "away": "Tennessee Titans",
@@ -200,7 +217,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.51,
       "home_qb": "Jared Goff",
-      "away_qb": "Cam Ward"
+      "away_qb": "Cam Ward",
+      "result": {
+        "home_score": 31,
+        "away_score": 24,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Chicago Bears",
@@ -232,7 +255,11 @@
       "cover_prob": null,
       "ou_prob": null,
       "home_qb": "Kyle McCord",
-      "away_qb": "Caleb Williams"
+      "away_qb": "Caleb Williams",
+      "result": {
+        "home_score": 23,
+        "away_score": 29
+      }
     },
     {
       "away": "Denver Broncos",
@@ -264,7 +291,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.512,
       "home_qb": "Geno Smith",
-      "away_qb": "Bo Nix"
+      "away_qb": "Bo Nix",
+      "result": {
+        "home_score": 22,
+        "away_score": 24,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Indianapolis Colts",
@@ -296,7 +329,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.524,
       "home_qb": "Joe Milton III",
-      "away_qb": "Anthony Richardson"
+      "away_qb": "Anthony Richardson",
+      "result": {
+        "home_score": 0,
+        "away_score": 27,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Houston Texans",
@@ -328,7 +367,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.5,
       "home_qb": "Jayden Daniels",
-      "away_qb": "C.J. Stroud"
+      "away_qb": "C.J. Stroud",
+      "result": {
+        "home_score": 22,
+        "away_score": 19,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Los Angeles Chargers",
@@ -360,7 +405,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.515,
       "home_qb": "Fernando Mendoza",
-      "away_qb": "Justin Herbert"
+      "away_qb": "Justin Herbert",
+      "result": {
+        "home_score": 18,
+        "away_score": 41,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Kansas City Chiefs",
@@ -392,7 +443,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.5,
       "home_qb": "Joe Burrow",
-      "away_qb": "Patrick Mahomes"
+      "away_qb": "Patrick Mahomes",
+      "result": {
+        "home_score": 30,
+        "away_score": 20,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "New York Giants",
@@ -424,7 +481,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.509,
       "home_qb": "Sam Darnold",
-      "away_qb": "J.J. McCarthy"
+      "away_qb": "J.J. McCarthy",
+      "result": {
+        "home_score": 38,
+        "away_score": 10,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "Los Angeles Rams",
@@ -456,7 +519,12 @@
       "cover_prob": 0.5,
       "ou_prob": null,
       "home_qb": "Brock Purdy",
-      "away_qb": "Matthew Stafford"
+      "away_qb": "Matthew Stafford",
+      "result": {
+        "home_score": 27,
+        "away_score": 12,
+        "ats": "loss"
+      }
     },
     {
       "away": "Buffalo Bills",
@@ -488,7 +556,13 @@
       "cover_prob": 0.5,
       "ou_prob": 0.507,
       "home_qb": "Jordan Love",
-      "away_qb": "Josh Allen"
+      "away_qb": "Josh Allen",
+      "result": {
+        "home_score": 37,
+        "away_score": 40,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "Pittsburgh Steelers",
