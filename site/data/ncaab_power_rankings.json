@@ -1,8 +1,8 @@
 {
   "sport": "ncaab",
   "season": 2027,
-  "asof": "2026-12-13",
-  "updated": "2026-12-13 21:39 PST",
+  "asof": "2026-12-14",
+  "updated": "2026-12-14 21:39 PST",
   "note": "Model-internal predictive ratings: net efficiency -- expected points scored minus points allowed per 100 possessions vs a league-average opponent, from the model's per-possession efficiency ratings. Not a resume ranking; moves only on game results.",
   "teams": [
     {
@@ -16,1051 +16,1051 @@
       "rank": 2,
       "team": "Utah State",
       "abbr": "Utah State",
-      "rating": 39.0,
+      "rating": 38.9,
       "prev_rank": 2
     },
     {
       "rank": 3,
-      "team": "Vanderbilt",
-      "abbr": "Vanderbilt",
-      "rating": 29.6,
+      "team": "West Virginia",
+      "abbr": "West Virginia",
+      "rating": 30.2,
       "prev_rank": 5
     },
     {
       "rank": 4,
       "team": "Iowa State",
       "abbr": "Iowa State",
-      "rating": 26.8,
-      "prev_rank": 11
-    },
-    {
-      "rank": 5,
-      "team": "West Virginia",
-      "abbr": "West Virginia",
-      "rating": 26.1,
-      "prev_rank": 10
-    },
-    {
-      "rank": 6,
-      "team": "Oregon State",
-      "abbr": "Oregon State",
-      "rating": 24.4,
-      "prev_rank": 7
-    },
-    {
-      "rank": 7,
-      "team": "Marquette",
-      "abbr": "Marquette",
-      "rating": 24.1,
-      "prev_rank": 6
-    },
-    {
-      "rank": 8,
-      "team": "Houston",
-      "abbr": "Houston",
-      "rating": 23.5,
-      "prev_rank": 3
-    },
-    {
-      "rank": 9,
-      "team": "Auburn",
-      "abbr": "Auburn",
-      "rating": 23.3,
-      "prev_rank": 15
-    },
-    {
-      "rank": 10,
-      "team": "Miami",
-      "abbr": "Miami",
-      "rating": 22.6,
+      "rating": 30.1,
       "prev_rank": 4
     },
     {
-      "rank": 11,
+      "rank": 5,
+      "team": "Vanderbilt",
+      "abbr": "Vanderbilt",
+      "rating": 29.7,
+      "prev_rank": 3
+    },
+    {
+      "rank": 6,
+      "team": "Auburn",
+      "abbr": "Auburn",
+      "rating": 28.4,
+      "prev_rank": 9
+    },
+    {
+      "rank": 7,
       "team": "Virginia",
       "abbr": "Virginia",
-      "rating": 22.4,
+      "rating": 26.0,
+      "prev_rank": 11
+    },
+    {
+      "rank": 8,
+      "team": "Oregon State",
+      "abbr": "Oregon State",
+      "rating": 24.5,
+      "prev_rank": 6
+    },
+    {
+      "rank": 9,
+      "team": "UCLA",
+      "abbr": "UCLA",
+      "rating": 23.8,
       "prev_rank": 18
     },
     {
+      "rank": 10,
+      "team": "Marquette",
+      "abbr": "Marquette",
+      "rating": 22.9,
+      "prev_rank": 7
+    },
+    {
+      "rank": 11,
+      "team": "Miami",
+      "abbr": "Miami",
+      "rating": 22.7,
+      "prev_rank": 10
+    },
+    {
       "rank": 12,
+      "team": "Texas A&M",
+      "abbr": "Texas A&M",
+      "rating": 22.7,
+      "prev_rank": 17
+    },
+    {
+      "rank": 13,
       "team": "High Point",
       "abbr": "High Point",
       "rating": 21.9,
       "prev_rank": 12
     },
     {
-      "rank": 13,
+      "rank": 14,
       "team": "Duke",
       "abbr": "Duke",
       "rating": 21.7,
-      "prev_rank": 9
-    },
-    {
-      "rank": 14,
-      "team": "Arizona",
-      "abbr": "Arizona",
-      "rating": 21.1,
-      "prev_rank": 19
+      "prev_rank": 13
     },
     {
       "rank": 15,
-      "team": "Murray State",
-      "abbr": "Murray State",
-      "rating": 21.0,
-      "prev_rank": 14
-    },
-    {
-      "rank": 16,
-      "team": "Michigan State",
-      "abbr": "Michigan State",
-      "rating": 20.9,
-      "prev_rank": 21
-    },
-    {
-      "rank": 17,
-      "team": "Texas A&M",
-      "abbr": "Texas A&M",
-      "rating": 20.6,
+      "team": "Houston",
+      "abbr": "Houston",
+      "rating": 21.6,
       "prev_rank": 8
     },
     {
+      "rank": 16,
+      "team": "Arizona",
+      "abbr": "Arizona",
+      "rating": 21.1,
+      "prev_rank": 14
+    },
+    {
+      "rank": 17,
+      "team": "Murray State",
+      "abbr": "Murray State",
+      "rating": 21.0,
+      "prev_rank": 15
+    },
+    {
       "rank": 18,
-      "team": "UCLA",
-      "abbr": "UCLA",
-      "rating": 20.3,
-      "prev_rank": 13
+      "team": "Michigan State",
+      "abbr": "Michigan State",
+      "rating": 20.9,
+      "prev_rank": 16
     },
     {
       "rank": 19,
       "team": "Ole Miss",
       "abbr": "Ole Miss",
       "rating": 20.1,
-      "prev_rank": 22
+      "prev_rank": 19
     },
     {
       "rank": 20,
-      "team": "Baylor",
-      "abbr": "Baylor",
-      "rating": 18.7,
-      "prev_rank": 16
+      "team": "Texas",
+      "abbr": "Texas",
+      "rating": 18.9,
+      "prev_rank": 159
     },
     {
       "rank": 21,
-      "team": "BYU",
-      "abbr": "BYU",
-      "rating": 18.6,
-      "prev_rank": 36
+      "team": "Virginia Tech",
+      "abbr": "Virginia Tech",
+      "rating": 18.8,
+      "prev_rank": 32
     },
     {
       "rank": 22,
-      "team": "Cincinnati",
-      "abbr": "Cincinnati",
-      "rating": 16.5,
-      "prev_rank": 26
+      "team": "BYU",
+      "abbr": "BYU",
+      "rating": 18.7,
+      "prev_rank": 21
     },
     {
       "rank": 23,
-      "team": "San Diego State",
-      "abbr": "San Diego State",
-      "rating": 16.1,
-      "prev_rank": 28
+      "team": "Arkansas",
+      "abbr": "Arkansas",
+      "rating": 18.4,
+      "prev_rank": 53
     },
     {
       "rank": 24,
-      "team": "Indiana",
-      "abbr": "Indiana",
-      "rating": 15.8,
-      "prev_rank": 25
+      "team": "Georgia",
+      "abbr": "Georgia",
+      "rating": 18.3,
+      "prev_rank": 37
     },
     {
       "rank": 25,
-      "team": "St. John's",
-      "abbr": "St. John's",
-      "rating": 15.8,
-      "prev_rank": 17
+      "team": "Cincinnati",
+      "abbr": "Cincinnati",
+      "rating": 18.1,
+      "prev_rank": 22
     },
     {
       "rank": 26,
       "team": "VCU",
       "abbr": "VCU",
-      "rating": 15.8,
-      "prev_rank": 29
+      "rating": 18.1,
+      "prev_rank": 26
     },
     {
       "rank": 27,
-      "team": "Nebraska",
-      "abbr": "Nebraska",
-      "rating": 15.4,
-      "prev_rank": 30
-    },
-    {
-      "rank": 28,
-      "team": "Kansas",
-      "abbr": "Kansas",
-      "rating": 15.1,
-      "prev_rank": 23
-    },
-    {
-      "rank": 29,
-      "team": "Texas State",
-      "abbr": "Texas State",
-      "rating": 15.1,
-      "prev_rank": 32
-    },
-    {
-      "rank": 30,
-      "team": "Xavier",
-      "abbr": "Xavier",
-      "rating": 15.1,
-      "prev_rank": 39
-    },
-    {
-      "rank": 31,
-      "team": "Nevada",
-      "abbr": "Nevada",
-      "rating": 15.0,
+      "team": "Florida",
+      "abbr": "Florida",
+      "rating": 17.6,
       "prev_rank": 42
     },
     {
-      "rank": 32,
-      "team": "Virginia Tech",
-      "abbr": "Virginia Tech",
-      "rating": 14.7,
-      "prev_rank": 56
+      "rank": 28,
+      "team": "Nebraska",
+      "abbr": "Nebraska",
+      "rating": 16.8,
+      "prev_rank": 27
     },
     {
-      "rank": 33,
-      "team": "NC State",
-      "abbr": "NC State",
-      "rating": 14.6,
-      "prev_rank": 34
+      "rank": 29,
+      "team": "LSU",
+      "abbr": "LSU",
+      "rating": 16.5,
+      "prev_rank": 39
     },
     {
-      "rank": 34,
-      "team": "Seattle U",
-      "abbr": "Seattle U",
-      "rating": 14.6,
+      "rank": 30,
+      "team": "Syracuse",
+      "abbr": "Syracuse",
+      "rating": 16.3,
       "prev_rank": 35
     },
     {
+      "rank": 31,
+      "team": "Kansas",
+      "abbr": "Kansas",
+      "rating": 15.9,
+      "prev_rank": 28
+    },
+    {
+      "rank": 32,
+      "team": "Indiana",
+      "abbr": "Indiana",
+      "rating": 15.8,
+      "prev_rank": 24
+    },
+    {
+      "rank": 33,
+      "team": "Baylor",
+      "abbr": "Baylor",
+      "rating": 15.5,
+      "prev_rank": 20
+    },
+    {
+      "rank": 34,
+      "team": "Gonzaga",
+      "abbr": "Gonzaga",
+      "rating": 15.4,
+      "prev_rank": 41
+    },
+    {
       "rank": 35,
-      "team": "Syracuse",
-      "abbr": "Syracuse",
-      "rating": 14.4,
-      "prev_rank": 58
+      "team": "Texas State",
+      "abbr": "Texas State",
+      "rating": 15.2,
+      "prev_rank": 29
     },
     {
       "rank": 36,
-      "team": "George Washington",
-      "abbr": "George Washington",
-      "rating": 14.3,
-      "prev_rank": 31
+      "team": "Xavier",
+      "abbr": "Xavier",
+      "rating": 15.0,
+      "prev_rank": 30
     },
     {
       "rank": 37,
-      "team": "Georgia",
-      "abbr": "Georgia",
-      "rating": 14.3,
-      "prev_rank": 53
+      "team": "St. John's",
+      "abbr": "St. John's",
+      "rating": 14.8,
+      "prev_rank": 25
     },
     {
       "rank": 38,
-      "team": "Seton Hall",
-      "abbr": "Seton Hall",
-      "rating": 14.0,
+      "team": "NC State",
+      "abbr": "NC State",
+      "rating": 14.6,
       "prev_rank": 33
     },
     {
       "rank": 39,
-      "team": "LSU",
-      "abbr": "LSU",
-      "rating": 13.9,
-      "prev_rank": 43
+      "team": "Seattle U",
+      "abbr": "Seattle U",
+      "rating": 14.6,
+      "prev_rank": 34
     },
     {
       "rank": 40,
-      "team": "Texas Tech",
-      "abbr": "Texas Tech",
-      "rating": 13.8,
-      "prev_rank": 27
+      "team": "George Washington",
+      "abbr": "George Washington",
+      "rating": 14.3,
+      "prev_rank": 36
     },
     {
       "rank": 41,
-      "team": "Gonzaga",
-      "abbr": "Gonzaga",
-      "rating": 13.7,
-      "prev_rank": 20
-    },
-    {
-      "rank": 42,
-      "team": "Florida",
-      "abbr": "Florida",
-      "rating": 13.6,
-      "prev_rank": 24
-    },
-    {
-      "rank": 43,
-      "team": "Davidson",
-      "abbr": "Davidson",
-      "rating": 13.5,
+      "team": "Seton Hall",
+      "abbr": "Seton Hall",
+      "rating": 14.2,
       "prev_rank": 38
     },
     {
-      "rank": 44,
-      "team": "Saint Louis",
-      "abbr": "Saint Louis",
-      "rating": 13.2,
-      "prev_rank": 37
-    },
-    {
-      "rank": 45,
+      "rank": 42,
       "team": "Grand Canyon",
       "abbr": "Grand Canyon",
-      "rating": 12.4,
+      "rating": 13.7,
       "prev_rank": 45
     },
     {
+      "rank": 43,
+      "team": "Iowa",
+      "abbr": "Iowa",
+      "rating": 13.7,
+      "prev_rank": 57
+    },
+    {
+      "rank": 44,
+      "team": "Nevada",
+      "abbr": "Nevada",
+      "rating": 13.7,
+      "prev_rank": 31
+    },
+    {
+      "rank": 45,
+      "team": "Davidson",
+      "abbr": "Davidson",
+      "rating": 13.5,
+      "prev_rank": 43
+    },
+    {
       "rank": 46,
-      "team": "USC",
-      "abbr": "USC",
-      "rating": 12.4,
+      "team": "Saint Louis",
+      "abbr": "Saint Louis",
+      "rating": 13.3,
       "prev_rank": 44
     },
     {
       "rank": 47,
-      "team": "Wake Forest",
-      "abbr": "Wake Forest",
-      "rating": 12.2,
-      "prev_rank": 46
+      "team": "Boise State",
+      "abbr": "Boise State",
+      "rating": 12.9,
+      "prev_rank": 54
     },
     {
       "rank": 48,
+      "team": "USC",
+      "abbr": "USC",
+      "rating": 12.5,
+      "prev_rank": 46
+    },
+    {
+      "rank": 49,
+      "team": "Wake Forest",
+      "abbr": "Wake Forest",
+      "rating": 12.2,
+      "prev_rank": 47
+    },
+    {
+      "rank": 50,
+      "team": "San Diego State",
+      "abbr": "San Diego State",
+      "rating": 12.0,
+      "prev_rank": 23
+    },
+    {
+      "rank": 51,
+      "team": "DePaul",
+      "abbr": "DePaul",
+      "rating": 11.9,
+      "prev_rank": 61
+    },
+    {
+      "rank": 52,
       "team": "North Carolina",
       "abbr": "North Carolina",
       "rating": 11.9,
       "prev_rank": 48
     },
     {
-      "rank": 49,
+      "rank": 53,
       "team": "Oklahoma State",
       "abbr": "Oklahoma State",
       "rating": 11.7,
-      "prev_rank": 40
-    },
-    {
-      "rank": 50,
-      "team": "Providence",
-      "abbr": "Providence",
-      "rating": 11.7,
-      "prev_rank": 68
-    },
-    {
-      "rank": 51,
-      "team": "South Florida",
-      "abbr": "South Florida",
-      "rating": 11.5,
-      "prev_rank": 47
-    },
-    {
-      "rank": 52,
-      "team": "Florida State",
-      "abbr": "Florida State",
-      "rating": 11.3,
-      "prev_rank": 41
-    },
-    {
-      "rank": 53,
-      "team": "Arkansas",
-      "abbr": "Arkansas",
-      "rating": 10.9,
-      "prev_rank": 78
+      "prev_rank": 49
     },
     {
       "rank": 54,
-      "team": "Boise State",
-      "abbr": "Boise State",
-      "rating": 10.9,
-      "prev_rank": 87
+      "team": "Providence",
+      "abbr": "Providence",
+      "rating": 11.7,
+      "prev_rank": 50
     },
     {
       "rank": 55,
-      "team": "Wichita State",
-      "abbr": "Wichita State",
-      "rating": 10.6,
-      "prev_rank": 51
-    },
-    {
-      "rank": 56,
-      "team": "Villanova",
-      "abbr": "Villanova",
-      "rating": 10.5,
+      "team": "Florida State",
+      "abbr": "Florida State",
+      "rating": 11.4,
       "prev_rank": 52
     },
     {
+      "rank": 56,
+      "team": "McNeese",
+      "abbr": "McNeese",
+      "rating": 10.8,
+      "prev_rank": 62
+    },
+    {
       "rank": 57,
-      "team": "Iowa",
-      "abbr": "Iowa",
-      "rating": 10.2,
-      "prev_rank": 90
+      "team": "South Florida",
+      "abbr": "South Florida",
+      "rating": 10.8,
+      "prev_rank": 51
     },
     {
       "rank": 58,
-      "team": "Stony Brook",
-      "abbr": "Stony Brook",
-      "rating": 10.2,
-      "prev_rank": 86
+      "team": "Wichita State",
+      "abbr": "Wichita State",
+      "rating": 10.6,
+      "prev_rank": 55
     },
     {
       "rank": 59,
       "team": "Tulsa",
       "abbr": "Tulsa",
-      "rating": 10.2,
-      "prev_rank": 69
-    },
-    {
-      "rank": 60,
-      "team": "TCU",
-      "abbr": "TCU",
-      "rating": 10.0,
-      "prev_rank": 64
-    },
-    {
-      "rank": 61,
-      "team": "DePaul",
-      "abbr": "DePaul",
-      "rating": 9.8,
-      "prev_rank": 50
-    },
-    {
-      "rank": 62,
-      "team": "McNeese",
-      "abbr": "McNeese",
-      "rating": 9.8,
-      "prev_rank": 73
-    },
-    {
-      "rank": 63,
-      "team": "Furman",
-      "abbr": "Furman",
-      "rating": 9.7,
-      "prev_rank": 65
-    },
-    {
-      "rank": 64,
-      "team": "George Mason",
-      "abbr": "George Mason",
-      "rating": 9.4,
+      "rating": 10.5,
       "prev_rank": 59
     },
     {
-      "rank": 65,
+      "rank": 60,
+      "team": "Villanova",
+      "abbr": "Villanova",
+      "rating": 10.5,
+      "prev_rank": 56
+    },
+    {
+      "rank": 61,
+      "team": "South Carolina",
+      "abbr": "South Carolina",
+      "rating": 10.4,
+      "prev_rank": 137
+    },
+    {
+      "rank": 62,
+      "team": "Furman",
+      "abbr": "Furman",
+      "rating": 10.3,
+      "prev_rank": 63
+    },
+    {
+      "rank": 63,
+      "team": "UNC Wilmington",
+      "abbr": "UNC Wilmington",
+      "rating": 10.3,
+      "prev_rank": 66
+    },
+    {
+      "rank": 64,
       "team": "UC Santa Barbara",
       "abbr": "UC Santa Barbara",
+      "rating": 10.2,
+      "prev_rank": 65
+    },
+    {
+      "rank": 65,
+      "team": "UConn",
+      "abbr": "UConn",
+      "rating": 10.2,
+      "prev_rank": 83
+    },
+    {
+      "rank": 66,
+      "team": "New Mexico",
+      "abbr": "New Mexico",
+      "rating": 10.1,
+      "prev_rank": 169
+    },
+    {
+      "rank": 67,
+      "team": "Stony Brook",
+      "abbr": "Stony Brook",
+      "rating": 9.7,
+      "prev_rank": 58
+    },
+    {
+      "rank": 68,
+      "team": "George Mason",
+      "abbr": "George Mason",
+      "rating": 9.4,
+      "prev_rank": 64
+    },
+    {
+      "rank": 69,
+      "team": "TCU",
+      "abbr": "TCU",
       "rating": 9.4,
       "prev_rank": 60
     },
     {
-      "rank": 66,
-      "team": "UNC Wilmington",
-      "abbr": "UNC Wilmington",
-      "rating": 9.3,
-      "prev_rank": 62
-    },
-    {
-      "rank": 67,
-      "team": "Georgetown",
-      "abbr": "Georgetown",
-      "rating": 9.2,
-      "prev_rank": 49
-    },
-    {
-      "rank": 68,
-      "team": "Boston University",
-      "abbr": "Boston University",
-      "rating": 9.1,
-      "prev_rank": 104
-    },
-    {
-      "rank": 69,
-      "team": "Siena",
-      "abbr": "Siena",
-      "rating": 9.1,
-      "prev_rank": 114
-    },
-    {
       "rank": 70,
-      "team": "Minnesota",
-      "abbr": "Minnesota",
-      "rating": 8.9,
-      "prev_rank": 54
+      "team": "Purdue",
+      "abbr": "Purdue",
+      "rating": 9.3,
+      "prev_rank": 74
     },
     {
       "rank": 71,
-      "team": "Saint Mary's",
-      "abbr": "Saint Mary's",
-      "rating": 8.9,
-      "prev_rank": 55
-    },
-    {
-      "rank": 72,
-      "team": "Wright State",
-      "abbr": "Wright State",
-      "rating": 8.9,
-      "prev_rank": 61
-    },
-    {
-      "rank": 73,
-      "team": "Western Kentucky",
-      "abbr": "Western Kentucky",
-      "rating": 8.7,
-      "prev_rank": 93
-    },
-    {
-      "rank": 74,
-      "team": "Purdue",
-      "abbr": "Purdue",
-      "rating": 8.4,
-      "prev_rank": 63
-    },
-    {
-      "rank": 75,
-      "team": "California",
-      "abbr": "California",
-      "rating": 8.2,
-      "prev_rank": 91
-    },
-    {
-      "rank": 76,
-      "team": "Akron",
-      "abbr": "Akron",
-      "rating": 8.1,
+      "team": "Georgetown",
+      "abbr": "Georgetown",
+      "rating": 9.2,
       "prev_rank": 67
     },
     {
+      "rank": 72,
+      "team": "Siena",
+      "abbr": "Siena",
+      "rating": 9.2,
+      "prev_rank": 69
+    },
+    {
+      "rank": 73,
+      "team": "Illinois State",
+      "abbr": "Illinois State",
+      "rating": 9.0,
+      "prev_rank": 84
+    },
+    {
+      "rank": 74,
+      "team": "Notre Dame",
+      "abbr": "Notre Dame",
+      "rating": 8.9,
+      "prev_rank": 105
+    },
+    {
+      "rank": 75,
+      "team": "Saint Mary's",
+      "abbr": "Saint Mary's",
+      "rating": 8.9,
+      "prev_rank": 71
+    },
+    {
+      "rank": 76,
+      "team": "Wright State",
+      "abbr": "Wright State",
+      "rating": 8.9,
+      "prev_rank": 72
+    },
+    {
       "rank": 77,
-      "team": "Oklahoma",
-      "abbr": "Oklahoma",
-      "rating": 8.0,
-      "prev_rank": 66
+      "team": "Creighton",
+      "abbr": "Creighton",
+      "rating": 8.8,
+      "prev_rank": 92
     },
     {
       "rank": 78,
-      "team": "Pittsburgh",
-      "abbr": "Pittsburgh",
-      "rating": 8.0,
+      "team": "Minnesota",
+      "abbr": "Minnesota",
+      "rating": 8.8,
       "prev_rank": 70
     },
     {
       "rank": 79,
-      "team": "Boston College",
-      "abbr": "Boston College",
-      "rating": 7.9,
-      "prev_rank": 57
+      "team": "Texas Tech",
+      "abbr": "Texas Tech",
+      "rating": 8.7,
+      "prev_rank": 40
     },
     {
       "rank": 80,
-      "team": "Michigan",
-      "abbr": "Michigan",
-      "rating": 7.8,
-      "prev_rank": 97
+      "team": "Western Kentucky",
+      "abbr": "Western Kentucky",
+      "rating": 8.6,
+      "prev_rank": 73
     },
     {
       "rank": 81,
       "team": "Alabama",
       "abbr": "Alabama",
-      "rating": 7.7,
-      "prev_rank": 76
-    },
-    {
-      "rank": 82,
-      "team": "Tennessee",
-      "abbr": "Tennessee",
-      "rating": 7.6,
-      "prev_rank": 74
-    },
-    {
-      "rank": 83,
-      "team": "UConn",
-      "abbr": "UConn",
-      "rating": 7.6,
+      "rating": 8.5,
       "prev_rank": 81
     },
     {
-      "rank": 84,
-      "team": "Illinois State",
-      "abbr": "Illinois State",
-      "rating": 7.5,
-      "prev_rank": 108
+      "rank": 82,
+      "team": "Oklahoma",
+      "abbr": "Oklahoma",
+      "rating": 8.4,
+      "prev_rank": 77
     },
     {
-      "rank": 85,
-      "team": "Wyoming",
-      "abbr": "Wyoming",
-      "rating": 7.5,
-      "prev_rank": 75
-    },
-    {
-      "rank": 86,
-      "team": "Southern Illinois",
-      "abbr": "Southern Illinois",
-      "rating": 7.1,
-      "prev_rank": 85
-    },
-    {
-      "rank": 87,
-      "team": "UC Irvine",
-      "abbr": "UC Irvine",
-      "rating": 7.1,
+      "rank": 83,
+      "team": "Tennessee",
+      "abbr": "Tennessee",
+      "rating": 8.4,
       "prev_rank": 82
     },
     {
+      "rank": 84,
+      "team": "Towson",
+      "abbr": "Towson",
+      "rating": 8.3,
+      "prev_rank": 143
+    },
+    {
+      "rank": 85,
+      "team": "Akron",
+      "abbr": "Akron",
+      "rating": 8.1,
+      "prev_rank": 76
+    },
+    {
+      "rank": 86,
+      "team": "Pittsburgh",
+      "abbr": "Pittsburgh",
+      "rating": 8.0,
+      "prev_rank": 78
+    },
+    {
+      "rank": 87,
+      "team": "Wyoming",
+      "abbr": "Wyoming",
+      "rating": 8.0,
+      "prev_rank": 85
+    },
+    {
       "rank": 88,
-      "team": "Arizona State",
-      "abbr": "Arizona State",
-      "rating": 7.0,
-      "prev_rank": 83
+      "team": "Boston College",
+      "abbr": "Boston College",
+      "rating": 7.9,
+      "prev_rank": 79
     },
     {
       "rank": 89,
-      "team": "Duquesne",
-      "abbr": "Duquesne",
-      "rating": 7.0,
-      "prev_rank": 109
+      "team": "Boston University",
+      "abbr": "Boston University",
+      "rating": 7.9,
+      "prev_rank": 68
     },
     {
       "rank": 90,
-      "team": "Fordham",
-      "abbr": "Fordham",
-      "rating": 7.0,
-      "prev_rank": 84
+      "team": "Missouri",
+      "abbr": "Missouri",
+      "rating": 7.5,
+      "prev_rank": 210
     },
     {
       "rank": 91,
-      "team": "Valparaiso",
-      "abbr": "Valparaiso",
-      "rating": 7.0,
-      "prev_rank": 135
+      "team": "California",
+      "abbr": "California",
+      "rating": 7.4,
+      "prev_rank": 75
     },
     {
       "rank": 92,
-      "team": "Creighton",
-      "abbr": "Creighton",
-      "rating": 6.9,
-      "prev_rank": 80
+      "team": "James Madison",
+      "abbr": "James Madison",
+      "rating": 7.4,
+      "prev_rank": 94
     },
     {
       "rank": 93,
-      "team": "St. Thomas-Minnesota",
-      "abbr": "St. Thomas-Minnesota",
-      "rating": 6.7,
+      "team": "Columbia",
+      "abbr": "Columbia",
+      "rating": 7.1,
       "prev_rank": 100
     },
     {
       "rank": 94,
-      "team": "James Madison",
-      "abbr": "James Madison",
-      "rating": 6.6,
-      "prev_rank": 88
+      "team": "Southern Illinois",
+      "abbr": "Southern Illinois",
+      "rating": 7.1,
+      "prev_rank": 86
     },
     {
       "rank": 95,
-      "team": "Charlotte",
-      "abbr": "Charlotte",
-      "rating": 6.1,
-      "prev_rank": 94
+      "team": "UC Irvine",
+      "abbr": "UC Irvine",
+      "rating": 7.1,
+      "prev_rank": 87
     },
     {
       "rank": 96,
-      "team": "Kennesaw State",
-      "abbr": "Kennesaw State",
-      "rating": 6.0,
-      "prev_rank": 95
+      "team": "Arizona State",
+      "abbr": "Arizona State",
+      "rating": 7.0,
+      "prev_rank": 88
     },
     {
       "rank": 97,
-      "team": "Bowling Green",
-      "abbr": "Bowling Green",
-      "rating": 5.9,
-      "prev_rank": 96
-    },
-    {
-      "rank": 98,
-      "team": "Wisconsin",
-      "abbr": "Wisconsin",
-      "rating": 5.8,
-      "prev_rank": 72
-    },
-    {
-      "rank": 99,
-      "team": "UCF",
-      "abbr": "UCF",
-      "rating": 5.7,
+      "team": "Duquesne",
+      "abbr": "Duquesne",
+      "rating": 7.0,
       "prev_rank": 89
     },
     {
+      "rank": 98,
+      "team": "Fordham",
+      "abbr": "Fordham",
+      "rating": 7.0,
+      "prev_rank": 90
+    },
+    {
+      "rank": 99,
+      "team": "Bowling Green",
+      "abbr": "Bowling Green",
+      "rating": 6.8,
+      "prev_rank": 97
+    },
+    {
       "rank": 100,
-      "team": "Columbia",
-      "abbr": "Columbia",
-      "rating": 5.6,
-      "prev_rank": 99
+      "team": "St. Thomas-Minnesota",
+      "abbr": "St. Thomas-Minnesota",
+      "rating": 6.7,
+      "prev_rank": 93
     },
     {
       "rank": 101,
-      "team": "Rice",
-      "abbr": "Rice",
-      "rating": 5.5,
-      "prev_rank": 101
+      "team": "Stanford",
+      "abbr": "Stanford",
+      "rating": 6.6,
+      "prev_rank": 104
     },
     {
       "rank": 102,
-      "team": "Richmond",
-      "abbr": "Richmond",
-      "rating": 5.5,
-      "prev_rank": 130
+      "team": "St. Bonaventure",
+      "abbr": "St. Bonaventure",
+      "rating": 6.2,
+      "prev_rank": 106
     },
     {
       "rank": 103,
-      "team": "SMU",
-      "abbr": "SMU",
-      "rating": 5.4,
-      "prev_rank": 98
+      "team": "App State",
+      "abbr": "App State",
+      "rating": 6.1,
+      "prev_rank": 121
     },
     {
       "rank": 104,
-      "team": "Stanford",
-      "abbr": "Stanford",
+      "team": "Kennesaw State",
+      "abbr": "Kennesaw State",
+      "rating": 6.0,
+      "prev_rank": 96
+    },
+    {
+      "rank": 105,
+      "team": "Valparaiso",
+      "abbr": "Valparaiso",
+      "rating": 6.0,
+      "prev_rank": 91
+    },
+    {
+      "rank": 106,
+      "team": "Wisconsin",
+      "abbr": "Wisconsin",
+      "rating": 5.8,
+      "prev_rank": 98
+    },
+    {
+      "rank": 107,
+      "team": "Charlotte",
+      "abbr": "Charlotte",
+      "rating": 5.7,
+      "prev_rank": 95
+    },
+    {
+      "rank": 108,
+      "team": "UCF",
+      "abbr": "UCF",
+      "rating": 5.7,
+      "prev_rank": 99
+    },
+    {
+      "rank": 109,
+      "team": "Richmond",
+      "abbr": "Richmond",
+      "rating": 5.5,
+      "prev_rank": 102
+    },
+    {
+      "rank": 110,
+      "team": "SMU",
+      "abbr": "SMU",
       "rating": 5.4,
       "prev_rank": 103
     },
     {
-      "rank": 105,
-      "team": "Notre Dame",
-      "abbr": "Notre Dame",
-      "rating": 5.2,
-      "prev_rank": 105
+      "rank": 111,
+      "team": "Michigan",
+      "abbr": "Michigan",
+      "rating": 5.3,
+      "prev_rank": 80
     },
     {
-      "rank": 106,
-      "team": "St. Bonaventure",
-      "abbr": "St. Bonaventure",
-      "rating": 5.0,
-      "prev_rank": 92
+      "rank": 112,
+      "team": "Oregon",
+      "abbr": "Oregon",
+      "rating": 5.3,
+      "prev_rank": 132
     },
     {
-      "rank": 107,
+      "rank": 113,
       "team": "Tennessee State",
       "abbr": "Tennessee State",
       "rating": 5.0,
       "prev_rank": 107
     },
     {
-      "rank": 108,
-      "team": "Arkansas State",
-      "abbr": "Arkansas State",
-      "rating": 4.8,
-      "prev_rank": 79
+      "rank": 114,
+      "team": "UC Davis",
+      "abbr": "UC Davis",
+      "rating": 4.9,
+      "prev_rank": 146
     },
     {
-      "rank": 109,
+      "rank": 115,
       "team": "Eastern Michigan",
       "abbr": "Eastern Michigan",
       "rating": 4.8,
-      "prev_rank": 147
+      "prev_rank": 109
     },
     {
-      "rank": 110,
+      "rank": 116,
+      "team": "Arkansas State",
+      "abbr": "Arkansas State",
+      "rating": 4.7,
+      "prev_rank": 108
+    },
+    {
+      "rank": 117,
       "team": "Iona",
       "abbr": "Iona",
-      "rating": 4.6,
-      "prev_rank": 150
-    },
-    {
-      "rank": 111,
-      "team": "UT Martin",
-      "abbr": "UT Martin",
       "rating": 4.6,
       "prev_rank": 110
     },
     {
-      "rank": 112,
+      "rank": 118,
       "team": "Pacific",
       "abbr": "Pacific",
       "rating": 4.5,
-      "prev_rank": 148
-    },
-    {
-      "rank": 113,
-      "team": "Rhode Island",
-      "abbr": "Rhode Island",
-      "rating": 4.5,
-      "prev_rank": 77
-    },
-    {
-      "rank": 114,
-      "team": "Buffalo",
-      "abbr": "Buffalo",
-      "rating": 4.4,
-      "prev_rank": 158
-    },
-    {
-      "rank": 115,
-      "team": "Colorado",
-      "abbr": "Colorado",
-      "rating": 4.3,
-      "prev_rank": 106
-    },
-    {
-      "rank": 116,
-      "team": "Hawai'i",
-      "abbr": "Hawai'i",
-      "rating": 4.1,
-      "prev_rank": 157
-    },
-    {
-      "rank": 117,
-      "team": "Kentucky",
-      "abbr": "Kentucky",
-      "rating": 4.1,
-      "prev_rank": 113
-    },
-    {
-      "rank": 118,
-      "team": "UT Rio Grande Valley",
-      "abbr": "UT Rio Grande Valley",
-      "rating": 4.1,
-      "prev_rank": 117
-    },
-    {
-      "rank": 119,
-      "team": "Northern Colorado",
-      "abbr": "Northern Colorado",
-      "rating": 3.9,
-      "prev_rank": 118
-    },
-    {
-      "rank": 120,
-      "team": "San Francisco",
-      "abbr": "San Francisco",
-      "rating": 3.9,
-      "prev_rank": 136
-    },
-    {
-      "rank": 121,
-      "team": "App State",
-      "abbr": "App State",
-      "rating": 3.8,
-      "prev_rank": 163
-    },
-    {
-      "rank": 122,
-      "team": "Loyola Chicago",
-      "abbr": "Loyola Chicago",
-      "rating": 3.7,
-      "prev_rank": 119
-    },
-    {
-      "rank": 123,
-      "team": "UIC",
-      "abbr": "UIC",
-      "rating": 3.7,
-      "prev_rank": 126
-    },
-    {
-      "rank": 124,
-      "team": "Stephen F. Austin",
-      "abbr": "Stephen F. Austin",
-      "rating": 3.5,
       "prev_rank": 112
     },
     {
+      "rank": 119,
+      "team": "Rhode Island",
+      "abbr": "Rhode Island",
+      "rating": 4.5,
+      "prev_rank": 113
+    },
+    {
+      "rank": 120,
+      "team": "Rice",
+      "abbr": "Rice",
+      "rating": 4.5,
+      "prev_rank": 101
+    },
+    {
+      "rank": 121,
+      "team": "Buffalo",
+      "abbr": "Buffalo",
+      "rating": 4.4,
+      "prev_rank": 114
+    },
+    {
+      "rank": 122,
+      "team": "Colorado",
+      "abbr": "Colorado",
+      "rating": 4.3,
+      "prev_rank": 115
+    },
+    {
+      "rank": 123,
+      "team": "Northern Colorado",
+      "abbr": "Northern Colorado",
+      "rating": 4.2,
+      "prev_rank": 119
+    },
+    {
+      "rank": 124,
+      "team": "Hawai'i",
+      "abbr": "Hawai'i",
+      "rating": 4.1,
+      "prev_rank": 116
+    },
+    {
       "rank": 125,
-      "team": "Howard",
-      "abbr": "Howard",
-      "rating": 3.4,
-      "prev_rank": 121
+      "team": "San Francisco",
+      "abbr": "San Francisco",
+      "rating": 4.1,
+      "prev_rank": 120
     },
     {
       "rank": 126,
-      "team": "Saint Joseph's",
-      "abbr": "Saint Joseph's",
-      "rating": 3.3,
+      "team": "UIC",
+      "abbr": "UIC",
+      "rating": 4.1,
       "prev_rank": 123
     },
     {
       "rank": 127,
-      "team": "Western Michigan",
-      "abbr": "Western Michigan",
-      "rating": 3.3,
-      "prev_rank": 141
+      "team": "UT Rio Grande Valley",
+      "abbr": "UT Rio Grande Valley",
+      "rating": 4.1,
+      "prev_rank": 118
     },
     {
       "rank": 128,
-      "team": "Dayton",
-      "abbr": "Dayton",
-      "rating": 3.2,
-      "prev_rank": 115
+      "team": "American University",
+      "abbr": "American University",
+      "rating": 3.9,
+      "prev_rank": 188
     },
     {
       "rank": 129,
-      "team": "Kent State",
-      "abbr": "Kent State",
+      "team": "Mississippi State",
+      "abbr": "Mississippi State",
+      "rating": 3.8,
+      "prev_rank": 145
+    },
+    {
+      "rank": 130,
+      "team": "South Dakota State",
+      "abbr": "South Dakota State",
+      "rating": 3.8,
+      "prev_rank": 134
+    },
+    {
+      "rank": 131,
+      "team": "Stephen F. Austin",
+      "abbr": "Stephen F. Austin",
+      "rating": 3.6,
+      "prev_rank": 124
+    },
+    {
+      "rank": 132,
+      "team": "Saint Joseph's",
+      "abbr": "Saint Joseph's",
+      "rating": 3.3,
+      "prev_rank": 126
+    },
+    {
+      "rank": 133,
+      "team": "Western Michigan",
+      "abbr": "Western Michigan",
+      "rating": 3.3,
+      "prev_rank": 127
+    },
+    {
+      "rank": 134,
+      "team": "Colorado State",
+      "abbr": "Colorado State",
+      "rating": 3.2,
+      "prev_rank": 135
+    },
+    {
+      "rank": 135,
+      "team": "Dayton",
+      "abbr": "Dayton",
       "rating": 3.2,
       "prev_rank": 128
     },
     {
-      "rank": 130,
+      "rank": 136,
       "team": "Lehigh",
       "abbr": "Lehigh",
       "rating": 3.1,
-      "prev_rank": 125
-    },
-    {
-      "rank": 131,
-      "team": "Louisiana Tech",
-      "abbr": "Louisiana Tech",
-      "rating": 3.1,
-      "prev_rank": 127
-    },
-    {
-      "rank": 132,
-      "team": "Oregon",
-      "abbr": "Oregon",
-      "rating": 3.0,
-      "prev_rank": 154
-    },
-    {
-      "rank": 133,
-      "team": "Maryland",
-      "abbr": "Maryland",
-      "rating": 2.9,
-      "prev_rank": 129
-    },
-    {
-      "rank": 134,
-      "team": "South Dakota State",
-      "abbr": "South Dakota State",
-      "rating": 2.8,
-      "prev_rank": 145
-    },
-    {
-      "rank": 135,
-      "team": "Colorado State",
-      "abbr": "Colorado State",
-      "rating": 2.5,
-      "prev_rank": 132
-    },
-    {
-      "rank": 136,
-      "team": "North Texas",
-      "abbr": "North Texas",
-      "rating": 2.5,
-      "prev_rank": 111
+      "prev_rank": 130
     },
     {
       "rank": 137,
-      "team": "South Carolina",
-      "abbr": "South Carolina",
-      "rating": 2.5,
-      "prev_rank": 149
+      "team": "UT Martin",
+      "abbr": "UT Martin",
+      "rating": 3.0,
+      "prev_rank": 111
     },
     {
       "rank": 138,
-      "team": "Cornell",
-      "abbr": "Cornell",
-      "rating": 2.3,
-      "prev_rank": 137
+      "team": "Kentucky",
+      "abbr": "Kentucky",
+      "rating": 2.7,
+      "prev_rank": 117
     },
     {
       "rank": 139,
-      "team": "Memphis",
-      "abbr": "Memphis",
-      "rating": 2.2,
-      "prev_rank": 138
+      "team": "Old Dominion",
+      "abbr": "Old Dominion",
+      "rating": 2.5,
+      "prev_rank": 144
     },
     {
       "rank": 140,
-      "team": "San Diego",
-      "abbr": "San Diego",
+      "team": "Pennsylvania",
+      "abbr": "Pennsylvania",
+      "rating": 2.4,
+      "prev_rank": 148
+    },
+    {
+      "rank": 141,
+      "team": "Loyola Chicago",
+      "abbr": "Loyola Chicago",
+      "rating": 2.3,
+      "prev_rank": 122
+    },
+    {
+      "rank": 142,
+      "team": "Kent State",
+      "abbr": "Kent State",
+      "rating": 2.2,
+      "prev_rank": 129
+    },
+    {
+      "rank": 143,
+      "team": "Memphis",
+      "abbr": "Memphis",
       "rating": 2.2,
       "prev_rank": 139
     },
     {
-      "rank": 141,
-      "team": "Texas A&M-Corpus Christi",
-      "abbr": "Texas A&M-Corpus Christi",
+      "rank": 144,
+      "team": "San Diego",
+      "abbr": "San Diego",
       "rating": 2.2,
       "prev_rank": 140
     },
     {
-      "rank": 142,
+      "rank": 145,
       "team": "Rutgers",
       "abbr": "Rutgers",
       "rating": 2.1,
-      "prev_rank": 131
-    },
-    {
-      "rank": 143,
-      "team": "Towson",
-      "abbr": "Towson",
-      "rating": 2.1,
-      "prev_rank": 143
-    },
-    {
-      "rank": 144,
-      "team": "Old Dominion",
-      "abbr": "Old Dominion",
-      "rating": 2.0,
-      "prev_rank": 120
-    },
-    {
-      "rank": 145,
-      "team": "Mississippi State",
-      "abbr": "Mississippi State",
-      "rating": 1.8,
-      "prev_rank": 116
+      "prev_rank": 142
     },
     {
       "rank": 146,
-      "team": "UC Davis",
-      "abbr": "UC Davis",
-      "rating": 1.7,
-      "prev_rank": 146
+      "team": "Pepperdine",
+      "abbr": "Pepperdine",
+      "rating": 1.9,
+      "prev_rank": 157
     },
     {
       "rank": 147,
-      "team": "Louisville",
-      "abbr": "Louisville",
-      "rating": 1.5,
-      "prev_rank": 144
+      "team": "Belmont",
+      "abbr": "Belmont",
+      "rating": 1.8,
+      "prev_rank": 155
     },
     {
       "rank": 148,
-      "team": "Pennsylvania",
-      "abbr": "Pennsylvania",
-      "rating": 1.5,
-      "prev_rank": 151
+      "team": "Louisville",
+      "abbr": "Louisville",
+      "rating": 1.4,
+      "prev_rank": 147
     },
     {
       "rank": 149,
-      "team": "Santa Clara",
-      "abbr": "Santa Clara",
-      "rating": 1.4,
-      "prev_rank": 71
-    },
-    {
-      "rank": 150,
       "team": "Cal State Northridge",
       "abbr": "Cal State Northridge",
       "rating": 1.1,
-      "prev_rank": 194
+      "prev_rank": 150
+    },
+    {
+      "rank": 150,
+      "team": "Maryland",
+      "abbr": "Maryland",
+      "rating": 1.1,
+      "prev_rank": 133
     },
     {
       "rank": 151,
       "team": "Georgia State",
       "abbr": "Georgia State",
       "rating": 0.9,
-      "prev_rank": 159
+      "prev_rank": 151
     },
     {
       "rank": 152,
@@ -1071,136 +1071,136 @@
     },
     {
       "rank": 153,
-      "team": "San Jos\u00e9 State",
-      "abbr": "San Jos\u00e9 State",
+      "team": "Ohio State",
+      "abbr": "Ohio State",
       "rating": 0.9,
-      "prev_rank": 171
+      "prev_rank": 156
     },
     {
       "rank": 154,
-      "team": "Washington",
-      "abbr": "Washington",
-      "rating": 0.9,
-      "prev_rank": 124
-    },
-    {
-      "rank": 155,
-      "team": "Belmont",
-      "abbr": "Belmont",
+      "team": "San Jos\u00e9 State",
+      "abbr": "San Jos\u00e9 State",
       "rating": 0.8,
-      "prev_rank": 155
-    },
-    {
-      "rank": 156,
-      "team": "Ohio State",
-      "abbr": "Ohio State",
-      "rating": 0.4,
       "prev_rank": 153
     },
     {
+      "rank": 155,
+      "team": "Santa Clara",
+      "abbr": "Santa Clara",
+      "rating": 0.8,
+      "prev_rank": 149
+    },
+    {
+      "rank": 156,
+      "team": "North Texas",
+      "abbr": "North Texas",
+      "rating": 0.7,
+      "prev_rank": 136
+    },
+    {
       "rank": 157,
-      "team": "Pepperdine",
-      "abbr": "Pepperdine",
+      "team": "Cornell",
+      "abbr": "Cornell",
       "rating": 0.4,
-      "prev_rank": 188
+      "prev_rank": 138
     },
     {
       "rank": 158,
-      "team": "Portland State",
-      "abbr": "Portland State",
-      "rating": 0.2,
-      "prev_rank": 160
+      "team": "Louisiana Tech",
+      "abbr": "Louisiana Tech",
+      "rating": 0.4,
+      "prev_rank": 131
     },
     {
       "rank": 159,
-      "team": "Texas",
-      "abbr": "Texas",
+      "team": "Fairfield",
+      "abbr": "Fairfield",
       "rating": 0.2,
-      "prev_rank": 102
+      "prev_rank": 185
     },
     {
       "rank": 160,
-      "team": "Campbell",
-      "abbr": "Campbell",
-      "rating": -0.0,
-      "prev_rank": 169
+      "team": "Princeton",
+      "abbr": "Princeton",
+      "rating": 0.2,
+      "prev_rank": 171
     },
     {
       "rank": 161,
-      "team": "Delaware",
-      "abbr": "Delaware",
-      "rating": -0.0,
-      "prev_rank": 161
+      "team": "East Tennessee State",
+      "abbr": "East Tennessee State",
+      "rating": 0.1,
+      "prev_rank": 180
     },
     {
       "rank": 162,
-      "team": "Marshall",
-      "abbr": "Marshall",
-      "rating": -0.1,
-      "prev_rank": 162
-    },
-    {
-      "rank": 163,
       "team": "Tulane",
       "abbr": "Tulane",
       "rating": -0.2,
-      "prev_rank": 202
+      "prev_rank": 163
     },
     {
-      "rank": 164,
+      "rank": 163,
       "team": "Marist",
       "abbr": "Marist",
       "rating": -0.3,
       "prev_rank": 164
     },
     {
-      "rank": 165,
+      "rank": 164,
       "team": "Miami (OH)",
       "abbr": "Miami (OH)",
       "rating": -0.3,
-      "prev_rank": 122
-    },
-    {
-      "rank": 166,
-      "team": "Florida International",
-      "abbr": "Florida International",
-      "rating": -0.4,
       "prev_rank": 165
     },
     {
-      "rank": 167,
-      "team": "Liberty",
-      "abbr": "Liberty",
-      "rating": -0.5,
-      "prev_rank": 166
+      "rank": 165,
+      "team": "Delaware",
+      "abbr": "Delaware",
+      "rating": -0.4,
+      "prev_rank": 161
     },
     {
-      "rank": 168,
-      "team": "Missouri State",
-      "abbr": "Missouri State",
+      "rank": 166,
+      "team": "Liberty",
+      "abbr": "Liberty",
       "rating": -0.5,
       "prev_rank": 167
     },
     {
-      "rank": 169,
-      "team": "New Mexico",
-      "abbr": "New Mexico",
+      "rank": 167,
+      "team": "Washington",
+      "abbr": "Washington",
+      "rating": -0.5,
+      "prev_rank": 154
+    },
+    {
+      "rank": 168,
+      "team": "Florida Gulf Coast",
+      "abbr": "Florida Gulf Coast",
       "rating": -0.6,
-      "prev_rank": 175
+      "prev_rank": 186
+    },
+    {
+      "rank": 169,
+      "team": "Campbell",
+      "abbr": "Campbell",
+      "rating": -0.7,
+      "prev_rank": 160
     },
     {
       "rank": 170,
-      "team": "New Mexico State",
-      "abbr": "New Mexico State",
+      "team": "Florida Atlantic",
+      "abbr": "Florida Atlantic",
       "rating": -0.7,
-      "prev_rank": 170
+      "prev_rank": 195
     },
     {
       "rank": 171,
-      "team": "Princeton",
-      "abbr": "Princeton",
-      "rating": -0.7,
-      "prev_rank": 168
+      "team": "Drexel",
+      "abbr": "Drexel",
+      "rating": -0.8,
+      "prev_rank": 202
     },
     {
       "rank": 172,
@@ -1214,1350 +1214,1350 @@
       "team": "Utah Valley",
       "abbr": "Utah Valley",
       "rating": -0.8,
-      "prev_rank": 134
+      "prev_rank": 173
     },
     {
       "rank": 174,
       "team": "Chattanooga",
       "abbr": "Chattanooga",
       "rating": -0.9,
-      "prev_rank": 173
-    },
-    {
-      "rank": 175,
-      "team": "South Alabama",
-      "abbr": "South Alabama",
-      "rating": -0.9,
-      "prev_rank": 176
-    },
-    {
-      "rank": 176,
-      "team": "Loyola Marymount",
-      "abbr": "Loyola Marymount",
-      "rating": -1.0,
-      "prev_rank": 142
-    },
-    {
-      "rank": 177,
-      "team": "California Baptist",
-      "abbr": "California Baptist",
-      "rating": -1.1,
-      "prev_rank": 181
-    },
-    {
-      "rank": 178,
-      "team": "Temple",
-      "abbr": "Temple",
-      "rating": -1.1,
-      "prev_rank": 195
-    },
-    {
-      "rank": 179,
-      "team": "Drake",
-      "abbr": "Drake",
-      "rating": -1.2,
-      "prev_rank": 182
-    },
-    {
-      "rank": 180,
-      "team": "East Tennessee State",
-      "abbr": "East Tennessee State",
-      "rating": -1.2,
       "prev_rank": 174
     },
     {
-      "rank": 181,
-      "team": "Charleston",
-      "abbr": "Charleston",
-      "rating": -1.3,
-      "prev_rank": 184
+      "rank": 175,
+      "team": "Portland State",
+      "abbr": "Portland State",
+      "rating": -0.9,
+      "prev_rank": 158
     },
     {
-      "rank": 182,
+      "rank": 176,
+      "team": "South Alabama",
+      "abbr": "South Alabama",
+      "rating": -0.9,
+      "prev_rank": 175
+    },
+    {
+      "rank": 177,
+      "team": "Marshall",
+      "abbr": "Marshall",
+      "rating": -1.0,
+      "prev_rank": 162
+    },
+    {
+      "rank": 178,
+      "team": "Drake",
+      "abbr": "Drake",
+      "rating": -1.2,
+      "prev_rank": 179
+    },
+    {
+      "rank": 179,
+      "team": "Massachusetts",
+      "abbr": "Massachusetts",
+      "rating": -1.2,
+      "prev_rank": 187
+    },
+    {
+      "rank": 180,
+      "team": "Clemson",
+      "abbr": "Clemson",
+      "rating": -1.3,
+      "prev_rank": 190
+    },
+    {
+      "rank": 181,
       "team": "Houston Christian",
       "abbr": "Houston Christian",
       "rating": -1.3,
-      "prev_rank": 186
+      "prev_rank": 182
+    },
+    {
+      "rank": 182,
+      "team": "Charleston",
+      "abbr": "Charleston",
+      "rating": -1.5,
+      "prev_rank": 181
     },
     {
       "rank": 183,
-      "team": "UNLV",
-      "abbr": "UNLV",
-      "rating": -1.7,
+      "team": "Temple",
+      "abbr": "Temple",
+      "rating": -1.6,
       "prev_rank": 178
     },
     {
       "rank": 184,
-      "team": "Washington State",
-      "abbr": "Washington State",
+      "team": "UNLV",
+      "abbr": "UNLV",
       "rating": -1.7,
-      "prev_rank": 207
+      "prev_rank": 183
     },
     {
       "rank": 185,
-      "team": "Fairfield",
-      "abbr": "Fairfield",
-      "rating": -1.8,
-      "prev_rank": 221
+      "team": "Washington State",
+      "abbr": "Washington State",
+      "rating": -1.7,
+      "prev_rank": 184
     },
     {
       "rank": 186,
-      "team": "Florida Gulf Coast",
-      "abbr": "Florida Gulf Coast",
-      "rating": -1.9,
-      "prev_rank": 220
+      "team": "Dartmouth",
+      "abbr": "Dartmouth",
+      "rating": -1.8,
+      "prev_rank": 198
     },
     {
       "rank": 187,
-      "team": "Massachusetts",
-      "abbr": "Massachusetts",
-      "rating": -1.9,
-      "prev_rank": 187
-    },
-    {
-      "rank": 188,
-      "team": "American University",
-      "abbr": "American University",
-      "rating": -2.0,
-      "prev_rank": 279
-    },
-    {
-      "rank": 189,
       "team": "Bellarmine",
       "abbr": "Bellarmine",
       "rating": -2.0,
-      "prev_rank": 196
+      "prev_rank": 189
     },
     {
-      "rank": 190,
-      "team": "Clemson",
-      "abbr": "Clemson",
-      "rating": -2.0,
-      "prev_rank": 156
+      "rank": 188,
+      "team": "Kansas City",
+      "abbr": "Kansas City",
+      "rating": -2.1,
+      "prev_rank": 207
     },
     {
-      "rank": 191,
+      "rank": 189,
       "team": "Toledo",
       "abbr": "Toledo",
       "rating": -2.1,
-      "prev_rank": 177
+      "prev_rank": 191
     },
     {
-      "rank": 192,
+      "rank": 190,
+      "team": "Tarleton State",
+      "abbr": "Tarleton State",
+      "rating": -2.2,
+      "prev_rank": 194
+    },
+    {
+      "rank": 191,
       "team": "Tennessee Tech",
       "abbr": "Tennessee Tech",
       "rating": -2.2,
-      "prev_rank": 133
+      "prev_rank": 192
+    },
+    {
+      "rank": 192,
+      "team": "Utah",
+      "abbr": "Utah",
+      "rating": -2.2,
+      "prev_rank": 206
     },
     {
       "rank": 193,
       "team": "Middle Tennessee",
       "abbr": "Middle Tennessee",
       "rating": -2.3,
-      "prev_rank": 200
-    },
-    {
-      "rank": 194,
-      "team": "Tarleton State",
-      "abbr": "Tarleton State",
-      "rating": -2.3,
-      "prev_rank": 218
-    },
-    {
-      "rank": 195,
-      "team": "Florida Atlantic",
-      "abbr": "Florida Atlantic",
-      "rating": -2.5,
-      "prev_rank": 179
-    },
-    {
-      "rank": 196,
-      "team": "Jacksonville State",
-      "abbr": "Jacksonville State",
-      "rating": -2.6,
-      "prev_rank": 212
-    },
-    {
-      "rank": 197,
-      "team": "Vermont",
-      "abbr": "Vermont",
-      "rating": -2.6,
-      "prev_rank": 192
-    },
-    {
-      "rank": 198,
-      "team": "Dartmouth",
-      "abbr": "Dartmouth",
-      "rating": -2.8,
-      "prev_rank": 238
-    },
-    {
-      "rank": 199,
-      "team": "Green Bay",
-      "abbr": "Green Bay",
-      "rating": -2.8,
-      "prev_rank": 204
-    },
-    {
-      "rank": 200,
-      "team": "Fresno State",
-      "abbr": "Fresno State",
-      "rating": -2.9,
-      "prev_rank": 185
-    },
-    {
-      "rank": 201,
-      "team": "UTEP",
-      "abbr": "UTEP",
-      "rating": -2.9,
-      "prev_rank": 206
-    },
-    {
-      "rank": 202,
-      "team": "Drexel",
-      "abbr": "Drexel",
-      "rating": -3.1,
-      "prev_rank": 241
-    },
-    {
-      "rank": 203,
-      "team": "Northern Illinois",
-      "abbr": "Northern Illinois",
-      "rating": -3.1,
-      "prev_rank": 201
-    },
-    {
-      "rank": 204,
-      "team": "Troy",
-      "abbr": "Troy",
-      "rating": -3.1,
-      "prev_rank": 208
-    },
-    {
-      "rank": 205,
-      "team": "Central Arkansas",
-      "abbr": "Central Arkansas",
-      "rating": -3.2,
-      "prev_rank": 219
-    },
-    {
-      "rank": 206,
-      "team": "Utah",
-      "abbr": "Utah",
-      "rating": -3.2,
-      "prev_rank": 223
-    },
-    {
-      "rank": 207,
-      "team": "Kansas City",
-      "abbr": "Kansas City",
-      "rating": -3.4,
-      "prev_rank": 215
-    },
-    {
-      "rank": 208,
-      "team": "Binghamton",
-      "abbr": "Binghamton",
-      "rating": -3.5,
-      "prev_rank": 213
-    },
-    {
-      "rank": 209,
-      "team": "Hampton",
-      "abbr": "Hampton",
-      "rating": -3.5,
-      "prev_rank": 251
-    },
-    {
-      "rank": 210,
-      "team": "Missouri",
-      "abbr": "Missouri",
-      "rating": -3.6,
       "prev_rank": 193
     },
     {
-      "rank": 211,
-      "team": "Cal State Bakersfield",
-      "abbr": "Cal State Bakersfield",
-      "rating": -3.7,
-      "prev_rank": 216
+      "rank": 194,
+      "team": "Howard",
+      "abbr": "Howard",
+      "rating": -2.6,
+      "prev_rank": 125
     },
     {
-      "rank": 212,
-      "team": "Samford",
-      "abbr": "Samford",
-      "rating": -3.7,
-      "prev_rank": 189
+      "rank": 195,
+      "team": "UAB",
+      "abbr": "UAB",
+      "rating": -2.6,
+      "prev_rank": 219
     },
     {
-      "rank": 213,
-      "team": "Delaware State",
-      "abbr": "Delaware State",
-      "rating": -3.9,
-      "prev_rank": 254
+      "rank": 196,
+      "team": "Florida International",
+      "abbr": "Florida International",
+      "rating": -2.8,
+      "prev_rank": 166
     },
     {
-      "rank": 214,
-      "team": "Oral Roberts",
-      "abbr": "Oral Roberts",
-      "rating": -4.1,
-      "prev_rank": 230
+      "rank": 197,
+      "team": "Green Bay",
+      "abbr": "Green Bay",
+      "rating": -2.8,
+      "prev_rank": 199
     },
     {
-      "rank": 215,
-      "team": "Quinnipiac",
-      "abbr": "Quinnipiac",
-      "rating": -4.1,
-      "prev_rank": 236
+      "rank": 198,
+      "team": "Fresno State",
+      "abbr": "Fresno State",
+      "rating": -2.9,
+      "prev_rank": 200
     },
     {
-      "rank": 216,
-      "team": "UMBC",
-      "abbr": "UMBC",
-      "rating": -4.1,
+      "rank": 199,
+      "team": "UTEP",
+      "abbr": "UTEP",
+      "rating": -2.9,
+      "prev_rank": 201
+    },
+    {
+      "rank": 200,
+      "team": "Northern Illinois",
+      "abbr": "Northern Illinois",
+      "rating": -3.1,
       "prev_rank": 203
     },
     {
-      "rank": 217,
-      "team": "Denver",
-      "abbr": "Denver",
-      "rating": -4.2,
-      "prev_rank": 222
+      "rank": 201,
+      "team": "Troy",
+      "abbr": "Troy",
+      "rating": -3.1,
+      "prev_rank": 204
     },
     {
-      "rank": 218,
-      "team": "Presbyterian",
-      "abbr": "Presbyterian",
-      "rating": -4.2,
-      "prev_rank": 271
+      "rank": 202,
+      "team": "Central Arkansas",
+      "abbr": "Central Arkansas",
+      "rating": -3.2,
+      "prev_rank": 205
     },
     {
-      "rank": 219,
-      "team": "UAB",
-      "abbr": "UAB",
-      "rating": -4.3,
-      "prev_rank": 190
+      "rank": 203,
+      "team": "Eastern Washington",
+      "abbr": "Eastern Washington",
+      "rating": -3.3,
+      "prev_rank": 234
     },
     {
-      "rank": 220,
-      "team": "Charleston Southern",
-      "abbr": "Charleston Southern",
-      "rating": -4.4,
-      "prev_rank": 224
+      "rank": 204,
+      "team": "Vermont",
+      "abbr": "Vermont",
+      "rating": -3.4,
+      "prev_rank": 197
     },
     {
-      "rank": 221,
-      "team": "South Dakota",
-      "abbr": "South Dakota",
-      "rating": -4.4,
-      "prev_rank": 217
+      "rank": 205,
+      "team": "Binghamton",
+      "abbr": "Binghamton",
+      "rating": -3.5,
+      "prev_rank": 208
     },
     {
-      "rank": 222,
-      "team": "Austin Peay",
-      "abbr": "Austin Peay",
-      "rating": -4.6,
-      "prev_rank": 228
+      "rank": 206,
+      "team": "Hampton",
+      "abbr": "Hampton",
+      "rating": -3.5,
+      "prev_rank": 209
     },
     {
-      "rank": 223,
-      "team": "South Carolina State",
-      "abbr": "South Carolina State",
-      "rating": -4.8,
+      "rank": 207,
+      "team": "Northeastern",
+      "abbr": "Northeastern",
+      "rating": -3.5,
       "prev_rank": 231
     },
     {
-      "rank": 224,
+      "rank": 208,
+      "team": "Cal State Bakersfield",
+      "abbr": "Cal State Bakersfield",
+      "rating": -3.7,
+      "prev_rank": 211
+    },
+    {
+      "rank": 209,
+      "team": "Samford",
+      "abbr": "Samford",
+      "rating": -3.7,
+      "prev_rank": 212
+    },
+    {
+      "rank": 210,
+      "team": "Loyola Marymount",
+      "abbr": "Loyola Marymount",
+      "rating": -3.8,
+      "prev_rank": 176
+    },
+    {
+      "rank": 211,
+      "team": "Utah Tech",
+      "abbr": "Utah Tech",
+      "rating": -3.8,
+      "prev_rank": 248
+    },
+    {
+      "rank": 212,
+      "team": "Delaware State",
+      "abbr": "Delaware State",
+      "rating": -3.9,
+      "prev_rank": 213
+    },
+    {
+      "rank": 213,
+      "team": "VMI",
+      "abbr": "VMI",
+      "rating": -4.0,
+      "prev_rank": 245
+    },
+    {
+      "rank": 214,
+      "team": "Quinnipiac",
+      "abbr": "Quinnipiac",
+      "rating": -4.1,
+      "prev_rank": 215
+    },
+    {
+      "rank": 215,
+      "team": "UMBC",
+      "abbr": "UMBC",
+      "rating": -4.1,
+      "prev_rank": 216
+    },
+    {
+      "rank": 216,
+      "team": "Presbyterian",
+      "abbr": "Presbyterian",
+      "rating": -4.2,
+      "prev_rank": 218
+    },
+    {
+      "rank": 217,
+      "team": "Charleston Southern",
+      "abbr": "Charleston Southern",
+      "rating": -4.4,
+      "prev_rank": 220
+    },
+    {
+      "rank": 218,
+      "team": "South Dakota",
+      "abbr": "South Dakota",
+      "rating": -4.4,
+      "prev_rank": 221
+    },
+    {
+      "rank": 219,
+      "team": "Oral Roberts",
+      "abbr": "Oral Roberts",
+      "rating": -4.5,
+      "prev_rank": 214
+    },
+    {
+      "rank": 220,
+      "team": "Sam Houston",
+      "abbr": "Sam Houston",
+      "rating": -4.5,
+      "prev_rank": 229
+    },
+    {
+      "rank": 221,
+      "team": "Austin Peay",
+      "abbr": "Austin Peay",
+      "rating": -4.6,
+      "prev_rank": 222
+    },
+    {
+      "rank": 222,
+      "team": "California Baptist",
+      "abbr": "California Baptist",
+      "rating": -4.6,
+      "prev_rank": 177
+    },
+    {
+      "rank": 223,
       "team": "Idaho",
       "abbr": "Idaho",
+      "rating": -4.9,
+      "prev_rank": 224
+    },
+    {
+      "rank": 224,
+      "team": "Montana State",
+      "abbr": "Montana State",
       "rating": -4.9,
       "prev_rank": 225
     },
     {
       "rank": 225,
-      "team": "Montana State",
-      "abbr": "Montana State",
-      "rating": -4.9,
-      "prev_rank": 233
-    },
-    {
-      "rank": 226,
       "team": "North Carolina A&T",
       "abbr": "North Carolina A&T",
-      "rating": -4.9,
-      "prev_rank": 205
-    },
-    {
-      "rank": 227,
-      "team": "UMass Lowell",
-      "abbr": "UMass Lowell",
       "rating": -4.9,
       "prev_rank": 226
     },
     {
-      "rank": 228,
-      "team": "North Dakota State",
-      "abbr": "North Dakota State",
-      "rating": -5.0,
-      "prev_rank": 199
+      "rank": 226,
+      "team": "Jacksonville State",
+      "abbr": "Jacksonville State",
+      "rating": -5.1,
+      "prev_rank": 196
     },
     {
-      "rank": 229,
-      "team": "Sam Houston",
-      "abbr": "Sam Houston",
-      "rating": -5.0,
-      "prev_rank": 180
-    },
-    {
-      "rank": 230,
+      "rank": 227,
       "team": "Hofstra",
       "abbr": "Hofstra",
       "rating": -5.2,
-      "prev_rank": 239
+      "prev_rank": 230
     },
     {
-      "rank": 231,
-      "team": "Northeastern",
-      "abbr": "Northeastern",
-      "rating": -5.2,
-      "prev_rank": 266
-    },
-    {
-      "rank": 232,
+      "rank": 228,
       "team": "Georgia Tech",
       "abbr": "Georgia Tech",
       "rating": -5.3,
-      "prev_rank": 214
+      "prev_rank": 232
     },
     {
-      "rank": 233,
+      "rank": 229,
+      "team": "Denver",
+      "abbr": "Denver",
+      "rating": -5.4,
+      "prev_rank": 217
+    },
+    {
+      "rank": 230,
       "team": "Butler",
       "abbr": "Butler",
       "rating": -5.5,
-      "prev_rank": 183
+      "prev_rank": 233
     },
     {
-      "rank": 234,
-      "team": "Eastern Washington",
-      "abbr": "Eastern Washington",
-      "rating": -5.5,
-      "prev_rank": 292
-    },
-    {
-      "rank": 235,
+      "rank": 231,
       "team": "IU Indianapolis",
       "abbr": "IU Indianapolis",
       "rating": -5.5,
-      "prev_rank": 242
+      "prev_rank": 235
     },
     {
-      "rank": 236,
-      "team": "Portland",
-      "abbr": "Portland",
+      "rank": 232,
+      "team": "Queens University",
+      "abbr": "Queens University",
       "rating": -5.5,
-      "prev_rank": 211
+      "prev_rank": 259
     },
     {
-      "rank": 237,
+      "rank": 233,
+      "team": "UMass Lowell",
+      "abbr": "UMass Lowell",
+      "rating": -5.5,
+      "prev_rank": 227
+    },
+    {
+      "rank": 234,
       "team": "Yale",
       "abbr": "Yale",
       "rating": -5.5,
-      "prev_rank": 229
+      "prev_rank": 237
     },
     {
-      "rank": 238,
-      "team": "Kansas State",
-      "abbr": "Kansas State",
-      "rating": -5.6,
-      "prev_rank": 243
-    },
-    {
-      "rank": 239,
+      "rank": 235,
       "team": "Southeast Missouri State",
       "abbr": "Southeast Missouri State",
       "rating": -5.6,
-      "prev_rank": 257
+      "prev_rank": 239
     },
     {
-      "rank": 240,
+      "rank": 236,
       "team": "Northern Kentucky",
       "abbr": "Northern Kentucky",
       "rating": -5.7,
+      "prev_rank": 240
+    },
+    {
+      "rank": 237,
+      "team": "UTSA",
+      "abbr": "UTSA",
+      "rating": -5.7,
+      "prev_rank": 241
+    },
+    {
+      "rank": 238,
+      "team": "Wofford",
+      "abbr": "Wofford",
+      "rating": -5.7,
+      "prev_rank": 242
+    },
+    {
+      "rank": 239,
+      "team": "Georgia Southern",
+      "abbr": "Georgia Southern",
+      "rating": -5.8,
+      "prev_rank": 243
+    },
+    {
+      "rank": 240,
+      "team": "Lamar",
+      "abbr": "Lamar",
+      "rating": -5.8,
       "prev_rank": 244
     },
     {
       "rank": 241,
-      "team": "UTSA",
-      "abbr": "UTSA",
-      "rating": -5.7,
-      "prev_rank": 245
-    },
-    {
-      "rank": 242,
-      "team": "Wofford",
-      "abbr": "Wofford",
-      "rating": -5.7,
+      "team": "Youngstown State",
+      "abbr": "Youngstown State",
+      "rating": -6.0,
       "prev_rank": 246
     },
     {
-      "rank": 243,
-      "team": "Georgia Southern",
-      "abbr": "Georgia Southern",
-      "rating": -5.8,
-      "prev_rank": 232
-    },
-    {
-      "rank": 244,
-      "team": "Lamar",
-      "abbr": "Lamar",
-      "rating": -5.8,
-      "prev_rank": 248
-    },
-    {
-      "rank": 245,
-      "team": "VMI",
-      "abbr": "VMI",
-      "rating": -5.9,
-      "prev_rank": 250
-    },
-    {
-      "rank": 246,
-      "team": "Youngstown State",
-      "abbr": "Youngstown State",
-      "rating": -5.9,
-      "prev_rank": 237
-    },
-    {
-      "rank": 247,
-      "team": "East Carolina",
-      "abbr": "East Carolina",
-      "rating": -6.0,
-      "prev_rank": 198
-    },
-    {
-      "rank": 248,
-      "team": "Utah Tech",
-      "abbr": "Utah Tech",
-      "rating": -6.0,
-      "prev_rank": 252
-    },
-    {
-      "rank": 249,
-      "team": "Indiana State",
-      "abbr": "Indiana State",
-      "rating": -6.2,
-      "prev_rank": 227
-    },
-    {
-      "rank": 250,
+      "rank": 242,
       "team": "Longwood",
       "abbr": "Longwood",
       "rating": -6.2,
-      "prev_rank": 235
+      "prev_rank": 250
     },
     {
-      "rank": 251,
+      "rank": 243,
       "team": "Morgan State",
       "abbr": "Morgan State",
       "rating": -6.2,
-      "prev_rank": 255
+      "prev_rank": 251
     },
     {
-      "rank": 252,
-      "team": "SIU Edwardsville",
-      "abbr": "SIU Edwardsville",
-      "rating": -6.4,
-      "prev_rank": 256
-    },
-    {
-      "rank": 253,
-      "team": "Mercer",
-      "abbr": "Mercer",
-      "rating": -6.5,
+      "rank": 244,
+      "team": "Southern Miss",
+      "abbr": "Southern Miss",
+      "rating": -6.3,
       "prev_rank": 258
     },
     {
-      "rank": 254,
-      "team": "North Dakota",
-      "abbr": "North Dakota",
-      "rating": -6.6,
-      "prev_rank": 234
-    },
-    {
-      "rank": 255,
-      "team": "Omaha",
-      "abbr": "Omaha",
-      "rating": -6.6,
-      "prev_rank": 260
-    },
-    {
-      "rank": 256,
-      "team": "UAlbany",
-      "abbr": "UAlbany",
-      "rating": -6.6,
-      "prev_rank": 191
-    },
-    {
-      "rank": 257,
-      "team": "New Haven",
-      "abbr": "New Haven",
-      "rating": -6.7,
-      "prev_rank": 261
-    },
-    {
-      "rank": 258,
-      "team": "Southern Miss",
-      "abbr": "Southern Miss",
-      "rating": -6.7,
-      "prev_rank": 262
-    },
-    {
-      "rank": 259,
-      "team": "Queens University",
-      "abbr": "Queens University",
-      "rating": -6.8,
-      "prev_rank": 263
-    },
-    {
-      "rank": 260,
-      "team": "Cal Poly",
-      "abbr": "Cal Poly",
-      "rating": -6.9,
-      "prev_rank": 274
-    },
-    {
-      "rank": 261,
-      "team": "Lindenwood",
-      "abbr": "Lindenwood",
-      "rating": -6.9,
-      "prev_rank": 287
-    },
-    {
-      "rank": 262,
-      "team": "St. Francis (PA)",
-      "abbr": "St. Francis (PA)",
-      "rating": -6.9,
-      "prev_rank": 264
-    },
-    {
-      "rank": 263,
-      "team": "Bradley",
-      "abbr": "Bradley",
-      "rating": -7.0,
-      "prev_rank": 265
-    },
-    {
-      "rank": 264,
-      "team": "Stonehill",
-      "abbr": "Stonehill",
-      "rating": -7.0,
-      "prev_rank": 290
-    },
-    {
-      "rank": 265,
-      "team": "Brown",
-      "abbr": "Brown",
-      "rating": -7.1,
-      "prev_rank": 267
-    },
-    {
-      "rank": 266,
-      "team": "Evansville",
-      "abbr": "Evansville",
-      "rating": -7.1,
-      "prev_rank": 268
-    },
-    {
-      "rank": 267,
-      "team": "UT Arlington",
-      "abbr": "UT Arlington",
-      "rating": -7.1,
-      "prev_rank": 209
-    },
-    {
-      "rank": 268,
-      "team": "William & Mary",
-      "abbr": "William & Mary",
-      "rating": -7.2,
-      "prev_rank": 269
-    },
-    {
-      "rank": 269,
-      "team": "Grambling",
-      "abbr": "Grambling",
-      "rating": -7.3,
-      "prev_rank": 281
-    },
-    {
-      "rank": 270,
-      "team": "Navy",
-      "abbr": "Navy",
-      "rating": -7.3,
-      "prev_rank": 270
-    },
-    {
-      "rank": 271,
-      "team": "UC San Diego",
-      "abbr": "UC San Diego",
-      "rating": -7.3,
-      "prev_rank": 272
-    },
-    {
-      "rank": 272,
-      "team": "Abilene Christian",
-      "abbr": "Abilene Christian",
-      "rating": -7.4,
-      "prev_rank": 273
-    },
-    {
-      "rank": 273,
-      "team": "Western Carolina",
-      "abbr": "Western Carolina",
-      "rating": -7.6,
-      "prev_rank": 197
-    },
-    {
-      "rank": 274,
-      "team": "Ball State",
-      "abbr": "Ball State",
-      "rating": -7.9,
-      "prev_rank": 275
-    },
-    {
-      "rank": 275,
-      "team": "North Florida",
-      "abbr": "North Florida",
-      "rating": -8.0,
-      "prev_rank": 303
-    },
-    {
-      "rank": 276,
-      "team": "Sacred Heart",
-      "abbr": "Sacred Heart",
-      "rating": -8.0,
-      "prev_rank": 277
-    },
-    {
-      "rank": 277,
-      "team": "Saint Peter's",
-      "abbr": "Saint Peter's",
-      "rating": -8.0,
-      "prev_rank": 278
-    },
-    {
-      "rank": 278,
-      "team": "Central Connecticut",
-      "abbr": "Central Connecticut",
-      "rating": -8.1,
+      "rank": 245,
+      "team": "Mercer",
+      "abbr": "Mercer",
+      "rating": -6.5,
       "prev_rank": 253
     },
     {
-      "rank": 279,
+      "rank": 246,
+      "team": "Indiana State",
+      "abbr": "Indiana State",
+      "rating": -6.6,
+      "prev_rank": 249
+    },
+    {
+      "rank": 247,
+      "team": "Missouri State",
+      "abbr": "Missouri State",
+      "rating": -6.6,
+      "prev_rank": 168
+    },
+    {
+      "rank": 248,
+      "team": "Omaha",
+      "abbr": "Omaha",
+      "rating": -6.6,
+      "prev_rank": 255
+    },
+    {
+      "rank": 249,
+      "team": "New Haven",
+      "abbr": "New Haven",
+      "rating": -6.7,
+      "prev_rank": 257
+    },
+    {
+      "rank": 250,
+      "team": "Navy",
+      "abbr": "Navy",
+      "rating": -6.9,
+      "prev_rank": 270
+    },
+    {
+      "rank": 251,
+      "team": "St. Francis (PA)",
+      "abbr": "St. Francis (PA)",
+      "rating": -6.9,
+      "prev_rank": 262
+    },
+    {
+      "rank": 252,
+      "team": "Bradley",
+      "abbr": "Bradley",
+      "rating": -7.0,
+      "prev_rank": 263
+    },
+    {
+      "rank": 253,
+      "team": "Brown",
+      "abbr": "Brown",
+      "rating": -7.1,
+      "prev_rank": 265
+    },
+    {
+      "rank": 254,
+      "team": "Evansville",
+      "abbr": "Evansville",
+      "rating": -7.1,
+      "prev_rank": 266
+    },
+    {
+      "rank": 255,
+      "team": "Abilene Christian",
+      "abbr": "Abilene Christian",
+      "rating": -7.2,
+      "prev_rank": 272
+    },
+    {
+      "rank": 256,
+      "team": "North Dakota",
+      "abbr": "North Dakota",
+      "rating": -7.2,
+      "prev_rank": 254
+    },
+    {
+      "rank": 257,
+      "team": "Eastern Kentucky",
+      "abbr": "Eastern Kentucky",
+      "rating": -7.3,
+      "prev_rank": 285
+    },
+    {
+      "rank": 258,
+      "team": "New Mexico State",
+      "abbr": "New Mexico State",
+      "rating": -7.3,
+      "prev_rank": 170
+    },
+    {
+      "rank": 259,
+      "team": "UC San Diego",
+      "abbr": "UC San Diego",
+      "rating": -7.3,
+      "prev_rank": 271
+    },
+    {
+      "rank": 260,
+      "team": "Robert Morris",
+      "abbr": "Robert Morris",
+      "rating": -7.4,
+      "prev_rank": 301
+    },
+    {
+      "rank": 261,
+      "team": "Portland",
+      "abbr": "Portland",
+      "rating": -7.5,
+      "prev_rank": 236
+    },
+    {
+      "rank": 262,
+      "team": "William & Mary",
+      "abbr": "William & Mary",
+      "rating": -7.6,
+      "prev_rank": 268
+    },
+    {
+      "rank": 263,
+      "team": "North Dakota State",
+      "abbr": "North Dakota State",
+      "rating": -7.7,
+      "prev_rank": 228
+    },
+    {
+      "rank": 264,
+      "team": "Sacred Heart",
+      "abbr": "Sacred Heart",
+      "rating": -7.8,
+      "prev_rank": 276
+    },
+    {
+      "rank": 265,
+      "team": "Ball State",
+      "abbr": "Ball State",
+      "rating": -7.9,
+      "prev_rank": 274
+    },
+    {
+      "rank": 266,
+      "team": "UNC Asheville",
+      "abbr": "UNC Asheville",
+      "rating": -7.9,
+      "prev_rank": 286
+    },
+    {
+      "rank": 267,
+      "team": "Coastal Carolina",
+      "abbr": "Coastal Carolina",
+      "rating": -8.0,
+      "prev_rank": 290
+    },
+    {
+      "rank": 268,
       "team": "Elon",
       "abbr": "Elon",
       "rating": -8.1,
-      "prev_rank": 247
+      "prev_rank": 279
     },
     {
-      "rank": 280,
+      "rank": 269,
       "team": "Lafayette",
       "abbr": "Lafayette",
       "rating": -8.1,
       "prev_rank": 280
     },
     {
-      "rank": 281,
+      "rank": 270,
+      "team": "Stonehill",
+      "abbr": "Stonehill",
+      "rating": -8.1,
+      "prev_rank": 264
+    },
+    {
+      "rank": 271,
       "team": "Harvard",
       "abbr": "Harvard",
+      "rating": -8.2,
+      "prev_rank": 281
+    },
+    {
+      "rank": 272,
+      "team": "Louisiana",
+      "abbr": "Louisiana",
       "rating": -8.2,
       "prev_rank": 282
     },
     {
-      "rank": 282,
-      "team": "Louisiana",
-      "abbr": "Louisiana",
-      "rating": -8.2,
-      "prev_rank": 291
-    },
-    {
-      "rank": 283,
+      "rank": 273,
       "team": "Niagara",
       "abbr": "Niagara",
       "rating": -8.2,
-      "prev_rank": 284
+      "prev_rank": 283
     },
     {
-      "rank": 284,
-      "team": "Mount St. Mary's",
-      "abbr": "Mount St. Mary's",
+      "rank": 274,
+      "team": "Army",
+      "abbr": "Army",
       "rating": -8.3,
-      "prev_rank": 285
-    },
-    {
-      "rank": 285,
-      "team": "Eastern Kentucky",
-      "abbr": "Eastern Kentucky",
-      "rating": -8.4,
       "prev_rank": 299
     },
     {
-      "rank": 286,
-      "team": "UNC Asheville",
-      "abbr": "UNC Asheville",
-      "rating": -8.4,
-      "prev_rank": 286
+      "rank": 275,
+      "team": "Fairleigh Dickinson",
+      "abbr": "Fairleigh Dickinson",
+      "rating": -8.3,
+      "prev_rank": 295
     },
     {
-      "rank": 287,
+      "rank": 276,
+      "team": "Mount St. Mary's",
+      "abbr": "Mount St. Mary's",
+      "rating": -8.3,
+      "prev_rank": 284
+    },
+    {
+      "rank": 277,
+      "team": "Cal Poly",
+      "abbr": "Cal Poly",
+      "rating": -8.4,
+      "prev_rank": 260
+    },
+    {
+      "rank": 278,
       "team": "Cal State Fullerton",
       "abbr": "Cal State Fullerton",
       "rating": -8.5,
-      "prev_rank": 210
+      "prev_rank": 287
     },
     {
-      "rank": 288,
+      "rank": 279,
+      "team": "Grambling",
+      "abbr": "Grambling",
+      "rating": -8.6,
+      "prev_rank": 269
+    },
+    {
+      "rank": 280,
+      "team": "Loyola Maryland",
+      "abbr": "Loyola Maryland",
+      "rating": -8.6,
+      "prev_rank": 315
+    },
+    {
+      "rank": 281,
+      "team": "Northwestern",
+      "abbr": "Northwestern",
+      "rating": -8.7,
+      "prev_rank": 293
+    },
+    {
+      "rank": 282,
+      "team": "Lindenwood",
+      "abbr": "Lindenwood",
+      "rating": -8.8,
+      "prev_rank": 261
+    },
+    {
+      "rank": 283,
       "team": "Little Rock",
       "abbr": "Little Rock",
-      "rating": -8.8,
-      "prev_rank": 289
-    },
-    {
-      "rank": 289,
-      "team": "South Carolina Upstate",
-      "abbr": "South Carolina Upstate",
       "rating": -8.8,
       "prev_rank": 288
     },
     {
-      "rank": 290,
-      "team": "Coastal Carolina",
-      "abbr": "Coastal Carolina",
+      "rank": 284,
+      "team": "South Carolina Upstate",
+      "abbr": "South Carolina Upstate",
       "rating": -9.1,
-      "prev_rank": 293
+      "prev_rank": 289
+    },
+    {
+      "rank": 285,
+      "team": "East Carolina",
+      "abbr": "East Carolina",
+      "rating": -9.2,
+      "prev_rank": 247
+    },
+    {
+      "rank": 286,
+      "team": "Long Beach State",
+      "abbr": "Long Beach State",
+      "rating": -9.3,
+      "prev_rank": 292
+    },
+    {
+      "rank": 287,
+      "team": "SIU Edwardsville",
+      "abbr": "SIU Edwardsville",
+      "rating": -9.4,
+      "prev_rank": 252
+    },
+    {
+      "rank": 288,
+      "team": "Penn State",
+      "abbr": "Penn State",
+      "rating": -9.6,
+      "prev_rank": 324
+    },
+    {
+      "rank": 289,
+      "team": "Central Connecticut",
+      "abbr": "Central Connecticut",
+      "rating": -9.7,
+      "prev_rank": 278
+    },
+    {
+      "rank": 290,
+      "team": "Lipscomb",
+      "abbr": "Lipscomb",
+      "rating": -9.7,
+      "prev_rank": 302
     },
     {
       "rank": 291,
-      "team": "Long Island University",
-      "abbr": "Long Island University",
-      "rating": -9.3,
-      "prev_rank": 306
+      "team": "Air Force",
+      "abbr": "Air Force",
+      "rating": -9.8,
+      "prev_rank": 309
     },
     {
       "rank": 292,
-      "team": "Long Beach State",
-      "abbr": "Long Beach State",
-      "rating": -9.6,
-      "prev_rank": 297
-    },
-    {
-      "rank": 293,
-      "team": "Northwestern",
-      "abbr": "Northwestern",
-      "rating": -9.6,
-      "prev_rank": 276
-    },
-    {
-      "rank": 294,
-      "team": "Bethune-Cookman",
-      "abbr": "Bethune-Cookman",
-      "rating": -9.7,
-      "prev_rank": 298
-    },
-    {
-      "rank": 295,
-      "team": "Fairleigh Dickinson",
-      "abbr": "Fairleigh Dickinson",
-      "rating": -9.7,
-      "prev_rank": 300
-    },
-    {
-      "rank": 296,
       "team": "The Citadel",
       "abbr": "The Citadel",
       "rating": -9.9,
-      "prev_rank": 301
+      "prev_rank": 296
+    },
+    {
+      "rank": 293,
+      "team": "Kansas State",
+      "abbr": "Kansas State",
+      "rating": -10.0,
+      "prev_rank": 238
+    },
+    {
+      "rank": 294,
+      "team": "South Carolina State",
+      "abbr": "South Carolina State",
+      "rating": -10.1,
+      "prev_rank": 223
+    },
+    {
+      "rank": 295,
+      "team": "North Florida",
+      "abbr": "North Florida",
+      "rating": -10.2,
+      "prev_rank": 275
+    },
+    {
+      "rank": 296,
+      "team": "Montana",
+      "abbr": "Montana",
+      "rating": -10.3,
+      "prev_rank": 300
     },
     {
       "rank": 297,
-      "team": "Alabama A&M",
-      "abbr": "Alabama A&M",
-      "rating": -10.1,
-      "prev_rank": 240
+      "team": "Texas A&M-Corpus Christi",
+      "abbr": "Texas A&M-Corpus Christi",
+      "rating": -10.3,
+      "prev_rank": 141
     },
     {
       "rank": 298,
-      "team": "UNC Greensboro",
-      "abbr": "UNC Greensboro",
-      "rating": -10.1,
+      "team": "UC Riverside",
+      "abbr": "UC Riverside",
+      "rating": -10.3,
       "prev_rank": 304
     },
     {
       "rank": 299,
-      "team": "Army",
-      "abbr": "Army",
-      "rating": -10.2,
-      "prev_rank": 305
-    },
-    {
-      "rank": 300,
-      "team": "Montana",
-      "abbr": "Montana",
-      "rating": -10.2,
-      "prev_rank": 313
-    },
-    {
-      "rank": 301,
-      "team": "Robert Morris",
-      "abbr": "Robert Morris",
-      "rating": -10.2,
-      "prev_rank": 332
-    },
-    {
-      "rank": 302,
-      "team": "Lipscomb",
-      "abbr": "Lipscomb",
-      "rating": -10.4,
-      "prev_rank": 311
-    },
-    {
-      "rank": 303,
-      "team": "Northern Iowa",
-      "abbr": "Northern Iowa",
-      "rating": -10.7,
-      "prev_rank": 307
-    },
-    {
-      "rank": 304,
-      "team": "UC Riverside",
-      "abbr": "UC Riverside",
-      "rating": -10.7,
+      "team": "Bethune-Cookman",
+      "abbr": "Bethune-Cookman",
+      "rating": -10.5,
       "prev_rank": 294
     },
     {
+      "rank": 300,
+      "team": "Long Island University",
+      "abbr": "Long Island University",
+      "rating": -10.5,
+      "prev_rank": 291
+    },
+    {
+      "rank": 301,
+      "team": "Northwestern State",
+      "abbr": "Northwestern State",
+      "rating": -10.5,
+      "prev_rank": 320
+    },
+    {
+      "rank": 302,
+      "team": "UNC Greensboro",
+      "abbr": "UNC Greensboro",
+      "rating": -10.6,
+      "prev_rank": 298
+    },
+    {
+      "rank": 303,
+      "team": "Jacksonville",
+      "abbr": "Jacksonville",
+      "rating": -10.7,
+      "prev_rank": 322
+    },
+    {
+      "rank": 304,
+      "team": "Northern Iowa",
+      "abbr": "Northern Iowa",
+      "rating": -10.7,
+      "prev_rank": 303
+    },
+    {
       "rank": 305,
-      "team": "Bryant",
-      "abbr": "Bryant",
-      "rating": -10.9,
-      "prev_rank": 308
+      "team": "Saint Peter's",
+      "abbr": "Saint Peter's",
+      "rating": -10.8,
+      "prev_rank": 277
     },
     {
       "rank": 306,
-      "team": "Morehead State",
-      "abbr": "Morehead State",
-      "rating": -10.9,
-      "prev_rank": 309
+      "team": "UT Arlington",
+      "abbr": "UT Arlington",
+      "rating": -10.8,
+      "prev_rank": 267
     },
     {
       "rank": 307,
-      "team": "Northern Arizona",
-      "abbr": "Northern Arizona",
-      "rating": -11.2,
-      "prev_rank": 312
+      "team": "Bryant",
+      "abbr": "Bryant",
+      "rating": -10.9,
+      "prev_rank": 305
     },
     {
       "rank": 308,
-      "team": "Radford",
-      "abbr": "Radford",
-      "rating": -11.5,
-      "prev_rank": 259
+      "team": "Morehead State",
+      "abbr": "Morehead State",
+      "rating": -10.9,
+      "prev_rank": 306
     },
     {
       "rank": 309,
-      "team": "Air Force",
-      "abbr": "Air Force",
-      "rating": -11.7,
-      "prev_rank": 316
+      "team": "New Orleans",
+      "abbr": "New Orleans",
+      "rating": -10.9,
+      "prev_rank": 312
     },
     {
       "rank": 310,
-      "team": "Colgate",
-      "abbr": "Colgate",
-      "rating": -11.7,
-      "prev_rank": 296
+      "team": "Northern Arizona",
+      "abbr": "Northern Arizona",
+      "rating": -11.2,
+      "prev_rank": 307
     },
     {
       "rank": 311,
       "team": "Merrimack",
       "abbr": "Merrimack",
       "rating": -12.0,
-      "prev_rank": 283
+      "prev_rank": 311
     },
     {
       "rank": 312,
-      "team": "New Orleans",
-      "abbr": "New Orleans",
-      "rating": -12.0,
-      "prev_rank": 324
-    },
-    {
-      "rank": 313,
-      "team": "Sacramento State",
-      "abbr": "Sacramento State",
-      "rating": -12.2,
-      "prev_rank": 315
-    },
-    {
-      "rank": 314,
       "team": "Weber State",
       "abbr": "Weber State",
       "rating": -12.3,
-      "prev_rank": 317
+      "prev_rank": 314
     },
     {
-      "rank": 315,
-      "team": "Loyola Maryland",
-      "abbr": "Loyola Maryland",
-      "rating": -12.4,
-      "prev_rank": 346
+      "rank": 313,
+      "team": "Western Carolina",
+      "abbr": "Western Carolina",
+      "rating": -12.6,
+      "prev_rank": 273
     },
     {
-      "rank": 316,
-      "team": "Mississippi Valley State",
-      "abbr": "Mississippi Valley State",
-      "rating": -12.5,
+      "rank": 314,
+      "team": "Southern Indiana",
+      "abbr": "Southern Indiana",
+      "rating": -12.7,
       "prev_rank": 318
     },
     {
-      "rank": 317,
+      "rank": 315,
+      "team": "Sacramento State",
+      "abbr": "Sacramento State",
+      "rating": -12.8,
+      "prev_rank": 313
+    },
+    {
+      "rank": 316,
       "team": "Cleveland State",
       "abbr": "Cleveland State",
-      "rating": -12.7,
+      "rating": -13.0,
+      "prev_rank": 317
+    },
+    {
+      "rank": 317,
+      "team": "La Salle",
+      "abbr": "La Salle",
+      "rating": -13.0,
       "prev_rank": 319
     },
     {
       "rank": 318,
-      "team": "Southern Indiana",
-      "abbr": "Southern Indiana",
-      "rating": -12.7,
-      "prev_rank": 320
+      "team": "Idaho State",
+      "abbr": "Idaho State",
+      "rating": -13.5,
+      "prev_rank": 323
     },
     {
       "rank": 319,
-      "team": "La Salle",
-      "abbr": "La Salle",
-      "rating": -12.9,
-      "prev_rank": 302
+      "team": "Southern Utah",
+      "abbr": "Southern Utah",
+      "rating": -13.9,
+      "prev_rank": 325
     },
     {
       "rank": 320,
-      "team": "Northwestern State",
-      "abbr": "Northwestern State",
-      "rating": -12.9,
-      "prev_rank": 322
+      "team": "Le Moyne",
+      "abbr": "Le Moyne",
+      "rating": -14.1,
+      "prev_rank": 326
     },
     {
       "rank": 321,
-      "team": "Monmouth",
-      "abbr": "Monmouth",
-      "rating": -13.0,
+      "team": "Colgate",
+      "abbr": "Colgate",
+      "rating": -14.2,
       "prev_rank": 310
     },
     {
       "rank": 322,
-      "team": "Jacksonville",
-      "abbr": "Jacksonville",
-      "rating": -13.3,
-      "prev_rank": 326
-    },
-    {
-      "rank": 323,
-      "team": "Idaho State",
-      "abbr": "Idaho State",
-      "rating": -13.5,
+      "team": "Nicholls",
+      "abbr": "Nicholls",
+      "rating": -14.2,
       "prev_rank": 327
     },
     {
-      "rank": 324,
-      "team": "Penn State",
-      "abbr": "Penn State",
-      "rating": -13.5,
-      "prev_rank": 249
-    },
-    {
-      "rank": 325,
-      "team": "Southern Utah",
-      "abbr": "Southern Utah",
-      "rating": -13.5,
-      "prev_rank": 325
-    },
-    {
-      "rank": 326,
-      "team": "Le Moyne",
-      "abbr": "Le Moyne",
-      "rating": -13.6,
-      "prev_rank": 323
-    },
-    {
-      "rank": 327,
-      "team": "Nicholls",
-      "abbr": "Nicholls",
-      "rating": -14.1,
-      "prev_rank": 328
-    },
-    {
-      "rank": 328,
-      "team": "Wagner",
-      "abbr": "Wagner",
-      "rating": -14.1,
-      "prev_rank": 353
-    },
-    {
-      "rank": 329,
+      "rank": 323,
       "team": "Texas Southern",
       "abbr": "Texas Southern",
       "rating": -14.3,
-      "prev_rank": 339
+      "prev_rank": 329
     },
     {
-      "rank": 330,
+      "rank": 324,
       "team": "Manhattan",
       "abbr": "Manhattan",
       "rating": -14.4,
       "prev_rank": 330
     },
     {
-      "rank": 331,
+      "rank": 325,
       "team": "Purdue Fort Wayne",
       "abbr": "Purdue Fort Wayne",
       "rating": -14.5,
-      "prev_rank": 314
+      "prev_rank": 331
     },
     {
-      "rank": 332,
+      "rank": 326,
+      "team": "Milwaukee",
+      "abbr": "Milwaukee",
+      "rating": -14.6,
+      "prev_rank": 341
+    },
+    {
+      "rank": 327,
+      "team": "Monmouth",
+      "abbr": "Monmouth",
+      "rating": -14.6,
+      "prev_rank": 321
+    },
+    {
+      "rank": 328,
       "team": "Bucknell",
       "abbr": "Bucknell",
       "rating": -14.7,
-      "prev_rank": 333
+      "prev_rank": 332
     },
     {
-      "rank": 333,
-      "team": "East Texas A&M",
-      "abbr": "East Texas A&M",
+      "rank": 329,
+      "team": "New Hampshire",
+      "abbr": "New Hampshire",
       "rating": -14.7,
       "prev_rank": 334
     },
     {
-      "rank": 334,
-      "team": "New Hampshire",
-      "abbr": "New Hampshire",
-      "rating": -14.7,
-      "prev_rank": 329
+      "rank": 330,
+      "team": "East Texas A&M",
+      "abbr": "East Texas A&M",
+      "rating": -14.8,
+      "prev_rank": 333
     },
     {
-      "rank": 335,
+      "rank": 331,
+      "team": "SE Louisiana",
+      "abbr": "SE Louisiana",
+      "rating": -14.8,
+      "prev_rank": 344
+    },
+    {
+      "rank": 332,
       "team": "Central Michigan",
       "abbr": "Central Michigan",
       "rating": -14.9,
-      "prev_rank": 321
+      "prev_rank": 335
+    },
+    {
+      "rank": 333,
+      "team": "Detroit Mercy",
+      "abbr": "Detroit Mercy",
+      "rating": -14.9,
+      "prev_rank": 337
+    },
+    {
+      "rank": 334,
+      "team": "UAlbany",
+      "abbr": "UAlbany",
+      "rating": -15.0,
+      "prev_rank": 256
+    },
+    {
+      "rank": 335,
+      "team": "Southern",
+      "abbr": "Southern",
+      "rating": -15.2,
+      "prev_rank": 339
     },
     {
       "rank": 336,
-      "team": "North Alabama",
-      "abbr": "North Alabama",
-      "rating": -15.1,
-      "prev_rank": 338
+      "team": "Canisius",
+      "abbr": "Canisius",
+      "rating": -15.4,
+      "prev_rank": 345
     },
     {
       "rank": 337,
-      "team": "Detroit Mercy",
-      "abbr": "Detroit Mercy",
-      "rating": -15.2,
-      "prev_rank": 340
+      "team": "North Alabama",
+      "abbr": "North Alabama",
+      "rating": -15.5,
+      "prev_rank": 336
     },
     {
       "rank": 338,
       "team": "Norfolk State",
       "abbr": "Norfolk State",
-      "rating": -15.2,
-      "prev_rank": 335
+      "rating": -15.7,
+      "prev_rank": 338
     },
     {
       "rank": 339,
-      "team": "Southern",
-      "abbr": "Southern",
-      "rating": -15.2,
-      "prev_rank": 341
+      "team": "Incarnate Word",
+      "abbr": "Incarnate Word",
+      "rating": -15.9,
+      "prev_rank": 340
     },
     {
       "rank": 340,
-      "team": "Incarnate Word",
-      "abbr": "Incarnate Word",
-      "rating": -15.4,
+      "team": "Holy Cross",
+      "abbr": "Holy Cross",
+      "rating": -16.3,
       "prev_rank": 342
     },
     {
       "rank": 341,
-      "team": "Milwaukee",
-      "abbr": "Milwaukee",
-      "rating": -15.8,
-      "prev_rank": 347
+      "team": "Alabama A&M",
+      "abbr": "Alabama A&M",
+      "rating": -16.6,
+      "prev_rank": 297
     },
     {
       "rank": 342,
-      "team": "Holy Cross",
-      "abbr": "Holy Cross",
-      "rating": -15.9,
-      "prev_rank": 345
+      "team": "Wagner",
+      "abbr": "Wagner",
+      "rating": -17.0,
+      "prev_rank": 328
     },
     {
       "rank": 343,
       "team": "Eastern Illinois",
       "abbr": "Eastern Illinois",
-      "rating": -16.3,
-      "prev_rank": 359
-    },
-    {
-      "rank": 344,
-      "team": "SE Louisiana",
-      "abbr": "SE Louisiana",
-      "rating": -16.7,
-      "prev_rank": 331
-    },
-    {
-      "rank": 345,
-      "team": "Canisius",
-      "abbr": "Canisius",
       "rating": -17.1,
-      "prev_rank": 344
-    },
-    {
-      "rank": 346,
-      "team": "NJIT",
-      "abbr": "NJIT",
-      "rating": -17.3,
-      "prev_rank": 350
-    },
-    {
-      "rank": 347,
-      "team": "Maine",
-      "abbr": "Maine",
-      "rating": -17.7,
-      "prev_rank": 336
-    },
-    {
-      "rank": 348,
-      "team": "Oakland",
-      "abbr": "Oakland",
-      "rating": -18.0,
-      "prev_rank": 354
-    },
-    {
-      "rank": 349,
-      "team": "Gardner-Webb",
-      "abbr": "Gardner-Webb",
-      "rating": -18.2,
-      "prev_rank": 355
-    },
-    {
-      "rank": 350,
-      "team": "Western Illinois",
-      "abbr": "Western Illinois",
-      "rating": -19.6,
-      "prev_rank": 349
-    },
-    {
-      "rank": 351,
-      "team": "Mercyhurst",
-      "abbr": "Mercyhurst",
-      "rating": -20.3,
       "prev_rank": 343
     },
     {
-      "rank": 352,
-      "team": "Rider",
-      "abbr": "Rider",
-      "rating": -20.8,
-      "prev_rank": 356
+      "rank": 344,
+      "team": "Radford",
+      "abbr": "Radford",
+      "rating": -17.5,
+      "prev_rank": 308
     },
     {
-      "rank": 353,
-      "team": "North Carolina Central",
-      "abbr": "North Carolina Central",
-      "rating": -21.2,
-      "prev_rank": 337
+      "rank": 345,
+      "team": "Maine",
+      "abbr": "Maine",
+      "rating": -17.7,
+      "prev_rank": 347
     },
     {
-      "rank": 354,
-      "team": "Jackson State",
-      "abbr": "Jackson State",
-      "rating": -21.4,
-      "prev_rank": 357
+      "rank": 346,
+      "team": "Gardner-Webb",
+      "abbr": "Gardner-Webb",
+      "rating": -18.2,
+      "prev_rank": 349
     },
     {
-      "rank": 355,
-      "team": "Stetson",
-      "abbr": "Stetson",
-      "rating": -21.4,
-      "prev_rank": 358
+      "rank": 347,
+      "team": "NJIT",
+      "abbr": "NJIT",
+      "rating": -19.0,
+      "prev_rank": 346
     },
     {
-      "rank": 356,
-      "team": "Alabama State",
-      "abbr": "Alabama State",
-      "rating": -22.0,
+      "rank": 348,
+      "team": "Mercyhurst",
+      "abbr": "Mercyhurst",
+      "rating": -19.8,
       "prev_rank": 351
     },
     {
-      "rank": 357,
-      "team": "Winthrop",
-      "abbr": "Winthrop",
-      "rating": -22.0,
-      "prev_rank": 295
-    },
-    {
-      "rank": 358,
-      "team": "West Georgia",
-      "abbr": "West Georgia",
-      "rating": -22.1,
-      "prev_rank": 348
-    },
-    {
-      "rank": 359,
-      "team": "Coppin State",
-      "abbr": "Coppin State",
-      "rating": -22.3,
+      "rank": 349,
+      "team": "Rider",
+      "abbr": "Rider",
+      "rating": -20.8,
       "prev_rank": 352
     },
     {
-      "rank": 360,
-      "team": "Florida A&M",
-      "abbr": "Florida A&M",
-      "rating": -22.7,
-      "prev_rank": 360
+      "rank": 350,
+      "team": "Winthrop",
+      "abbr": "Winthrop",
+      "rating": -21.1,
+      "prev_rank": 357
     },
     {
-      "rank": 361,
-      "team": "UL Monroe",
-      "abbr": "UL Monroe",
-      "rating": -24.7,
+      "rank": 351,
+      "team": "Western Illinois",
+      "abbr": "Western Illinois",
+      "rating": -21.5,
+      "prev_rank": 350
+    },
+    {
+      "rank": 352,
+      "team": "West Georgia",
+      "abbr": "West Georgia",
+      "rating": -22.1,
+      "prev_rank": 358
+    },
+    {
+      "rank": 353,
+      "team": "Oakland",
+      "abbr": "Oakland",
+      "rating": -22.3,
+      "prev_rank": 348
+    },
+    {
+      "rank": 354,
+      "team": "Stetson",
+      "abbr": "Stetson",
+      "rating": -23.0,
+      "prev_rank": 355
+    },
+    {
+      "rank": 355,
+      "team": "Jackson State",
+      "abbr": "Jackson State",
+      "rating": -23.3,
+      "prev_rank": 354
+    },
+    {
+      "rank": 356,
+      "team": "Chicago State",
+      "abbr": "Chicago State",
+      "rating": -24.1,
       "prev_rank": 362
     },
     {
-      "rank": 362,
-      "team": "Chicago State",
-      "abbr": "Chicago State",
-      "rating": -25.6,
+      "rank": 357,
+      "team": "Mississippi Valley State",
+      "abbr": "Mississippi Valley State",
+      "rating": -24.7,
+      "prev_rank": 316
+    },
+    {
+      "rank": 358,
+      "team": "Florida A&M",
+      "abbr": "Florida A&M",
+      "rating": -24.8,
+      "prev_rank": 360
+    },
+    {
+      "rank": 359,
+      "team": "UL Monroe",
+      "abbr": "UL Monroe",
+      "rating": -25.9,
       "prev_rank": 361
+    },
+    {
+      "rank": 360,
+      "team": "Alabama State",
+      "abbr": "Alabama State",
+      "rating": -26.2,
+      "prev_rank": 356
+    },
+    {
+      "rank": 361,
+      "team": "Coppin State",
+      "abbr": "Coppin State",
+      "rating": -26.7,
+      "prev_rank": 359
+    },
+    {
+      "rank": 362,
+      "team": "North Carolina Central",
+      "abbr": "North Carolina Central",
+      "rating": -27.4,
+      "prev_rank": 353
     },
     {
       "rank": 363,
       "team": "Maryland Eastern Shore",
       "abbr": "Maryland Eastern Shore",
-      "rating": -27.4,
+      "rating": -30.1,
       "prev_rank": 363
     },
     {
       "rank": 364,
       "team": "Alcorn State",
       "abbr": "Alcorn State",
-      "rating": -35.1,
+      "rating": -33.2,
       "prev_rank": 364
     },
     {
       "rank": 365,
       "team": "Arkansas-Pine Bluff",
       "abbr": "Arkansas-Pine Bluff",
-      "rating": -42.5,
+      "rating": -45.7,
       "prev_rank": 365
     }
   ]
