@@ -1474,7 +1474,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Eastern Washington",
@@ -1534,7 +1534,11 @@
           },
           "cover_prob": null,
           "ou_prob": 0.508,
-          "result": null
+          "result": {
+            "home_score": 77.0,
+            "away_score": 64.0,
+            "ou": "loss"
+          }
         },
         {
           "away": "Rice",
@@ -1622,9 +1626,9 @@
             "prob": 0.5
           }
         ],
-        "result": null
+        "result": "loss"
       },
-      "graded_at": "2026-11-10 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-10": {
       "date": "2026-11-10",
@@ -1762,7 +1766,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Pacific",
@@ -1887,7 +1891,11 @@
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 100.0,
+            "away_score": 66.0,
+            "ats": "win"
+          }
         },
         {
           "away": "USC",
@@ -1946,7 +1954,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-11-12 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-12": {
       "date": "2026-11-12",
@@ -3722,7 +3730,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Green Bay",
@@ -3880,7 +3888,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.508,
-          "result": null
+          "result": {
+            "home_score": 65.0,
+            "away_score": 60.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Indiana State",
@@ -4886,7 +4899,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.508,
-          "result": null
+          "result": {
+            "home_score": 92.0,
+            "away_score": 48.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Campbell",
@@ -5335,9 +5353,9 @@
             "prob": 0.508
           }
         ],
-        "result": null
+        "result": "loss"
       },
-      "graded_at": "2026-11-21 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-21": {
       "date": "2026-11-21",
@@ -5345,7 +5363,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Siena",
@@ -6129,7 +6147,11 @@
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 91.0,
+            "away_score": 81.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Central Arkansas",
@@ -7038,7 +7060,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-11-22 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-22": {
       "date": "2026-11-22",
@@ -7046,7 +7068,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Butler",
@@ -7632,7 +7654,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.507,
-          "result": null
+          "result": {
+            "home_score": 75.0,
+            "away_score": 78.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "McNeese",
@@ -8243,7 +8270,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-11-23 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-23": {
       "date": "2026-11-23",
@@ -8251,7 +8278,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "St. Bonaventure",
@@ -8353,9 +8380,9 @@
         },
         {
           "away": "Long Beach State",
-          "home": "Florida",
+          "home": "Florida International",
           "away_abbr": "Long Beach State",
-          "home_abbr": "Florida",
+          "home_abbr": "Florida International",
           "gameday": "2026-11-23",
           "weekday": "Monday",
           "neutral": false,
@@ -8368,16 +8395,21 @@
           "total_edge": -7.4,
           "pick_spread": "home",
           "pick_total": "under",
-          "pick_spread_label": "Florida -9.5",
+          "pick_spread_label": "Florida International -9.5",
           "pick_total_label": "Under 160.5",
           "pick_total_note": null,
           "spread_labels": {
-            "home": "Florida -9.5",
+            "home": "Florida International -9.5",
             "away": "Long Beach State +9.5"
           },
           "cover_prob": 0.5,
           "ou_prob": 0.504,
-          "result": null
+          "result": {
+            "home_score": 79.0,
+            "away_score": 75.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Akron",
@@ -9287,7 +9319,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-11-24 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-24": {
       "date": "2026-11-24",
@@ -9295,7 +9327,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Wright State",
@@ -9419,13 +9451,18 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.505,
-          "result": null
+          "result": {
+            "home_score": 60.0,
+            "away_score": 70.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Southern Utah",
-          "home": "Florida",
+          "home": "Florida International",
           "away_abbr": "Southern Utah",
-          "home_abbr": "Florida",
+          "home_abbr": "Florida International",
           "gameday": "2026-11-24",
           "weekday": "Tuesday",
           "neutral": false,
@@ -9438,16 +9475,20 @@
           "total_edge": -8.7,
           "pick_spread": "home",
           "pick_total": null,
-          "pick_spread_label": "Florida -8.5",
+          "pick_spread_label": "Florida International -8.5",
           "pick_total_label": null,
           "pick_total_note": "No play -- our total is too far from the market to trust.",
           "spread_labels": {
-            "home": "Florida -8.5",
+            "home": "Florida International -8.5",
             "away": "Southern Utah +8.5"
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 81.0,
+            "away_score": 66.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Pittsburgh",
@@ -11858,7 +11899,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-11-25 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-25": {
       "date": "2026-11-25",
@@ -11866,7 +11907,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "St. Bonaventure",
@@ -12026,7 +12067,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.505,
-          "result": null
+          "result": {
+            "home_score": 83.0,
+            "away_score": 93.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Yale",
@@ -12522,9 +12568,9 @@
         },
         {
           "away": "Arkansas State",
-          "home": "Florida",
+          "home": "Florida International",
           "away_abbr": "Arkansas State",
-          "home_abbr": "Florida",
+          "home_abbr": "Florida International",
           "gameday": "2026-11-25",
           "weekday": "Wednesday",
           "neutral": false,
@@ -12537,16 +12583,21 @@
           "total_edge": -6.2,
           "pick_spread": "home",
           "pick_total": "under",
-          "pick_spread_label": "Florida -1.5",
+          "pick_spread_label": "Florida International -1.5",
           "pick_total_label": "Under 173.5",
           "pick_total_note": null,
           "spread_labels": {
-            "home": "Florida -1.5",
+            "home": "Florida International -1.5",
             "away": "Arkansas State +1.5"
           },
           "cover_prob": 0.5,
           "ou_prob": 0.505,
-          "result": null
+          "result": {
+            "home_score": 88.0,
+            "away_score": 92.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Georgia State",
@@ -12900,7 +12951,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.504,
-          "result": null
+          "result": {
+            "home_score": 74.0,
+            "away_score": 53.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Bethune-Cookman",
@@ -13419,7 +13475,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.506,
-          "result": null
+          "result": {
+            "home_score": 100.0,
+            "away_score": 77.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Washington",
@@ -13577,7 +13638,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-11-26 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-11-26": {
       "date": "2026-11-26",
@@ -14306,7 +14367,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Southern Indiana",
@@ -14529,7 +14590,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.504,
-          "result": null
+          "result": {
+            "home_score": 97.0,
+            "away_score": 64.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Little Rock",
@@ -15050,7 +15116,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.504,
-          "result": null
+          "result": {
+            "home_score": 90.0,
+            "away_score": 67.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Pittsburgh",
@@ -16024,7 +16095,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-12-02 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-12-02": {
       "date": "2026-12-02",
@@ -16032,7 +16103,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "UMBC",
@@ -16787,9 +16858,9 @@
         },
         {
           "away": "Florida Atlantic",
-          "home": "Florida",
+          "home": "Florida International",
           "away_abbr": "Florida Atlantic",
-          "home_abbr": "Florida",
+          "home_abbr": "Florida International",
           "gameday": "2026-12-02",
           "weekday": "Wednesday",
           "neutral": false,
@@ -16802,16 +16873,21 @@
           "total_edge": -6.5,
           "pick_spread": "home",
           "pick_total": "under",
-          "pick_spread_label": "Florida -1.5",
+          "pick_spread_label": "Florida International -1.5",
           "pick_total_label": "Under 164.5",
           "pick_total_note": null,
           "spread_labels": {
-            "home": "Florida -1.5",
+            "home": "Florida International -1.5",
             "away": "Florida Atlantic +1.5"
           },
           "cover_prob": 0.5,
           "ou_prob": 0.504,
-          "result": null
+          "result": {
+            "home_score": 83.0,
+            "away_score": 97.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "George Mason",
@@ -18037,7 +18113,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-12-03 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-12-03": {
       "date": "2026-12-03",
@@ -18045,7 +18121,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Western Illinois",
@@ -18369,7 +18445,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.505,
-          "result": null
+          "result": {
+            "home_score": 76.0,
+            "away_score": 74.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Wright State",
@@ -18850,7 +18931,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-12-04 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-12-04": {
       "date": "2026-12-04",
@@ -19484,7 +19565,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Arizona State",
@@ -21087,9 +21168,9 @@
           }
         },
         {
-          "away": "Florida",
+          "away": "Florida International",
           "home": "Jacksonville",
-          "away_abbr": "Florida",
+          "away_abbr": "Florida International",
           "home_abbr": "Jacksonville",
           "gameday": "2026-12-05",
           "weekday": "Saturday",
@@ -21103,16 +21184,21 @@
           "total_edge": -3.9,
           "pick_spread": "away",
           "pick_total": "under",
-          "pick_spread_label": "Florida -3.5",
+          "pick_spread_label": "Florida International -3.5",
           "pick_total_label": "Under 157.5",
           "pick_total_note": null,
           "spread_labels": {
             "home": "Jacksonville +3.5",
-            "away": "Florida -3.5"
+            "away": "Florida International -3.5"
           },
           "cover_prob": 0.5,
           "ou_prob": 0.509,
-          "result": null
+          "result": {
+            "home_score": 77.0,
+            "away_score": 79.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Milwaukee",
@@ -21400,7 +21486,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.507,
-          "result": null
+          "result": {
+            "home_score": 82.0,
+            "away_score": 73.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Wofford",
@@ -22242,7 +22333,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.508,
-          "result": null
+          "result": {
+            "home_score": 86.0,
+            "away_score": 93.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Bethune-Cookman",
@@ -23130,7 +23226,7 @@
       "parlay": {
         "legs": [
           {
-            "game": "Florida @ Jacksonville",
+            "game": "Florida International @ Jacksonville",
             "market": "total",
             "label": "Under 157.5",
             "prob": 0.509
@@ -23148,9 +23244,9 @@
             "prob": 0.509
           }
         ],
-        "result": null
+        "result": "loss"
       },
-      "graded_at": "2026-12-06 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-12-06": {
       "date": "2026-12-06",
@@ -23158,7 +23254,7 @@
       "preseason": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Vermont",
@@ -24065,7 +24161,12 @@
           },
           "cover_prob": 0.5,
           "ou_prob": 0.503,
-          "result": null
+          "result": {
+            "home_score": 67.0,
+            "away_score": 60.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "North Dakota State",
@@ -24287,7 +24388,7 @@
         ],
         "result": "loss"
       },
-      "graded_at": "2026-12-07 06:40 PST"
+      "graded_at": "2026-12-14 21:14 PST"
     },
     "2026-12-07": {
       "date": "2026-12-07",
@@ -27317,9 +27418,9 @@
           }
         },
         {
-          "away": "Florida",
+          "away": "Florida International",
           "home": "Xavier",
-          "away_abbr": "Florida",
+          "away_abbr": "Florida International",
           "home_abbr": "Xavier",
           "gameday": "2026-12-12",
           "weekday": "Saturday",
@@ -27333,12 +27434,12 @@
           "total_edge": -10.6,
           "pick_spread": "away",
           "pick_total": null,
-          "pick_spread_label": "Florida +23.5",
+          "pick_spread_label": "Florida International +23.5",
           "pick_total_label": null,
           "pick_total_note": "No play -- our total is too far from the market to trust.",
           "spread_labels": {
             "home": "Xavier -23.5",
-            "away": "Florida +23.5"
+            "away": "Florida International +23.5"
           },
           "cover_prob": 0.5,
           "ou_prob": null,
