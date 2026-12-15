@@ -112,6 +112,22 @@ KNOWN_OVERRIDES: dict[str, str] = {
     # "Norfolk St" strips to "Norfolk", which is not canonical. Target
     # verified against games.csv (515 rows as Norfolk State).
     "Norfolk St Spartans": "Norfolk State",
+    # December 14, 2026 (Bryant-approved repair): silent mis-maps found by
+    # the name audit -- the trailing-word heuristic lands on a DIFFERENT
+    # school for each of these ("Florida Int'l Golden Panthers" -> the
+    # pick was published and priced as "Florida"). 30 published picks were
+    # mislabeled before this fix. Targets verified against the CBBD D1
+    # list in data/ncaab/raw/.
+    "Florida Int'l Golden Panthers": "Florida International",
+    "Missouri St Bears": "Missouri State",
+    "New Mexico St Aggies": "New Mexico State",
+    "South Carolina St Bulldogs": "South Carolina State",
+    "Texas A&M-CC Islanders": "Texas A&M-Corpus Christi",
+    # Same audit: two D1 schools the heuristic cannot reach at all, so
+    # their games were silently skipped from every board (IUPUI is now
+    # IU Indianapolis in CBBD; Prairie View's canonical carries the A&M).
+    "IUPUI Jaguars": "IU Indianapolis",
+    "Prairie View Panthers": "Prairie View A&M",
 }
 
 # Schools that appear in Odds API data (books hang totals on D1-vs-non-D1
