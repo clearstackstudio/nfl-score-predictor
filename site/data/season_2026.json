@@ -5733,7 +5733,7 @@
     },
     "14": {
       "generated": "2026-12-13 01:03 PST",
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Minnesota Vikings",
@@ -6292,7 +6292,11 @@
           "cover_prob": null,
           "ou_prob": null,
           "home_qb": "Trevor Lawrence",
-          "away_qb": "Mason Rudolph"
+          "away_qb": "Mason Rudolph",
+          "result": {
+            "home_score": 27,
+            "away_score": 9
+          }
         }
       ],
       "parlay": {
