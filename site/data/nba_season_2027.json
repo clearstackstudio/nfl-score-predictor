@@ -12147,8 +12147,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Toronto Raptors",
@@ -12175,7 +12175,12 @@
             "away": "Toronto Raptors -1.5"
           },
           "cover_prob": 0.512,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 110.0,
+            "away_score": 99.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Philadelphia 76ers",
@@ -12202,7 +12207,12 @@
             "away": "Philadelphia 76ers -2.5"
           },
           "cover_prob": 0.52,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 133.0,
+            "away_score": 101.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Washington Wizards",
@@ -12229,7 +12239,12 @@
             "away": "Washington Wizards +11.5"
           },
           "cover_prob": 0.501,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 134.0,
+            "away_score": 103.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Miami Heat",
@@ -12256,7 +12271,12 @@
             "away": "Miami Heat -8"
           },
           "cover_prob": 0.523,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 120.0,
+            "away_score": 125.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Milwaukee Bucks",
@@ -12283,7 +12303,12 @@
             "away": "Milwaukee Bucks +7.5"
           },
           "cover_prob": 0.521,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 119.0,
+            "away_score": 104.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Golden State Warriors",
@@ -12310,7 +12335,12 @@
             "away": "Golden State Warriors -1.5"
           },
           "cover_prob": 0.516,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 135.0,
+            "away_score": 129.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Atlanta Hawks",
@@ -12337,7 +12367,12 @@
             "away": "Atlanta Hawks +2.5"
           },
           "cover_prob": 0.51,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 124.0,
+            "away_score": 106.0,
+            "ats": "loss"
+          }
         }
       ],
       "parlay": {
@@ -12361,10 +12396,9 @@
             "prob": 0.52
           }
         ],
-        "combined_prob": 0.142,
-        "fair_odds": "+604",
-        "book_pays": "+600"
-      }
+        "result": "win"
+      },
+      "graded_at": "2026-12-14 23:40 PST"
     },
     "2026-12-15": {
       "date": "2026-12-15",
