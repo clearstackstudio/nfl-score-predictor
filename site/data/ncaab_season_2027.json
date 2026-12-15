@@ -29116,8 +29116,8 @@
       "generated": "2026-12-13 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Queens University",
@@ -29144,7 +29144,13 @@
             "away": "Queens University -5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 85.0,
+            "away_score": 89.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Stetson",
@@ -29171,7 +29177,13 @@
             "away": "Stetson +30.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 89.0,
+            "away_score": 64.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Towson",
@@ -29198,7 +29210,13 @@
             "away": "Towson -1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 49.0,
+            "away_score": 78.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Northwestern State",
@@ -29225,7 +29243,13 @@
             "away": "Northwestern State +8.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 65.0,
+            "away_score": 72.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Charleston",
@@ -29252,7 +29276,13 @@
             "away": "Charleston +1"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 81.0,
+            "away_score": 74.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Winthrop",
@@ -29279,7 +29309,12 @@
             "away": "Winthrop +21.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 88.0,
+            "away_score": 79.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "California Baptist",
@@ -29306,7 +29341,13 @@
             "away": "California Baptist +3"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 53.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Denver",
@@ -29333,7 +29374,13 @@
             "away": "Denver +2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 89.0,
+            "away_score": 78.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "McNeese",
@@ -29360,7 +29407,13 @@
             "away": "McNeese +4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 84.0,
+            "away_score": 86.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Arizona State",
@@ -29387,7 +29440,12 @@
             "away": "Arizona State +1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 83.0,
+            "away_score": 81.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Northern Colorado",
@@ -29414,7 +29472,13 @@
             "away": "Northern Colorado +22.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 92.0,
+            "away_score": 80.0,
+            "ats": "win",
+            "ou": "win"
+          }
         }
       ],
       "parlay": {
@@ -29438,10 +29502,9 @@
             "prob": 0.507
           }
         ],
-        "combined_prob": 0.131,
-        "fair_odds": "+663",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-15 06:40 PST"
     },
     "2026-12-15": {
       "date": "2026-12-15",
