@@ -7,7 +7,7 @@ type Pick = {
   away_abbr: string; home_abbr: string;
   pick_spread_label: string | null;
   pick_total_label: string | null;
-  cover_prob: number | null; ou_prob: number | null;
+  cover_prob: number | null; ou_prob: number | null; win_prob?: number | null;
 };
 
 const picks = (picksData.picks as Pick[]).filter(

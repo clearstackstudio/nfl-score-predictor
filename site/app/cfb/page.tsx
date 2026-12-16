@@ -18,7 +18,7 @@ type Pick = {
   pick_spread_label: string | null;
   pick_total_label: string | null;
   pick_total_note?: string | null;
-  cover_prob: number | null; ou_prob: number | null;
+  cover_prob: number | null; ou_prob: number | null; win_prob?: number | null;
   result?: { home_score: number; away_score: number; ats?: string; ou?: string } | null;
 };
 

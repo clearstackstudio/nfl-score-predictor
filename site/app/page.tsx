@@ -20,7 +20,7 @@ type Pick = {
   wind_mph?: number | null; wind_adj_pts?: number | null;
   pick_spread_label: string | null;
   pick_total_label: string | null;
-  cover_prob: number | null; ou_prob: number | null;
+  cover_prob: number | null; ou_prob: number | null; win_prob?: number | null;
   home_qb: string | null; away_qb: string | null;
   result?: { home_score: number; away_score: number; ats?: string; ou?: string } | null;
 };

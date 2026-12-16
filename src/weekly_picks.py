@@ -357,8 +357,19 @@ def validate_picks(picks: list[dict], parlay: dict | None,
             assert abs(se) >= 0.5, "spread pick below 0.5pt threshold"
             assert (se > 0) == (p["pick_spread"] == "home"), "spread pick wrong side"
             assert p["cover_prob"] is not None and 0.5 <= p["cover_prob"] <= 1.0
+            # win_prob (2026-12-16): checked only when present -- frozen
+            # cards published before the field existed keep their exact
+            # published shape and must still validate.
+            if p.get("win_prob") is not None:
+                signed = p["our_spread"] if p["pick_spread"] == "home" \
+                    else -p["our_spread"]
+                assert 0.0 < p["win_prob"] < 1.0, "win_prob out of (0, 1)"
+                assert abs(p["win_prob"]
+                           - round(normal_cdf(signed / MARGIN_SD), 3)) < 0.0011, \
+                    "win_prob disagrees with our_spread / MARGIN_SD"
         else:
             assert abs(se) < 0.5 and p["cover_prob"] is None
+            assert p.get("win_prob") is None
         if p["pick_total"]:
             assert abs(te) >= 1.0, "total pick below 1pt threshold"
             assert (te > 0) == (p["pick_total"] == "over"), "total pick wrong side"
@@ -535,6 +546,21 @@ def main() -> None:
                                  "nfl", "ats")
         ou_prob = recalibrate(normal_cdf(abs(total_edge) / TOTAL_SD),
                               "nfl", "totals")
+        # Stored straight-up win probability for the picked team (added
+        # 2026-12-16, Bryant-approved): Phi(signed model margin / MARGIN_SD)
+        # computed from the published our_spread. RAW -- the recalibration
+        # curves map cover probabilities, a different question, so they do
+        # not apply here. > 0.5 exactly when the model makes the picked
+        # team the favorite, < 0.5 for an underdog pick. None when there
+        # is no spread pick, mirroring cover_prob. Stored so a future
+        # walk-forward study can certify (or not) a high-confidence SU
+        # tier from graded samples of new boards; the field alone
+        # certifies nothing.
+        win_prob = None
+        if pick_side:
+            picked_margin = (1 if pick_side == "home" else -1) \
+                * round(our_margin, 1)
+            win_prob = normal_cdf(picked_margin / MARGIN_SD)
 
         pick = {
             "away": ABBR_TO_FULL.get(away, away),
@@ -565,6 +591,7 @@ def main() -> None:
                 "away": pick_spread_label("away", line_margin, home, away),
             },
             "cover_prob": round(cover_prob, 3) if pick_side else None,
+            "win_prob": round(win_prob, 3) if pick_side else None,
             "ou_prob": round(ou_prob, 3) if pick_total else None,
             "home_qb": qb_over_names.get(g["home_team"]) or g.get("home_qb_name"),
             "away_qb": qb_over_names.get(g["away_team"]) or g.get("away_qb_name"),

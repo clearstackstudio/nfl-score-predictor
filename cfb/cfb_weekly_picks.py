@@ -374,6 +374,22 @@ def main() -> None:
                                  "cfb", "ats")
         ou_prob = recalibrate(normal_cdf(abs(total_edge) / total_sd),
                               "cfb", "totals")
+        # Stored straight-up win probability for the picked team (added
+        # 2026-12-16, Bryant-approved; mirrors the NFL field of the same
+        # name): Phi(signed model margin / margin_sd) computed from the
+        # published our_spread. RAW -- the recalibration curves map cover
+        # probabilities, a different question, so they do not apply here.
+        # > 0.5 exactly when the model makes the picked team the
+        # favorite, < 0.5 for an underdog pick. None when there is no
+        # spread pick, mirroring cover_prob. Stored so a future
+        # walk-forward study can certify (or not) a high-confidence SU
+        # tier from graded samples of new boards; the field alone
+        # certifies nothing.
+        win_prob = None
+        if pick_side:
+            picked_margin = (1 if pick_side == "home" else -1) \
+                * round(our_margin, 1)
+            win_prob = normal_cdf(picked_margin / margin_sd)
 
         # Total circuit breaker: extreme disagreement with the market is a
         # model-error signal, not an edge. Suppress the pick but still show
@@ -409,6 +425,7 @@ def main() -> None:
                 "away": pick_spread_label("away", line_margin, home, away),
             },
             "cover_prob": round(cover_prob, 3) if pick_side else None,
+            "win_prob": round(win_prob, 3) if pick_side else None,
             "ou_prob": round(ou_prob, 3) if pick_total else None,
         })
 

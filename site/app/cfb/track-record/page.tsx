@@ -26,7 +26,7 @@ type GradedPick = {
   pick_total: "over" | "under" | null;
   pick_spread_label: string | null;
   pick_total_label: string | null;
-  cover_prob: number | null; ou_prob: number | null;
+  cover_prob: number | null; ou_prob: number | null; win_prob?: number | null;
   result: {
     home_score: number; away_score: number;
     ats?: "win" | "loss" | "push"; ou?: "win" | "loss" | "push";
