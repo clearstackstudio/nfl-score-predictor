@@ -12825,6 +12825,117 @@
         "fair_odds": "+658",
         "book_pays": "+600"
       }
+    },
+    "2026-12-17": {
+      "date": "2026-12-17",
+      "generated": "2026-12-16 21:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Dallas Mavericks",
+          "home": "Philadelphia 76ers",
+          "away_abbr": "Dallas Mavericks",
+          "home_abbr": "Philadelphia 76ers",
+          "gameday": "2026-12-17",
+          "weekday": "Thursday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 7.5,
+          "line_total": 223.5,
+          "our_spread": 3.0,
+          "our_total": 226.7,
+          "spread_edge": -4.5,
+          "total_edge": 3.2,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Dallas Mavericks +7.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Philadelphia 76ers -7.5",
+            "away": "Dallas Mavericks +7.5"
+          },
+          "cover_prob": 0.509,
+          "ou_prob": null
+        },
+        {
+          "away": "Portland Trail Blazers",
+          "home": "Indiana Pacers",
+          "away_abbr": "Portland Trail Blazers",
+          "home_abbr": "Indiana Pacers",
+          "gameday": "2026-12-17",
+          "weekday": "Thursday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -1.5,
+          "line_total": 225.5,
+          "our_spread": -1.5,
+          "our_total": 226.9,
+          "spread_edge": 0.0,
+          "total_edge": 1.4,
+          "pick_spread": null,
+          "pick_total": null,
+          "pick_spread_label": null,
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Indiana Pacers +1.5",
+            "away": "Portland Trail Blazers -1.5"
+          },
+          "cover_prob": null,
+          "ou_prob": null
+        },
+        {
+          "away": "Atlanta Hawks",
+          "home": "Denver Nuggets",
+          "away_abbr": "Atlanta Hawks",
+          "home_abbr": "Denver Nuggets",
+          "gameday": "2026-12-17",
+          "weekday": "Thursday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 5.5,
+          "line_total": 233.5,
+          "our_spread": 4.5,
+          "our_total": 232.9,
+          "spread_edge": -1.0,
+          "total_edge": -0.6,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Atlanta Hawks +5.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Denver Nuggets -5.5",
+            "away": "Atlanta Hawks +5.5"
+          },
+          "cover_prob": 0.509,
+          "ou_prob": null
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "Dallas Mavericks @ Philadelphia 76ers",
+            "market": "spread",
+            "label": "Dallas Mavericks +7.5",
+            "prob": 0.509
+          },
+          {
+            "game": "Atlanta Hawks @ Denver Nuggets",
+            "market": "spread",
+            "label": "Atlanta Hawks +5.5",
+            "prob": 0.509
+          }
+        ],
+        "combined_prob": 0.259,
+        "fair_odds": "+286",
+        "book_pays": "+260"
+      }
     }
   }
 }
