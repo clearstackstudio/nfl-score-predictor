@@ -13634,8 +13634,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "New York Rangers",
@@ -13661,7 +13661,16 @@
           "pick_label": "Philadelphia Flyers -150",
           "pick_prob": 0.6143,
           "edge_pp": 3.7,
-          "result": null
+          "result": {
+            "home_score": 4,
+            "away_score": 2,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.16362,
+            "brier_cal": 0.148764,
+            "market_brier": 0.178337,
+            "total_error": 0.2677
+          }
         },
         {
           "away": "New York Islanders",
@@ -13687,7 +13696,16 @@
           "pick_label": "Colorado Avalanche -255",
           "pick_prob": 0.7545,
           "edge_pp": 6.1,
-          "result": null
+          "result": {
+            "home_score": 5,
+            "away_score": 3,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.08329,
+            "brier_cal": 0.06027,
+            "market_brier": 0.093942,
+            "total_error": -1.3162
+          }
         },
         {
           "away": "Vancouver Canucks",
@@ -13713,7 +13731,16 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": -0.8,
-          "result": null
+          "result": {
+            "home_score": 4,
+            "away_score": 2,
+            "su": null,
+            "model_correct": true,
+            "brier_raw": 0.114312,
+            "brier_cal": 0.092355,
+            "market_brier": 0.087734,
+            "total_error": 0.6007
+          }
         },
         {
           "away": "San Jose Sharks",
@@ -13739,10 +13766,20 @@
           "pick_label": "Vegas Golden Knights -230",
           "pick_prob": 0.704,
           "edge_pp": 3.5,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 4,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.446892,
+            "brier_cal": 0.495616,
+            "market_brier": 0.447561,
+            "total_error": -0.2524
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-17 06:41 PST"
     },
     "2026-12-17": {
       "date": "2026-12-17",
