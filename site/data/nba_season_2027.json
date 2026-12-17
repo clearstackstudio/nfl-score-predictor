@@ -12499,8 +12499,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Los Angeles Clippers",
@@ -12527,7 +12527,12 @@
             "away": "Los Angeles Clippers +3"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 109.0,
+            "away_score": 86.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Washington Wizards",
@@ -12554,7 +12559,12 @@
             "away": "Washington Wizards +11.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 119.0,
+            "away_score": 114.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Phoenix Suns",
@@ -12581,7 +12591,12 @@
             "away": "Phoenix Suns +5"
           },
           "cover_prob": 0.508,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 108.0,
+            "away_score": 120.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Golden State Warriors",
@@ -12608,7 +12623,12 @@
             "away": "Golden State Warriors +1.5"
           },
           "cover_prob": 0.508,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 129.0,
+            "away_score": 106.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Dallas Mavericks",
@@ -12635,7 +12655,11 @@
             "away": "Dallas Mavericks -3.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 118.0,
+            "away_score": 124.0
+          }
         },
         {
           "away": "Utah Jazz",
@@ -12662,7 +12686,12 @@
             "away": "Utah Jazz +2"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 131.0,
+            "away_score": 96.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Miami Heat",
@@ -12689,7 +12718,12 @@
             "away": "Miami Heat -2.5"
           },
           "cover_prob": 0.501,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 113.0,
+            "away_score": 106.0,
+            "ats": "win"
+          }
         },
         {
           "away": "New York Knicks",
@@ -12716,7 +12750,12 @@
             "away": "New York Knicks -6.25"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 113.0,
+            "away_score": 114.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Sacramento Kings",
@@ -12743,7 +12782,12 @@
             "away": "Sacramento Kings +14.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 113.0,
+            "away_score": 102.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Milwaukee Bucks",
@@ -12770,7 +12814,12 @@
             "away": "Milwaukee Bucks +14.5"
           },
           "cover_prob": 0.505,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 122.0,
+            "away_score": 111.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Los Angeles Lakers",
@@ -12797,7 +12846,12 @@
             "away": "Los Angeles Lakers +2.5"
           },
           "cover_prob": 0.508,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 118.0,
+            "away_score": 121.0,
+            "ats": "loss"
+          }
         }
       ],
       "parlay": {
@@ -12821,10 +12875,9 @@
             "prob": 0.508
           }
         ],
-        "combined_prob": 0.132,
-        "fair_odds": "+658",
-        "book_pays": "+600"
-      }
+        "result": "win"
+      },
+      "graded_at": "2026-12-16 23:40 PST"
     },
     "2026-12-17": {
       "date": "2026-12-17",
