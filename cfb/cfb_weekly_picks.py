@@ -260,11 +260,26 @@ def verify_spread_convention() -> None:
 def fetch_upcoming_week(season: int):
     """Week with the next unplayed games: schedule + lines, live from the API.
 
+    Returns (board_week, sched, lines, season_type, cfbd_week). board_week
+    is the sequence number published in cfb_picks.json (the site sorts and
+    labels weeks numerically); cfbd_week + season_type say where the games
+    actually live at CFBD, whose week numbers restart at 1 for the
+    postseason. The two differ only for the bowl board.
+
     The latest week with completed games is usually still in progress
     (midweek games go final days before Saturday), so only advance past it
     when every game in it is final. Advancing blindly on max(played)+1
     skipped an entire Saturday slate on 2026-10-08 after 3 Wednesday
     games went final.
+
+    Postseason (added 2026-12-18): when the regular-season candidate week
+    has no un-tipped games left, probe postseason week 1 and build the
+    bowl board from it. Before this, the generator advanced to a
+    regular-season week 16 that does not exist and published an empty
+    board over the Week 15 Army-Navy card. Games that already kicked off
+    (3 bowls were final and a 4th in progress before the board ever
+    existed) are handled by main()'s start-time guard: they are frozen
+    out, never published retroactively.
     """
     import sys
     sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -274,37 +289,55 @@ def fetch_upcoming_week(season: int):
     client = get_client()
     ga, ba = games_api.GamesApi(client), betting_api.BettingApi(client)
 
-    def week_games(week):
-        out = []
-        for st in ("regular", "postseason"):
-            try:
-                for x in ga.get_games(year=season, week=week, season_type=st,
-                                      classification="fbs"):
-                    out.append(x.to_dict())
-            except Exception as e:
-                print(f"  games w{week} {st}: {e}")
+    def games_for(week, season_type):
+        try:
+            return [x.to_dict() for x in ga.get_games(
+                year=season, week=week, season_type=season_type,
+                classification="fbs")]
+        except Exception as e:
+            print(f"  games w{week} {season_type}: {e}")
+            return []
+
+    def lines_for(week, season_type):
+        out = {}
+        try:
+            for l in ba.get_lines(year=season, week=week,
+                                  season_type=season_type):
+                d = l.to_dict()
+                out[d["id"]] = d
+        except Exception as e:
+            print(f"  lines w{week} {season_type}: {e}")
         return out
+
+    def un_tipped(games):
+        now = pd.Timestamp.now("UTC")
+        return [g for g in games
+                if not g.get("completed")
+                and not _started(g.get("startDate", ""), now)]
 
     team_games = load_team_games()
     played = team_games[team_games["season"] == season]["week"].unique()
     latest = int(max(played)) if len(played) else 1
-    probe = week_games(latest)
+    probe = games_for(latest, "regular")
     if any(not g.get("completed") for g in probe):
         next_week = latest
     else:
         next_week = latest + 1
     print(f"next week: {next_week} (latest week with finals: {latest})")
 
-    sched = probe if next_week == latest else week_games(next_week)
-    lines = {}
-    for st in ("regular", "postseason"):
-        try:
-            for l in ba.get_lines(year=season, week=next_week, season_type=st):
-                d = l.to_dict()
-                lines[d["id"]] = d
-        except Exception as e:
-            print(f"  lines w{next_week} {st}: {e}")
-    return next_week, sched, lines
+    sched = probe if next_week == latest else games_for(next_week, "regular")
+    if un_tipped(sched):
+        return next_week, sched, lines_for(next_week, "regular"), \
+            "regular", next_week
+
+    post = games_for(1, "postseason")
+    if post:
+        print(f"regular week {next_week} has no un-tipped games; building "
+              f"the bowl board from postseason week 1 ({len(post)} games, "
+              f"{len(un_tipped(post))} un-tipped)")
+        return next_week, post, lines_for(1, "postseason"), "postseason", 1
+    return next_week, sched, lines_for(next_week, "regular"), \
+        "regular", next_week
 
 
 def main() -> None:
@@ -321,7 +354,8 @@ def main() -> None:
         margin_sd, total_sd = 16.5, 12.0
         print("no backtest calibration found; using default SDs")
 
-    next_week, sched, lines = fetch_upcoming_week(SEASON)
+    next_week, sched, lines, season_type, cfbd_week = \
+        fetch_upcoming_week(SEASON)
     export_power_rankings(off, deff, int(next_week))
 
     done = pd.read_parquet(DATA / "cfb_games.parquet")
@@ -453,6 +487,19 @@ def main() -> None:
                 # keep the published card exactly as published.
                 picks.append(op)
 
+    # Empty-board guard (2026-12-18): never overwrite a published board
+    # that has games with an empty one. The postseason break this guards
+    # against advanced to a nonexistent regular-season week and wiped the
+    # Week 15 Army-Navy card with a 0-game board; a zero-pick generation
+    # is a data/feed failure (or every game already kicked off, in which
+    # case the existing board is the right one to keep), never a
+    # legitimate publish.
+    if not picks and old_doc.get("picks"):
+        raise RuntimeError(
+            f"refusing to overwrite a {len(old_doc['picks'])}-game "
+            f"week-{old_doc.get('week')} board with an empty "
+            f"week-{next_week} board ({season_type} w{cfbd_week})")
+
     if not PUBLISH_PARLAY:
         parlay = None
     # Methodology-aware parlay lock: a calibration change rebuilds the parlay
@@ -486,6 +533,10 @@ def main() -> None:
 
     out = {
         "sport": "cfb", "season": SEASON, "week": next_week,
+        # Where this board's games live at CFBD (week numbers restart at
+        # 1 for the postseason); the merge/grade scripts fetch finals
+        # with these, defaulting to regular/week for pre-existing boards.
+        "season_type": season_type, "cfbd_week": cfbd_week,
         "generated": pd.Timestamp.now("America/Los_Angeles").strftime("%Y-%m-%d %H:%M %Z"),
         "disclaimer": ("Model probabilities for entertainment. Our backtest shows "
                        "no proven edge vs the closing line — track record published openly."),

@@ -35,8 +35,15 @@ def main() -> None:
 
     client = get_client()
     games = games_api.GamesApi(client)
-    # Single lightweight call: this week's FBS games with scores as they finalize.
-    g = games.get_games(year=SEASON, week=week, classification="fbs")
+    # Single lightweight call: this week's FBS games with scores as they
+    # finalize. The board records where its games live at CFBD — the bowl
+    # board is published as week 16 but its games are postseason week 1
+    # (CFBD week numbers restart). Boards published before 2026-12-18
+    # carry neither field and default to the old regular-season fetch.
+    season_type = week_data.get("season_type") or "regular"
+    cfbd_week = week_data.get("cfbd_week") or week
+    g = games.get_games(year=SEASON, week=cfbd_week,
+                        season_type=season_type, classification="fbs")
     final = {(x.home_team, x.away_team): x for x in g
              if x.home_points is not None}
 

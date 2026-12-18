@@ -84,17 +84,34 @@ def main() -> None:
     week_data = json.loads(picks_path.read_text())
     week = week_data["week"]
     picks = week_data["picks"]
-    final = df[df["home_score"].notna()].set_index(["home_team", "away_team"])
+    final = {}
+    for _, g in df[df["home_score"].notna()].iterrows():
+        final[(g["home_team"], g["away_team"])] = (
+            int(g["home_score"]), int(g["away_score"]))
+    if week_data.get("season_type") == "postseason":
+        # Bowl finals come from the same CFBD postseason feed the nightly
+        # merge uses. The parquet only gains bowl rows when the refresh's
+        # PPA/plays join lands for them, so don't depend on it here.
+        import cfbd
+        from cfbd.api import games_api
+        ga = games_api.GamesApi(client)
+        for x in ga.get_games(year=SEASON,
+                              week=week_data.get("cfbd_week", 1),
+                              season_type="postseason",
+                              classification="fbs"):
+            if x.home_points is not None:
+                final[(x.home_team, x.away_team)] = (
+                    int(x.home_points), int(x.away_points))
 
     graded, pending = 0, 0
     for p in picks:
         key = (p["home"], p["away"])
-        if key not in final.index:
+        if key not in final:
             p["result"] = None
             pending += 1
             continue
-        g = final.loc[key]
-        p["result"] = grade_pick(p, int(g["home_score"]), int(g["away_score"]))
+        hs, as_ = final[key]
+        p["result"] = grade_pick(p, hs, as_)
         graded += 1
 
     # 3. append to season log
@@ -113,7 +130,14 @@ def main() -> None:
     # 4. next week's picks when fully final
     if pending == 0:
         from cfb_weekly_picks import main as gen
-        gen()
+        try:
+            gen()
+        except RuntimeError as e:
+            # The generator's empty-board guard fired (e.g. season over:
+            # no un-tipped games anywhere). Grades above are already
+            # saved; keep the current board rather than failing the run.
+            print(f"next-board generation refused: {e}; "
+                  "keeping current cfb_picks.json")
     else:
         print("Week not fully final; keeping current cfb_picks.json.")
 
