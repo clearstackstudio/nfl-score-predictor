@@ -12885,8 +12885,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Dallas Mavericks",
@@ -12913,7 +12913,12 @@
             "away": "Dallas Mavericks +7.5"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 111.0,
+            "away_score": 108.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Portland Trail Blazers",
@@ -12940,7 +12945,11 @@
             "away": "Portland Trail Blazers -1.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 100.0,
+            "away_score": 108.0
+          }
         },
         {
           "away": "Atlanta Hawks",
@@ -12967,7 +12976,12 @@
             "away": "Atlanta Hawks +5.5"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 115.0,
+            "away_score": 122.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -12985,10 +12999,9 @@
             "prob": 0.509
           }
         ],
-        "combined_prob": 0.259,
-        "fair_odds": "+286",
-        "book_pays": "+260"
-      }
+        "result": "win"
+      },
+      "graded_at": "2026-12-17 23:40 PST"
     },
     "2026-12-18": {
       "date": "2026-12-18",
