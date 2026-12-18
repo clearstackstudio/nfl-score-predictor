@@ -32130,8 +32130,8 @@
       "generated": "2026-12-16 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Illinois State",
@@ -32158,7 +32158,13 @@
             "away": "Illinois State +9.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "result": {
+            "home_score": 95.0,
+            "away_score": 69.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Coppin State",
@@ -32185,7 +32191,13 @@
             "away": "Coppin State +21"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 81.0,
+            "away_score": 62.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Holy Cross",
@@ -32212,7 +32224,13 @@
             "away": "Holy Cross +41.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 70.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Manhattan",
@@ -32239,7 +32257,12 @@
             "away": "Manhattan +1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 81.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Mount St. Mary's",
@@ -32266,7 +32289,13 @@
             "away": "Mount St. Mary's +34.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 105.0,
+            "away_score": 47.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Middle Tennessee",
@@ -32293,7 +32322,13 @@
             "away": "Middle Tennessee +5.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 83.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Grambling",
@@ -32320,7 +32355,13 @@
             "away": "Grambling +34.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 99.0,
+            "away_score": 64.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Green Bay",
@@ -32347,7 +32388,13 @@
             "away": "Green Bay +1.25"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 87.0,
+            "away_score": 80.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "North Carolina A&T",
@@ -32374,7 +32421,13 @@
             "away": "North Carolina A&T +6"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "result": {
+            "home_score": 82.0,
+            "away_score": 56.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Nicholls",
@@ -32401,7 +32454,13 @@
             "away": "Nicholls +8.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "result": {
+            "home_score": 85.0,
+            "away_score": 61.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Bethune-Cookman",
@@ -32428,7 +32487,13 @@
             "away": "Bethune-Cookman +27"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 66.0,
+            "away_score": 58.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Idaho State",
@@ -32455,7 +32520,13 @@
             "away": "Idaho State +4.75"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "result": {
+            "home_score": 83.0,
+            "away_score": 58.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Jackson State",
@@ -32482,7 +32553,12 @@
             "away": "Jackson State +27.5"
           },
           "cover_prob": null,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "result": {
+            "home_score": 100.0,
+            "away_score": 58.0,
+            "ou": "win"
+          }
         },
         {
           "away": "Cleveland State",
@@ -32509,7 +32585,12 @@
             "away": "Cleveland State +22"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 107.0,
+            "away_score": 76.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -32533,10 +32614,9 @@
             "prob": 0.507
           }
         ],
-        "combined_prob": 0.131,
-        "fair_odds": "+663",
-        "book_pays": "+600"
-      }
+        "result": "win"
+      },
+      "graded_at": "2026-12-18 06:40 PST"
     },
     "2026-12-18": {
       "date": "2026-12-18",
