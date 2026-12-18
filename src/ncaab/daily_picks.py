@@ -50,6 +50,7 @@ sys.path.append(str(Path(__file__).resolve().parent.parent))
 from efficiency import NCAABEfficiency, HOME_EDGE_PTS, sanitize_poss
 from features import apply_rest_adjustment, apply_rest_adjustment_total
 from teams import normalize_team, NON_D1_TEAMS
+from top_confidence import tier_fields
 from recalibration import recalibrate
 
 REPO = Path(__file__).resolve().parent.parent.parent
@@ -381,6 +382,15 @@ def validate_picks(picks: list[dict]) -> None:
             assert 0.5 <= p["ou_prob"] <= 1.0, p
         else:
             assert p["ou_prob"] is None, p
+        if "win_prob" in p:
+            fav = max(p["win_prob"], 1.0 - p["win_prob"])
+            assert 0.0 < p["win_prob"] < 1.0, p
+            # Stored win_prob is rounded to 3 dp; the flag was computed
+            # unrounded, so allow rounding slack at the 0.90 boundary.
+            if p["top_confidence"]:
+                assert fav >= 0.895, p
+            else:
+                assert fav <= 0.905, p
 
 
 def main() -> None:
@@ -549,6 +559,9 @@ def main() -> None:
                               "ncaab", "totals")
 
         ct = datetime.datetime.fromisoformat(g["commence_time"]).astimezone(PT)
+        # Top-confidence tier (frozen at generation, never recomputed):
+        # win_prob = Phi(our_spread / 13.76), tier at favorite >= 90%.
+        tc = tier_fields(round(our_margin, 1))
         picks.append({
             "away": away, "home": home,
             "away_abbr": away, "home_abbr": home,
@@ -573,6 +586,8 @@ def main() -> None:
             },
             "cover_prob": round(cover_prob, 3) if pick_side else None,
             "ou_prob": round(ou_prob, 3) if pick_total else None,
+            "win_prob": tc["win_prob"],
+            "top_confidence": tc["top_confidence"],
         })
 
     parlay = build_parlay(picks)

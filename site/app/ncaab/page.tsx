@@ -20,7 +20,8 @@ type Pick = {
   pick_total_note?: string | null;
   spread_labels?: { home: string; away: string };
   cover_prob: number | null; ou_prob: number | null;
-  result?: { home_score: number; away_score: number; ats?: string; ou?: string } | null;
+  win_prob?: number | null; top_confidence?: boolean;
+  result?: { home_score: number; away_score: number; ats?: string; ou?: string; tier?: string } | null;
 };
 
 type PicksFile = {
@@ -255,6 +256,97 @@ function ParlayCard({ parlay, title }: { parlay: Parlay; title: string }) {
   );
 }
 
+function tierFav(p: Pick) {
+  const homeFav = p.our_spread > 0;
+  const wp = p.win_prob ?? 0;
+  return {
+    team: homeFav ? p.home : p.away,
+    abbr: homeFav ? p.home_abbr : p.away_abbr,
+    opp: homeFav ? p.away : p.home,
+    prob: homeFav ? wp : 1 - wp,
+    line: p.spread_labels ? p.spread_labels[homeFav ? "home" : "away"] : null,
+  };
+}
+
+function TopConfidenceTier({ day, days }: { day: DayView; days: DayView[] }) {
+  const tier = day.picks
+    .filter((p) => p.top_confidence)
+    .sort((a, b) => tierFav(b).prob - tierFav(a).prob);
+  if (tier.length === 0) return null;
+  let w = 0, l = 0;
+  for (const d of days)
+    for (const p of d.picks) {
+      if (p.result?.tier === "win") w++;
+      else if (p.result?.tier === "loss") l++;
+    }
+  const recordLine =
+    w + l > 0
+      ? `Tier record this season: ${w}–${l} · ${fmtPct(winPct(w, l))} straight-up`
+      : "Tier record this season: 0–0 — the first tier results grade tomorrow morning.";
+  return (
+    <section className="mb-8 overflow-hidden rounded-2xl border border-emerald-500/25 bg-gradient-to-b from-emerald-500/[0.09] to-emerald-500/[0.03] light:from-emerald-50 light:to-emerald-50/50">
+      <div className="flex flex-wrap items-baseline justify-between gap-2 px-5 pt-5">
+        <div>
+          <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-emerald-500/90 light:text-emerald-700">
+            Straight-up winners only · not against the spread
+          </div>
+          <h2 className="mt-1 font-display text-3xl font-semibold uppercase tracking-wide">
+            Top-Confidence Winners
+          </h2>
+        </div>
+        <span className="tnum text-sm font-semibold text-zinc-300 light:text-zinc-700">{recordLine}</span>
+      </div>
+      <p className="mt-3 max-w-3xl px-5 text-[13px] leading-relaxed text-zinc-400 light:text-zinc-600">
+        Every game below is one where the model gives the favorite at least a 90% chance to win the
+        game <strong className="text-zinc-200 light:text-zinc-800">outright</strong>. These are{" "}
+        <strong className="text-zinc-200 light:text-zinc-800">not spread picks</strong> — in several
+        of them our spread pick above is actually the underdog, because the model expects the
+        favorite to win without covering a huge number. Why publish it: in walk-forward,
+        out-of-sample testing (our Dec 15 calibration study), this tier won{" "}
+        <strong className="text-zinc-200 light:text-zinc-800">98.2% of its games (56–1)</strong>.
+        The honest context: these are mismatch games — the market names the same winner almost
+        every time, and the moneyline price already charges for the certainty. This is winner
+        identification, not a betting edge.
+      </p>
+      <ul className="mt-4 space-y-2 px-5 pb-5">
+        {tier.map((p) => {
+          const f = tierFav(p);
+          const r = p.result;
+          return (
+            <li
+              key={`${p.away}-${p.home}`}
+              className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-white/5 bg-zinc-950/70 px-4 py-2.5 light:border-zinc-200 light:bg-white"
+            >
+              <div className="flex items-center gap-2">
+                <NcaabTeamLogo abbr={f.abbr} name={f.team} size={22} />
+                <span className="font-bold text-emerald-200 light:text-emerald-800">{f.team}</span>
+                <span className="text-sm text-zinc-500">over {f.opp}</span>
+                {r?.tier && (
+                  <span
+                    className={`rounded-full border px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider ${
+                      r.tier === "win"
+                        ? "border-emerald-500/30 bg-emerald-500/10 text-emerald-400 light:text-emerald-700"
+                        : "border-red-500/30 bg-red-500/10 text-red-400 light:text-red-700"
+                    }`}
+                  >
+                    {r.tier === "win" ? `Won ${trim(r.away_score)}–${trim(r.home_score)}` : `Lost ${trim(r.away_score)}–${trim(r.home_score)}`}
+                  </span>
+                )}
+              </div>
+              <div className="flex items-baseline gap-3">
+                {f.line && <span className="text-xs text-zinc-500">Market: {f.line}</span>}
+                <span className="tnum font-mono text-sm font-semibold text-zinc-300 light:text-zinc-700">
+                  {(f.prob * 100).toFixed(1)}% to win
+                </span>
+              </div>
+            </li>
+          );
+        })}
+      </ul>
+    </section>
+  );
+}
+
 function PendingNotice({ reason }: { reason?: string }) {
   return (
     <div className="rounded-2xl border border-red-500/25 bg-red-500/[0.06] p-8 text-center light:bg-red-50">
@@ -390,6 +482,8 @@ export default function NcaabHome() {
       </div>
 
       {!isPending && <SeasonRecord days={allDays} href="/ncaab/track-record" />}
+
+      {!isPending && <TopConfidenceTier day={dv} days={allDays} />}
 
       {!isPending && <ParlayCard parlay={dv.parlay ?? null} title="Parlay of the night" />}
 

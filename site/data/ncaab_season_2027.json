@@ -32651,7 +32651,9 @@
             "away": "Charlotte +1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.628,
+          "top_confidence": false
         },
         {
           "away": "Loyola Chicago",
@@ -32678,7 +32680,9 @@
             "away": "Loyola Chicago -2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "win_prob": 0.586,
+          "top_confidence": false
         },
         {
           "away": "Colorado State",
@@ -32705,7 +32709,9 @@
             "away": "Colorado State +4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.806,
+          "top_confidence": false
         },
         {
           "away": "Southern Indiana",
@@ -32732,7 +32738,9 @@
             "away": "Southern Indiana +38.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.986,
+          "top_confidence": true
         },
         {
           "away": "Missouri",
@@ -32759,7 +32767,9 @@
             "away": "Missouri +9"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "win_prob": 0.773,
+          "top_confidence": false
         },
         {
           "away": "Grand Canyon",
@@ -32786,7 +32796,9 @@
             "away": "Grand Canyon +10.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.715,
+          "top_confidence": false
         },
         {
           "away": "Binghamton",
@@ -32813,7 +32825,9 @@
             "away": "Binghamton +2.5"
           },
           "cover_prob": null,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "win_prob": 0.564,
+          "top_confidence": false
         },
         {
           "away": "New Haven",
@@ -32840,7 +32854,9 @@
             "away": "New Haven +15.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "win_prob": 0.762,
+          "top_confidence": false
         },
         {
           "away": "Campbell",
@@ -32867,7 +32883,9 @@
             "away": "Pick'em"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.538,
+          "top_confidence": false
         },
         {
           "away": "Northern Colorado",
@@ -32894,7 +32912,9 @@
             "away": "Northern Colorado +12"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.504
+          "ou_prob": 0.504,
+          "win_prob": 0.598,
+          "top_confidence": false
         },
         {
           "away": "Drake",
@@ -32921,7 +32941,9 @@
             "away": "Drake +3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.837,
+          "top_confidence": false
         },
         {
           "away": "South Dakota State",
@@ -32948,7 +32970,9 @@
             "away": "South Dakota State -3.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.431,
+          "top_confidence": false
         },
         {
           "away": "Fairleigh Dickinson",
@@ -32975,7 +32999,9 @@
             "away": "Fairleigh Dickinson -2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "win_prob": 0.636,
+          "top_confidence": false
         },
         {
           "away": "Georgia State",
@@ -33002,7 +33028,9 @@
             "away": "Georgia State +19.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.861,
+          "top_confidence": false
         },
         {
           "away": "Le Moyne",
@@ -33029,7 +33057,9 @@
             "away": "Le Moyne +5"
           },
           "cover_prob": null,
-          "ou_prob": 0.505
+          "ou_prob": 0.505,
+          "win_prob": 0.642,
+          "top_confidence": false
         },
         {
           "away": "William & Mary",
@@ -33056,7 +33086,9 @@
             "away": "William & Mary +6.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "win_prob": 0.847,
+          "top_confidence": false
         },
         {
           "away": "SIU Edwardsville",
@@ -33083,7 +33115,9 @@
             "away": "SIU Edwardsville +12.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.859,
+          "top_confidence": false
         },
         {
           "away": "Mississippi Valley State",
@@ -33110,7 +33144,9 @@
             "away": "Mississippi Valley State +15.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "win_prob": 0.968,
+          "top_confidence": true
         },
         {
           "away": "South Carolina State",
@@ -33137,7 +33173,9 @@
             "away": "South Carolina State +26.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.932,
+          "top_confidence": true
         },
         {
           "away": "Little Rock",
@@ -33164,7 +33202,9 @@
             "away": "Little Rock +14"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.497,
+          "top_confidence": false
         },
         {
           "away": "Belmont",
@@ -33191,7 +33231,9 @@
             "away": "Belmont -2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "win_prob": 0.462,
+          "top_confidence": false
         },
         {
           "away": "High Point",
@@ -33218,7 +33260,9 @@
             "away": "High Point +8.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "win_prob": 0.465,
+          "top_confidence": false
         },
         {
           "away": "Northern Iowa",
@@ -33245,7 +33289,9 @@
             "away": "Northern Iowa +7.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "win_prob": 0.886,
+          "top_confidence": false
         },
         {
           "away": "Utah Tech",
@@ -33272,7 +33318,9 @@
             "away": "Utah Tech +4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.507
+          "ou_prob": 0.507,
+          "win_prob": 0.471,
+          "top_confidence": false
         },
         {
           "away": "Alabama State",
@@ -33299,7 +33347,9 @@
             "away": "Alabama State +9.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "win_prob": 0.882,
+          "top_confidence": false
         },
         {
           "away": "Pepperdine",
@@ -33326,7 +33376,9 @@
             "away": "Pepperdine -4"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.388,
+          "top_confidence": false
         },
         {
           "away": "Weber State",
@@ -33353,7 +33405,9 @@
             "away": "Weber State +19.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.98,
+          "top_confidence": true
         },
         {
           "away": "Iowa State",
@@ -33380,7 +33434,9 @@
             "away": "Iowa State -31"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.509
+          "ou_prob": 0.509,
+          "win_prob": 0.078,
+          "top_confidence": true
         },
         {
           "away": "Iona",
@@ -33407,7 +33463,9 @@
             "away": "Iona +21.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.508
+          "ou_prob": 0.508,
+          "win_prob": 0.784,
+          "top_confidence": false
         },
         {
           "away": "New Mexico",
@@ -33434,7 +33492,9 @@
             "away": "New Mexico -4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "win_prob": 0.541,
+          "top_confidence": false
         },
         {
           "away": "San Jos\u00e9 State",
@@ -33461,7 +33521,9 @@
             "away": "San Jos\u00e9 State +11.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.503
+          "ou_prob": 0.503,
+          "win_prob": 0.775,
+          "top_confidence": false
         },
         {
           "away": "Southern",
@@ -33488,7 +33550,9 @@
             "away": "Southern +14.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": 0.506
+          "ou_prob": 0.506,
+          "win_prob": 0.902,
+          "top_confidence": true
         }
       ],
       "parlay": {

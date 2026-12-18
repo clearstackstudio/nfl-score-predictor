@@ -25,6 +25,7 @@ from zoneinfo import ZoneInfo
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from teams import normalize_team
+from top_confidence import tier_result
 
 REPO = Path(__file__).resolve().parent.parent.parent
 DATA = REPO / "data" / "ncaab"
@@ -53,6 +54,11 @@ def grade_pick(p: dict, home_score: float, away_score: float) -> dict:
         r["ou"] = ("push" if abs(diff) < 0.01
                    else ("win" if (diff > 0) == (p["pick_total"] == "over")
                          else "loss"))
+    if p.get("top_confidence"):
+        # Frozen top-confidence tier membership (set at generation in
+        # daily_picks.py; never recomputed here). Straight-up only:
+        # did the model's favorite win the game?
+        r["tier"] = tier_result(p, home_score, away_score)
     return r
 
 
@@ -85,6 +91,7 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
     our_se = line_se = 0.0
     ats_w = ats_l = ats_p = 0
     ou_w = ou_l = ou_p = 0
+    tier_w = tier_l = 0
     graded_days = []
     for day_key in sorted(days):
         day = days[day_key]
@@ -114,8 +121,13 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
                     ou_l += 1
                 else:
                     ou_p += 1
+            if r.get("tier") == "win":
+                tier_w += 1
+            elif r.get("tier") == "loss":
+                tier_l += 1
     ats_dec = ats_w + ats_l
     ou_dec = ou_w + ou_l
+    tier_dec = tier_w + tier_l
     return {
         "season": season,
         "days": graded_days,
@@ -127,6 +139,8 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
         "ats_pct": round(ats_w / ats_dec, 4) if ats_dec else None,
         "ou_w": ou_w, "ou_l": ou_l, "ou_p": ou_p,
         "ou_pct": round(ou_w / ou_dec, 4) if ou_dec else None,
+        "tier_w": tier_w, "tier_l": tier_l,
+        "tier_pct": round(tier_w / tier_dec, 4) if tier_dec else None,
     }
 
 
