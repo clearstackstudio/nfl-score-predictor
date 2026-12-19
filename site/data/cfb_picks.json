@@ -35,7 +35,12 @@
       },
       "cover_prob": 0.505,
       "win_prob": 0.871,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 37,
+        "away_score": 27,
+        "ats": "loss"
+      }
     },
     {
       "away": "Indiana",
@@ -64,7 +69,12 @@
       },
       "cover_prob": null,
       "win_prob": null,
-      "ou_prob": 0.527
+      "ou_prob": 0.527,
+      "result": {
+        "home_score": 31,
+        "away_score": 21,
+        "ou": "win"
+      }
     },
     {
       "away": "Iowa",
