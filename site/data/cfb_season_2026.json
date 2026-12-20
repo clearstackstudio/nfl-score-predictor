@@ -15304,7 +15304,12 @@
           },
           "cover_prob": null,
           "win_prob": null,
-          "ou_prob": 0.523
+          "ou_prob": 0.523,
+          "result": {
+            "home_score": 24,
+            "away_score": 25,
+            "ou": "win"
+          }
         },
         {
           "away": "Boise State",
@@ -15333,7 +15338,12 @@
           },
           "cover_prob": 0.5,
           "win_prob": 0.487,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 44,
+            "away_score": 18,
+            "ats": "loss"
+          }
         },
         {
           "away": "Texas Tech",
@@ -15362,7 +15372,13 @@
           },
           "cover_prob": 0.501,
           "win_prob": 0.693,
-          "ou_prob": 0.527
+          "ou_prob": 0.527,
+          "result": {
+            "home_score": 35,
+            "away_score": 33,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "App State",
