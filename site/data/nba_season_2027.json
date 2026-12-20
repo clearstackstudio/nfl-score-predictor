@@ -13428,8 +13428,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Portland Trail Blazers",
@@ -13456,7 +13456,12 @@
             "away": "Portland Trail Blazers -4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 108.0,
+            "away_score": 119.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Orlando Magic",
@@ -13483,7 +13488,12 @@
             "away": "Orlando Magic +4.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 99.0,
+            "away_score": 91.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Chicago Bulls",
@@ -13510,7 +13520,12 @@
             "away": "Chicago Bulls +6.5"
           },
           "cover_prob": 0.502,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 128.0,
+            "away_score": 107.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Los Angeles Lakers",
@@ -13537,7 +13552,12 @@
             "away": "Los Angeles Lakers +3.5"
           },
           "cover_prob": 0.501,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 106.0,
+            "away_score": 114.0,
+            "ats": "win"
+          }
         }
       ],
       "parlay": {
@@ -13561,10 +13581,9 @@
             "prob": 0.5
           }
         ],
-        "combined_prob": 0.126,
-        "fair_odds": "+694",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-19 23:40 PST"
     },
     "2026-12-20": {
       "date": "2026-12-20",
