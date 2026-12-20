@@ -302,23 +302,24 @@
         "2026-12-15",
         "2026-12-16",
         "2026-12-17",
-        "2026-12-18"
+        "2026-12-18",
+        "2026-12-19"
       ],
-      "games": 967,
-      "straight_up_pct": 0.7115,
-      "our_rmse": 13.78,
-      "line_rmse": 11.39,
-      "ats_w": 453,
-      "ats_l": 449,
-      "ats_p": 6,
-      "ats_pct": 0.5022,
-      "ou_w": 331,
-      "ou_l": 339,
+      "games": 1049,
+      "straight_up_pct": 0.7092,
+      "our_rmse": 13.94,
+      "line_rmse": 11.66,
+      "ats_w": 491,
+      "ats_l": 487,
+      "ats_p": 7,
+      "ats_pct": 0.502,
+      "ou_w": 367,
+      "ou_l": 363,
       "ou_p": 4,
-      "ou_pct": 0.494,
-      "tier_w": 6,
-      "tier_l": 0,
-      "tier_pct": 1.0
+      "ou_pct": 0.5027,
+      "tier_w": 18,
+      "tier_l": 2,
+      "tier_pct": 0.9
     }
   ]
 }
