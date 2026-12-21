@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-21",
+  "title": "Weekly recap \u2014 Dec 21, 2026",
+  "period_label": "NFL Week 14 \u00b7 NBA 2026-12-20 \u00b7 NCAAB 2026-12-20",
+  "published": "2026-12-21",
+  "covers": [
+    {
+      "sport": "nfl",
+      "period": "14"
+    },
+    {
+      "sport": "nba",
+      "period": "2026-12-20"
+    },
+    {
+      "sport": "ncaab",
+      "period": "2026-12-20"
+    }
+  ],
+  "overall": {
+    "ats": [
+      27,
+      26,
+      0
+    ],
+    "ou": [
+      21,
+      17,
+      1
+    ]
+  },
+  "sports": [
+    {
+      "sport": "nfl",
+      "label": "NFL",
+      "period": "Week 14",
+      "ats": [
+        7,
+        5,
+        0
+      ],
+      "ou": [
+        8,
+        3,
+        0
+      ],
+      "n_picks": 15
+    },
+    {
+      "sport": "nba",
+      "label": "NBA",
+      "period": "2026-12-20",
+      "ats": [
+        4,
+        4,
+        0
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ],
+      "n_picks": 10
+    },
+    {
+      "sport": "ncaab",
+      "label": "NCAAB",
+      "period": "2026-12-20",
+      "ats": [
+        16,
+        17,
+        0
+      ],
+      "ou": [
+        13,
+        14,
+        1
+      ],
+      "n_picks": 33
+    }
+  ],
+  "best_call": {
+    "label": "Marist +29.5",
+    "kind": "spread",
+    "edge": -12.2,
+    "prob": 0.5,
+    "game": "Marist at Tennessee",
+    "score": "33.0\u201362.0",
+    "sport": "NCAAB",
+    "period": "2026-12-20"
+  },
+  "worst_miss": {
+    "label": "Atlanta Hawks +1.5",
+    "kind": "spread",
+    "edge": 5.2,
+    "prob": 0.519,
+    "game": "Oklahoma City Thunder at Atlanta Hawks",
+    "score": "120.0\u2013110.0",
+    "sport": "NBA",
+    "period": "2026-12-20"
+  },
+  "observation": "About what you'd expect from a coin-flip operation: 48-43. Totals detail: NFL totals 8-3; NCAAB totals 13-14.",
+  "season_to_date": {
+    "nfl": {
+      "label": "NFL",
+      "ats": [
+        72,
+        84,
+        6
+      ],
+      "ou": [
+        57,
+        45,
+        0
+      ]
+    },
+    "cfb": {
+      "label": "CFB",
+      "ats": [
+        225,
+        205,
+        36
+      ],
+      "ou": [
+        144,
+        158,
+        22
+      ]
+    },
+    "nba": {
+      "label": "NBA",
+      "ats": [
+        167,
+        167,
+        8
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ncaab": {
+      "label": "NCAAB",
+      "ats": [
+        507,
+        504,
+        72
+      ],
+      "ou": [
+        380,
+        377,
+        54
+      ]
+    }
+  }
+}
