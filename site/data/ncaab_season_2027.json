@@ -36657,8 +36657,8 @@
       "generated": "2026-12-19 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Army",
@@ -36687,7 +36687,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.505,
           "win_prob": 0.861,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 85.0,
+            "away_score": 54.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "New Haven",
@@ -36716,7 +36722,14 @@
           "cover_prob": 0.5,
           "ou_prob": 0.505,
           "win_prob": 0.926,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 82.0,
+            "away_score": 46.0,
+            "ats": "loss",
+            "ou": "loss",
+            "tier": "win"
+          }
         },
         {
           "away": "Siena",
@@ -36745,7 +36758,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.507,
           "win_prob": 0.268,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 102.0,
+            "away_score": 82.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Boston University",
@@ -36774,7 +36793,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.408,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 61.0,
+            "away_score": 84.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Delaware",
@@ -36803,7 +36828,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.507,
           "win_prob": 0.439,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 99.0,
+            "away_score": 94.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Houston",
@@ -36832,7 +36863,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.507,
           "win_prob": 0.48,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 81.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Manhattan",
@@ -36861,7 +36898,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.506,
           "win_prob": 0.535,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 55.0,
+            "away_score": 64.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Northwestern",
@@ -36890,7 +36933,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.505,
           "win_prob": 0.89,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 96.0,
+            "away_score": 71.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Alcorn State",
@@ -36919,7 +36968,13 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.999,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 113.0,
+            "away_score": 59.0,
+            "ats": "win",
+            "tier": "win"
+          }
         },
         {
           "away": "Central Connecticut",
@@ -36948,7 +37003,14 @@
           "cover_prob": 0.5,
           "ou_prob": 0.503,
           "win_prob": 0.923,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 75.0,
+            "away_score": 57.0,
+            "ats": "win",
+            "ou": "win",
+            "tier": "win"
+          }
         },
         {
           "away": "Sacred Heart",
@@ -36977,7 +37039,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.736,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 89.0,
+            "away_score": 63.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Niagara",
@@ -37006,7 +37074,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.506,
           "win_prob": 0.842,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 76.0,
+            "away_score": 79.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Lehigh",
@@ -37035,7 +37109,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.586,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 93.0,
+            "away_score": 71.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Gardner-Webb",
@@ -37064,7 +37143,14 @@
           "cover_prob": 0.5,
           "ou_prob": 0.509,
           "win_prob": 0.994,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 50.0,
+            "ats": "loss",
+            "ou": "loss",
+            "tier": "win"
+          }
         },
         {
           "away": "Idaho State",
@@ -37093,7 +37179,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.806,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 89.0,
+            "away_score": 68.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Vermont",
@@ -37122,7 +37214,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.503,
           "win_prob": 0.575,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 43.0,
+            "away_score": 74.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Southern",
@@ -37151,7 +37249,14 @@
           "cover_prob": 0.5,
           "ou_prob": 0.505,
           "win_prob": 0.938,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 101.0,
+            "away_score": 57.0,
+            "ats": "loss",
+            "ou": "win",
+            "tier": "win"
+          }
         },
         {
           "away": "Jackson State",
@@ -37180,7 +37285,14 @@
           "cover_prob": 0.5,
           "ou_prob": 0.508,
           "win_prob": 0.999,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 79.0,
+            "away_score": 63.0,
+            "ats": "loss",
+            "ou": "loss",
+            "tier": "win"
+          }
         },
         {
           "away": "UConn",
@@ -37209,7 +37321,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.508,
           "win_prob": 0.717,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 59.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Bethune-Cookman",
@@ -37238,7 +37356,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.847,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 62.0,
+            "away_score": 66.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Fairleigh Dickinson",
@@ -37267,7 +37390,14 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.973,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 99.0,
+            "away_score": 57.0,
+            "ats": "loss",
+            "ou": "loss",
+            "tier": "win"
+          }
         },
         {
           "away": "Northern Kentucky",
@@ -37296,7 +37426,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.505,
           "win_prob": 0.666,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 58.0,
+            "away_score": 66.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Marist",
@@ -37325,7 +37461,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.896,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 62.0,
+            "away_score": 33.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Portland State",
@@ -37354,7 +37496,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.796,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 76.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Utah Tech",
@@ -37383,7 +37531,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.503,
           "win_prob": 0.474,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 96.0,
+            "away_score": 74.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Florida Atlantic",
@@ -37412,7 +37566,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.508,
           "win_prob": 0.739,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 96.0,
+            "away_score": 74.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "North Dakota",
@@ -37441,7 +37601,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.623,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 82.0,
+            "away_score": 55.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "San Diego",
@@ -37470,7 +37636,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.71,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 78.0,
+            "away_score": 59.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Kent State",
@@ -37499,7 +37670,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.468,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 56.0,
+            "away_score": 63.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Illinois",
@@ -37528,7 +37704,14 @@
           "cover_prob": 0.5,
           "ou_prob": 0.502,
           "win_prob": 0.03,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 91.0,
+            "away_score": 103.0,
+            "ats": "loss",
+            "ou": "loss",
+            "tier": "win"
+          }
         },
         {
           "away": "Nevada",
@@ -37557,7 +37740,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.508,
           "win_prob": 0.514,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 86.0,
+            "away_score": 89.0,
+            "ats": "win",
+            "ou": "win"
+          }
         },
         {
           "away": "Howard",
@@ -37586,7 +37775,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.555,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 80.0,
+            "away_score": 67.0,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "UC Irvine",
@@ -37615,7 +37810,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.505,
           "win_prob": 0.572,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 70.0,
+            "away_score": 72.0,
+            "ats": "loss",
+            "ou": "push"
+          }
         }
       ],
       "parlay": {
@@ -37639,10 +37840,9 @@
             "prob": 0.508
           }
         ],
-        "combined_prob": 0.131,
-        "fair_odds": "+663",
-        "book_pays": "+600"
-      }
+        "result": "loss"
+      },
+      "graded_at": "2026-12-21 06:40 PST"
     },
     "2026-12-21": {
       "date": "2026-12-21",
