@@ -23,8 +23,16 @@ export default function Methodology() {
             estimated cover probability.
           </p>
           <p>
-            The parlay of the week is the week&rsquo;s three highest-probability
-            published picks, spread or total. It is rebuilt every time the
+            The parlay of the week is built only from published picks the
+            model rates at 55% or better to cover — the highest-probability
+            qualifying picks, spread or total, up to three legs. Under the
+            model&rsquo;s current calibration, qualifying picks are rare —
+            most weeks none clear the bar, and then there is no parlay
+            at all. (The rule changed in Week 16 of 2026: the earlier version
+            strung together the three &ldquo;best&rdquo; picks at 51–53%
+            each — a ~13% ticket that went 2-8 — and we would rather publish
+            nothing than a parlay the model&rsquo;s own numbers don&rsquo;t
+            support.) It is rebuilt every time the
             picks refresh, so it always matches the cards: if a line moves far
             enough that a leg&rsquo;s pick drops to no play — as happened in
             Week 6 of 2026, when Tampa Bay&rsquo;s total moved from 40.5 to

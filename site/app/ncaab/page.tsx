@@ -213,8 +213,8 @@ function GameCard({ p }: { p: Pick }) {
   );
 }
 
-type ParlayLeg = { game: string; market: "spread" | "total"; label: string; prob: number };
-type Parlay = { legs: ParlayLeg[]; combined_prob: number; fair_odds: string; book_pays: string } | null;
+type ParlayLeg = { game: string; market: "spread" | "total" | "moneyline"; label: string; prob: number };
+type Parlay = { legs: ParlayLeg[]; combined_prob: number; fair_odds: string; book_pays?: string } | null;
 
 function ParlayCard({ parlay, title }: { parlay: Parlay; title: string }) {
   if (!parlay || parlay.legs.length < 2) return null;
@@ -225,7 +225,7 @@ function ParlayCard({ parlay, title }: { parlay: Parlay; title: string }) {
           <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-red-500/90 light:text-red-700">For fun · not a strategy</div>
           <h2 className="mt-1 font-display text-3xl font-semibold uppercase tracking-wide">{title}</h2>
         </div>
-        <span className="text-sm text-zinc-500">Our {parlay.legs.length} highest-conviction picks, combined</span>
+        <span className="text-sm text-zinc-500">Our top-confidence favorites to win outright, combined</span>
       </div>
       <ul className="mt-4 space-y-2 px-5">
         {parlay.legs.map((l) => (
@@ -238,19 +238,22 @@ function ParlayCard({ parlay, title }: { parlay: Parlay; title: string }) {
           </li>
         ))}
       </ul>
-      <div className="mt-4 grid grid-cols-2 gap-3 px-5">
+      <div className={`mt-4 grid gap-3 px-5 ${parlay.book_pays ? "grid-cols-2" : "grid-cols-1"}`}>
         <div className="rounded-xl border border-white/5 bg-zinc-950/70 p-3.5 light:border-zinc-200 light:bg-white">
           <div className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Model&rsquo;s combined chance</div>
           <div className="tnum mt-1 text-xl font-extrabold">{fmtPct(parlay.combined_prob)} <span className="text-sm font-semibold text-zinc-400 light:text-zinc-600">· fair odds {parlay.fair_odds}</span></div>
         </div>
-        <div className="rounded-xl border border-white/5 bg-zinc-950/70 p-3.5 light:border-zinc-200 light:bg-white">
-          <div className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Books typically pay</div>
-          <div className="tnum mt-1 text-xl font-extrabold">{parlay.book_pays} <span className="text-sm font-semibold text-zinc-400 light:text-zinc-600">on {parlay.legs.length} legs</span></div>
-        </div>
+        {parlay.book_pays && (
+          <div className="rounded-xl border border-white/5 bg-zinc-950/70 p-3.5 light:border-zinc-200 light:bg-white">
+            <div className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Books pay</div>
+            <div className="tnum mt-1 text-xl font-extrabold">{parlay.book_pays} <span className="text-sm font-semibold text-zinc-400 light:text-zinc-600">on {parlay.legs.length} legs, at today&rsquo;s moneyline prices</span></div>
+          </div>
+        )}
       </div>
       <p className="px-5 pb-5 pt-4 text-[13px] leading-relaxed text-zinc-400 light:text-zinc-600">
-        The honest fine print: parlays multiply the book&rsquo;s edge along with the payout. And our model&rsquo;s
-        confidence is unproven until the backtest says otherwise. Entertainment, not a strategy.
+        Every leg is a Top-Confidence favorite — a team the model gives at least a 90% chance to win
+        outright — so the payout is short: the market prices these games the same way. Parlays still
+        multiply the book&rsquo;s edge along with the payout. Entertainment, not a strategy.
       </p>
     </section>
   );

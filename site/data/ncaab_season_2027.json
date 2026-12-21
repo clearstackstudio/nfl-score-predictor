@@ -37646,7 +37646,7 @@
     },
     "2026-12-21": {
       "date": "2026-12-21",
-      "generated": "2026-12-20 21:39 PST",
+      "generated": "2026-12-20 21:53 PST",
       "preseason": false,
       "experimental_note": null,
       "graded": false,
@@ -38961,27 +38961,29 @@
       "parlay": {
         "legs": [
           {
-            "game": "UNC Asheville @ UAB",
-            "market": "total",
-            "label": "Over 151",
-            "prob": 0.509
+            "game": "South Carolina Upstate @ Miami",
+            "market": "moneyline",
+            "label": "Miami ML",
+            "prob": 0.999,
+            "team": "Miami"
           },
           {
-            "game": "Lipscomb @ Austin Peay",
-            "market": "total",
-            "label": "Over 160.5",
-            "prob": 0.509
+            "game": "Milwaukee @ Vanderbilt",
+            "market": "moneyline",
+            "label": "Vanderbilt ML",
+            "prob": 0.997,
+            "team": "Vanderbilt"
           },
           {
-            "game": "New Orleans @ Incarnate Word",
-            "market": "total",
-            "label": "Under 144.25",
-            "prob": 0.508
+            "game": "Florida A&M @ Florida",
+            "market": "moneyline",
+            "label": "Florida ML",
+            "prob": 0.997,
+            "team": "Florida"
           }
         ],
-        "combined_prob": 0.132,
-        "fair_odds": "+658",
-        "book_pays": "+600"
+        "combined_prob": 0.993,
+        "fair_odds": "-14186"
       }
     }
   }

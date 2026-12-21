@@ -104,6 +104,15 @@ def fair_american(p: float) -> str:
 # What US books typically pay on a standard parlay (varies by book).
 BOOK_PARLAY_PAYS = {2: "+260", 3: "+600"}
 
+# Parlay quality gate (2026-12-20, Bryant-approved): a spread/total leg
+# qualifies for the parlay only at this cover probability or better.
+# Below it the old build strung three ~51-53% legs into a ~13% ticket
+# (the published parlay went 2-8). Fewer than 2 qualifying legs means
+# no parlay that week. The Oct 19 consistency rule is unchanged: the
+# parlay is still rebuilt from current picks before any leg kicks off
+# and freezes once a leg has kicked off.
+PARLAY_MIN_PROB = 0.55
+
 
 def _norm_qb_name(nm: str) -> str:
     nm = nm.lower().replace(".", "")
@@ -255,7 +264,8 @@ def export_power_rankings(off: dict, deff: dict, week: int) -> None:
 
 
 def build_parlay(picks: list[dict]) -> dict | None:
-    """Parlay of the week: the 3 highest-probability picks (spread or total).
+    """Parlay of the week: the highest-probability picks (spread or
+    total) that clear the PARLAY_MIN_PROB quality gate, up to 3.
 
     Entertainment only — legs are roughly independent (different games), so
     the combined probability is the product. Our model's probabilities are
@@ -267,7 +277,7 @@ def build_parlay(picks: list[dict]) -> dict | None:
         if p.get("result"):
             continue  # already final: never a live parlay leg on re-runs
         game = f"{p['away_abbr']} @ {p['home_abbr']}"
-        if p["pick_spread"]:
+        if p["pick_spread"] and (p["cover_prob"] or 0) >= PARLAY_MIN_PROB:
             legs.append({
                 "game": game,
                 "away_abbr": p["away_abbr"], "home_abbr": p["home_abbr"],
@@ -275,7 +285,7 @@ def build_parlay(picks: list[dict]) -> dict | None:
                 "label": p["pick_spread_label"],
                 "prob": p["cover_prob"],
             })
-        if p["pick_total"]:
+        if p["pick_total"] and (p["ou_prob"] or 0) >= PARLAY_MIN_PROB:
             legs.append({
                 "game": game,
                 "away_abbr": p["away_abbr"], "home_abbr": p["home_abbr"],

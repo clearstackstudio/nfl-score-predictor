@@ -104,6 +104,13 @@ TOTAL_CIRCUIT = 8.5
 
 BOOK_PARLAY_PAYS = {2: "+260", 3: "+600"}
 
+# Parlay quality gate (2026-12-20, Bryant-approved): a spread/total leg
+# qualifies for the parlay only at this cover probability or better.
+# Below it the old build strung three ~51-53% legs into a ~13% ticket
+# (the published parlay went 9-43). Fewer than 2 qualifying legs means
+# no parlay that day.
+PARLAY_MIN_PROB = 0.55
+
 # Regular-season openers by ending-year season. A game commencing before its
 # season's opener is preseason: excluded from training, flagged experimental
 # in the picks output.
@@ -366,7 +373,8 @@ def recorded_pick_count(day: datetime.date) -> int:
 
 
 def build_parlay(picks: list[dict]) -> dict | None:
-    """Parlay of the day: the 3 highest-probability legs (spread or total).
+    """Parlay of the day: the highest-probability legs (spread or total)
+    that clear the PARLAY_MIN_PROB quality gate, up to 3.
 
     Entertainment only -- legs are roughly independent (different games), so
     the combined probability is the product. Our model's probabilities are
@@ -376,11 +384,11 @@ def build_parlay(picks: list[dict]) -> dict | None:
     legs = []
     for p in picks:
         game = f"{p['away']} @ {p['home']}"
-        if p["pick_spread"]:
+        if p["pick_spread"] and p["cover_prob"] >= PARLAY_MIN_PROB:
             legs.append({"game": game, "market": "spread",
                          "label": p["pick_spread_label"],
                          "prob": p["cover_prob"]})
-        if p["pick_total"]:
+        if p["pick_total"] and p["ou_prob"] >= PARLAY_MIN_PROB:
             legs.append({"game": game, "market": "total",
                          "label": p["pick_total_label"],
                          "prob": p["ou_prob"]})

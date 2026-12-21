@@ -96,6 +96,18 @@ export default function NcaabMethodology() {
             page, not marketing. Any future claim of edge has to clear the same walk-forward
             bar, with the line as benchmark.
           </p>
+          <p>
+            The parlay of the night is built differently (changed December 20, 2026):
+            its legs are moneyline picks from the Top-Confidence tier — the
+            model&rsquo;s straight-up favorite in games where that favorite&rsquo;s
+            win probability is at least 90% — up to three legs, highest probability
+            first. Fewer than two tier games on a slate means no parlay that night.
+            The earlier version parlayed the three highest cover/total probabilities,
+            51–53% each: a ~13% ticket that went 2-39. The tier legs are mismatch
+            games the market prices the same way we do, so the payout is short —
+            the point is a parlay that reflects what the model actually knows,
+            not a lottery ticket.
+          </p>
         </>
       ),
     },

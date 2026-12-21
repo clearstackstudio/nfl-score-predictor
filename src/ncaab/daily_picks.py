@@ -82,8 +82,6 @@ TOTAL_PICK_MIN = 1.0   # |total edge| needed to publish a total pick
 # than this many points from the market total, publish no total pick.
 TOTAL_CIRCUIT = 8.5
 
-BOOK_PARLAY_PAYS = {2: "+260", 3: "+600"}
-
 # Regular-season openers by ending-year season. A game tipping before its
 # season's opener is preseason/exhibition: excluded from training, flagged
 # experimental in the picks output.
@@ -156,6 +154,31 @@ def consensus_line(game: dict) -> tuple[float, float] | None:
     if not spreads or not totals:
         return None
     return statistics.median(spreads), statistics.median(totals)
+
+
+def consensus_moneyline(game: dict) -> dict[str, float]:
+    """Median moneyline (h2h) price per team across bookmakers in an
+    odds-snapshot game, keyed by the snapshot's raw team names. Empty
+    when no book lists an h2h market for the game."""
+    prices: dict[str, list[float]] = {}
+    for bm in game.get("bookmakers", []):
+        for m in bm.get("markets", []):
+            if m.get("key") != "h2h":
+                continue
+            for o in m.get("outcomes", []):
+                if o.get("price") is not None:
+                    prices.setdefault(o["name"], []).append(float(o["price"]))
+    return {t: statistics.median(v) for t, v in prices.items() if v}
+
+
+def american_from_decimal(dec: float) -> str:
+    """American odds string for a decimal-odds multiplier."""
+    profit = dec - 1.0
+    if profit >= 1.0:
+        return f"+{round(profit * 100)}"
+    if profit > 0:
+        return f"-{round(100 / profit)}"
+    return "+100"
 
 
 def canonical_teams(season: int) -> set[str]:
@@ -348,26 +371,55 @@ def pt_date(iso: str) -> datetime.date:
     return datetime.datetime.fromisoformat(iso).astimezone(PT).date()
 
 
-def build_parlay(picks: list[dict]) -> dict | None:
+def build_parlay(picks: list[dict],
+                 ml_prices: dict[str, dict] | None = None) -> dict | None:
+    """Parlay of the day: Top-Confidence moneyline legs (changed
+    2026-12-20, Bryant-approved).
+
+    The old build parlayed the day's three highest cover/ou
+    probabilities -- which sit at 0.51-0.53, so the parlay was a ~13%
+    ticket (it went 2-39). The parlay is now built from the frozen
+    Top-Confidence tier instead: the model's straight-up favorite in
+    games where that favorite's win probability is >= 0.90 (the same
+    top_confidence flag frozen onto each pick at generation). Up to 3
+    legs, highest win probability first; fewer than 2 tier games means
+    no parlay that day.
+
+    book_pays is computed from the day's actual market moneyline
+    prices (median across books, combined as a parlay) and is included
+    only when every leg has one -- never invented.
+    """
     legs = []
     for p in picks:
-        game = f"{p['away']} @ {p['home']}"
-        if p["pick_spread"]:
-            legs.append({"game": game, "market": "spread",
-                         "label": p["pick_spread_label"],
-                         "prob": p["cover_prob"]})
-        if p["pick_total"]:
-            legs.append({"game": game, "market": "total",
-                         "label": p["pick_total_label"],
-                         "prob": p["ou_prob"]})
+        if not p.get("top_confidence"):
+            continue
+        fav_home = p["our_spread"] > 0
+        fav = p["home"] if fav_home else p["away"]
+        fav_prob = p["win_prob"] if fav_home else round(1.0 - p["win_prob"], 3)
+        legs.append({"game": f"{p['away']} @ {p['home']}",
+                     "market": "moneyline",
+                     "label": f"{fav} ML",
+                     "prob": fav_prob,
+                     "team": fav})
     legs.sort(key=lambda l: -l["prob"])
     legs = legs[:3]
     if len(legs) < 2:
         return None
     combined = round(math.prod(l["prob"] for l in legs), 3)
-    return {"legs": legs, "combined_prob": combined,
-            "fair_odds": fair_american(combined),
-            "book_pays": BOOK_PARLAY_PAYS[len(legs)]}
+    out = {"legs": legs, "combined_prob": combined,
+           "fair_odds": fair_american(combined)}
+    if ml_prices:
+        dec = 1.0
+        for l in legs:
+            price = (ml_prices.get(l["game"]) or {}).get(l["team"])
+            if price is None:
+                dec = None
+                break
+            dec *= (1.0 + price / 100.0) if price > 0 \
+                else (1.0 + 100.0 / abs(price))
+        if dec is not None:
+            out["book_pays"] = american_from_decimal(dec)
+    return out
 
 
 def validate_picks(picks: list[dict]) -> None:
@@ -502,6 +554,7 @@ def main() -> None:
     export_power_rankings(model, season, canon)
     seen = set()
     picks = []
+    ml_prices: dict[str, dict] = {}
     skipped_unmappable: list[str] = []
     for g in sorted(day_games, key=lambda x: x["commence_time"]):
         try:
@@ -589,8 +642,14 @@ def main() -> None:
             "win_prob": tc["win_prob"],
             "top_confidence": tc["top_confidence"],
         })
+        # Market moneyline prices for the parlay's book_pays, keyed by
+        # canonical team name; empty when no book lists an h2h market.
+        ml = consensus_moneyline(g)
+        ml_prices[f"{away} @ {home}"] = (
+            {home: ml[g["home_team"]], away: ml[g["away_team"]]}
+            if g["home_team"] in ml and g["away_team"] in ml else {})
 
-    parlay = build_parlay(picks)
+    parlay = build_parlay(picks, ml_prices)
     validate_picks(picks)
 
     out = {
@@ -639,7 +698,8 @@ def main() -> None:
         for l in parlay["legs"]:
             print(f"  {l['label']} ({l['game']}) {l['prob']:.0%}")
         print(f"  combined {parlay['combined_prob']:.1%} · "
-              f"fair {parlay['fair_odds']} · book pays {parlay['book_pays']}")
+              f"fair {parlay['fair_odds']} · "
+              f"book pays {parlay.get('book_pays', 'n/a (no ML prices)')}")
     for p in picks:
         s = (f"{p['away']} @ {p['home']}: line {p['line_spread']:+} / "
              f"{p['line_total']}, ours {p['our_spread']:+} / {p['our_total']:.0f}")

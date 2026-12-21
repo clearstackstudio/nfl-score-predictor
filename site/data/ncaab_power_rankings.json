@@ -2,7 +2,7 @@
   "sport": "ncaab",
   "season": 2027,
   "asof": "2026-12-20",
-  "updated": "2026-12-20 21:39 PST",
+  "updated": "2026-12-20 21:53 PST",
   "note": "Model-internal predictive ratings: net efficiency -- expected points scored minus points allowed per 100 possessions vs a league-average opponent, from the model's per-possession efficiency ratings. Not a resume ranking; moves only on game results.",
   "teams": [
     {

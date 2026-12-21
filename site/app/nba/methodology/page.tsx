@@ -80,6 +80,16 @@ export default function NbaMethodology() {
             page, not marketing. Any future claim of edge has to clear the same walk-forward
             bar, with the line as benchmark.
           </p>
+          <p>
+            The parlay of the night follows the same rule (changed December 20, 2026):
+            only picks the model rates at 55% or better to cover can be legs, up to
+            three. Through December 20, no pick all season has cleared 55% — the
+            highest cover probability the model has published is 52.4% — so under
+            this rule the parlay simply does not run. The earlier version combined
+            the three &ldquo;best&rdquo; picks regardless, at 51–53% each: a ~13%
+            ticket that went 9-43. We would rather publish no parlay than one the
+            model&rsquo;s own numbers don&rsquo;t support.
+          </p>
         </>
       ),
     },

@@ -73,6 +73,19 @@ def grade_parlay(parlay: dict | None, picks: list[dict]) -> dict | None:
         r = (p or {}).get("result")
         if not r:
             return {"legs": parlay["legs"], "result": None}
+        if leg["market"] == "moneyline":
+            # Top-Confidence ML legs (published from 2026-12-21): the
+            # leg wins iff its named team won the game straight-up.
+            team = leg.get("team")
+            if team == home:
+                results.append("win" if r["home_score"] > r["away_score"]
+                               else "loss")
+            elif team == away:
+                results.append("win" if r["away_score"] > r["home_score"]
+                               else "loss")
+            else:
+                return {"legs": parlay["legs"], "result": None}
+            continue
         key = "ats" if leg["market"] == "spread" else "ou"
         if key not in r:
             return {"legs": parlay["legs"], "result": None}

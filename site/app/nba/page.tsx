@@ -216,7 +216,7 @@ function ParlayCard({ parlay, title }: { parlay: Parlay; title: string }) {
           <div className="text-[11px] font-bold uppercase tracking-[0.18em] text-red-500/90 light:text-red-700">For fun · not a strategy</div>
           <h2 className="mt-1 font-display text-3xl font-semibold uppercase tracking-wide">{title}</h2>
         </div>
-        <span className="text-sm text-zinc-500">Our {parlay.legs.length} highest-conviction picks, combined</span>
+        <span className="text-sm text-zinc-500">Only picks the model rates at 55% or better make the cut</span>
       </div>
       <ul className="mt-4 space-y-2 px-5">
         {parlay.legs.map((l) => (

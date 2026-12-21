@@ -5,33 +5,9 @@
   "preseason": false,
   "warming_up": false,
   "experimental_note": null,
-  "generated": "2026-12-20 21:39 PST",
+  "generated": "2026-12-20 21:53 PST",
   "disclaimer": "Model probabilities for entertainment. Our backtest shows no proven edge vs the closing line \u2014 track record published openly.",
-  "parlay": {
-    "legs": [
-      {
-        "game": "Phoenix Suns @ Minnesota Timberwolves",
-        "market": "spread",
-        "label": "Phoenix Suns +9.5",
-        "prob": 0.517
-      },
-      {
-        "game": "Denver Nuggets @ Los Angeles Clippers",
-        "market": "spread",
-        "label": "Los Angeles Clippers +9.5",
-        "prob": 0.517
-      },
-      {
-        "game": "Memphis Grizzlies @ New Orleans Pelicans",
-        "market": "spread",
-        "label": "Memphis Grizzlies -3.5",
-        "prob": 0.51
-      }
-    ],
-    "combined_prob": 0.136,
-    "fair_odds": "+635",
-    "book_pays": "+600"
-  },
+  "parlay": null,
   "picks": [
     {
       "away": "Philadelphia 76ers",
