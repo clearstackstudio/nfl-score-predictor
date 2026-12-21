@@ -34,7 +34,7 @@
     "fair_odds": "+571",
     "book_pays": "+600",
     "calibration": "empirical-2026-10-09",
-    "result": null
+    "result": "loss"
   },
   "picks": [
     {
@@ -183,7 +183,13 @@
       "win_prob": 0.47,
       "ou_prob": 0.531,
       "home_qb": "Bryce Young",
-      "away_qb": "Joe Burrow"
+      "away_qb": "Joe Burrow",
+      "result": {
+        "home_score": 45,
+        "away_score": 20,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Miami Dolphins",
@@ -216,7 +222,12 @@
       "win_prob": 0.864,
       "ou_prob": null,
       "home_qb": "Jordan Love",
-      "away_qb": "Malik Willis"
+      "away_qb": "Malik Willis",
+      "result": {
+        "home_score": 28,
+        "away_score": 7,
+        "ats": "win"
+      }
     },
     {
       "away": "Jacksonville Jaguars",
@@ -249,7 +260,13 @@
       "win_prob": 0.541,
       "ou_prob": 0.51,
       "home_qb": "C.J. Stroud",
-      "away_qb": "Quinn Ewers"
+      "away_qb": "Quinn Ewers",
+      "result": {
+        "home_score": 10,
+        "away_score": 16,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Cleveland Browns",
@@ -282,7 +299,12 @@
       "win_prob": 0.648,
       "ou_prob": null,
       "home_qb": "J.J. McCarthy",
-      "away_qb": "Shedeur Sanders"
+      "away_qb": "Shedeur Sanders",
+      "result": {
+        "home_score": 21,
+        "away_score": 13,
+        "ats": "loss"
+      }
     },
     {
       "away": "Baltimore Ravens",
@@ -315,7 +337,13 @@
       "win_prob": 0.66,
       "ou_prob": 0.519,
       "home_qb": "Mason Rudolph",
-      "away_qb": "Jacoby Brissett"
+      "away_qb": "Jacoby Brissett",
+      "result": {
+        "home_score": 13,
+        "away_score": 13,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "New Orleans Saints",
@@ -348,7 +376,12 @@
       "win_prob": null,
       "ou_prob": 0.519,
       "home_qb": "Baker Mayfield",
-      "away_qb": "Spencer Rattler"
+      "away_qb": "Spencer Rattler",
+      "result": {
+        "home_score": 20,
+        "away_score": 32,
+        "ou": "win"
+      }
     },
     {
       "away": "Indianapolis Colts",
@@ -381,7 +414,12 @@
       "win_prob": 0.603,
       "ou_prob": null,
       "home_qb": "Cam Ward",
-      "away_qb": "Anthony Richardson"
+      "away_qb": "Anthony Richardson",
+      "result": {
+        "home_score": 20,
+        "away_score": 14,
+        "ats": "loss"
+      }
     },
     {
       "away": "Atlanta Falcons",
@@ -414,7 +452,12 @@
       "win_prob": 0.566,
       "ou_prob": null,
       "home_qb": "Jayden Daniels",
-      "away_qb": "Andy Dalton"
+      "away_qb": "Andy Dalton",
+      "result": {
+        "home_score": 21,
+        "away_score": 22,
+        "ats": "win"
+      }
     },
     {
       "away": "New York Jets",
@@ -447,7 +490,13 @@
       "win_prob": 0.671,
       "ou_prob": 0.529,
       "home_qb": "Kedon Slovis",
-      "away_qb": "Geno Smith"
+      "away_qb": "Geno Smith",
+      "result": {
+        "home_score": 14,
+        "away_score": 35,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Dallas Cowboys",
@@ -480,7 +529,13 @@
       "win_prob": 0.782,
       "ou_prob": 0.508,
       "home_qb": "Matthew Stafford",
-      "away_qb": "Dak Prescott"
+      "away_qb": "Dak Prescott",
+      "result": {
+        "home_score": 30,
+        "away_score": 23,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Denver Broncos",
@@ -513,7 +568,13 @@
       "win_prob": 0.782,
       "ou_prob": 0.529,
       "home_qb": "Fernando Mendoza",
-      "away_qb": "Bo Nix"
+      "away_qb": "Bo Nix",
+      "result": {
+        "home_score": 30,
+        "away_score": 31,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Detroit Lions",
@@ -546,7 +607,12 @@
       "win_prob": 0.555,
       "ou_prob": null,
       "home_qb": "Kirk Cousins",
-      "away_qb": "Jared Goff"
+      "away_qb": "Jared Goff",
+      "result": {
+        "home_score": 24,
+        "away_score": 27,
+        "ats": "win"
+      }
     },
     {
       "away": "New England Patriots",
