@@ -206,7 +206,12 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.587,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 10,
+        "away_score": 45,
+        "ats": "loss"
+      }
     },
     {
       "away": "Western Michigan",
@@ -235,7 +240,12 @@
       },
       "cover_prob": 0.511,
       "win_prob": 0.307,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 65,
+        "away_score": 17,
+        "ats": "loss"
+      }
     },
     {
       "away": "Delaware",
