@@ -352,19 +352,35 @@ def rest_days(team: str, season: int, game_date: datetime.date,
 
 
 def latest_snapshot() -> tuple[str, dict] | None:
-    cands: dict[str, Path] = {}
+    """Freshest odds data: merged/<date>.json preferred (superset of the raw
+    odds log), else the raw odds_log/<date>.json. Returns (date, data).
+
+    The odds logger's later captures for a date land in timestamped files
+    (<date>_HHMMSS.json) instead of overwriting the plain one, so within a
+    date the newest timestamped capture is the freshest data and wins over
+    the plain file (mirrors src/nba/daily_picks.py, where the plain-only
+    read missed Dallas @ Golden State, posted between the two evening
+    captures on 2026-12-21)."""
+    cands: dict[str, tuple[str, bool, Path]] = {}
     for dname in ("merged", "odds_log"):
         d = DATA / dname
         if not d.is_dir():
             continue
         for p in d.glob("*.json"):
-            if re.fullmatch(r"\d{4}-\d{2}-\d{2}\.json", p.name):
-                if dname == "merged" or p.stem not in cands:
-                    cands[p.stem] = p
+            m = re.fullmatch(r"(\d{4}-\d{2}-\d{2})(?:_(\d{6}))?\.json",
+                             p.name)
+            if not m:
+                continue
+            date, ts = m.group(1), m.group(2) or ""
+            # Freshest capture wins; merged/ breaks ties (same games plus
+            # any merged finals).
+            cand = (ts, dname == "merged", p)
+            if date not in cands or cand[:2] >= cands[date][:2]:
+                cands[date] = cand
     if not cands:
         return None
     latest = max(cands)
-    return latest, json.loads(cands[latest].read_text())
+    return latest, json.loads(cands[latest][2].read_text())
 
 
 def pt_date(iso: str) -> datetime.date:
