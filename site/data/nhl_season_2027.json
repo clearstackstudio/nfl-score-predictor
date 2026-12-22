@@ -15029,8 +15029,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "Washington Capitals",
@@ -15056,7 +15056,16 @@
           "pick_label": "Washington Capitals -144",
           "pick_prob": 0.6108,
           "edge_pp": -4.5,
-          "result": null
+          "result": {
+            "home_score": 0,
+            "away_score": 3,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.17464,
+            "brier_cal": 0.151477,
+            "market_brier": 0.188356,
+            "total_error": 3.664
+          }
         },
         {
           "away": "St. Louis Blues",
@@ -15082,7 +15091,16 @@
           "pick_label": "Florida Panthers -200",
           "pick_prob": 0.5247,
           "edge_pp": -11.8,
-          "result": null
+          "result": {
+            "home_score": 5,
+            "away_score": 7,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.275415,
+            "brier_cal": 0.27531,
+            "market_brier": 0.41332,
+            "total_error": -5.4095
+          }
         },
         {
           "away": "Columbus Blue Jackets",
@@ -15108,7 +15126,16 @@
           "pick_label": "Philadelphia Flyers -105",
           "pick_prob": 0.5738,
           "edge_pp": 8.5,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 4,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.31742,
+            "brier_cal": 0.329246,
+            "market_brier": 0.239317,
+            "total_error": -1.0092
+          }
         },
         {
           "away": "Utah Mammoth",
@@ -15134,7 +15161,16 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": -0.7,
-          "result": null
+          "result": {
+            "home_score": 5,
+            "away_score": 1,
+            "su": null,
+            "model_correct": false,
+            "brier_raw": 0.447561,
+            "brier_cal": 0.512942,
+            "market_brier": 0.503248,
+            "total_error": 0.3281
+          }
         },
         {
           "away": "Carolina Hurricanes",
@@ -15160,10 +15196,20 @@
           "pick_label": "Carolina Hurricanes -163",
           "pick_prob": 0.6217,
           "edge_pp": -2.7,
-          "result": null
+          "result": {
+            "home_score": 4,
+            "away_score": 1,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.349163,
+            "brier_cal": 0.386511,
+            "market_brier": 0.354025,
+            "total_error": 1.8674
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-22 06:41 PST"
     },
     "2026-12-22": {
       "date": "2026-12-22",
