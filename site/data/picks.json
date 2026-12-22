@@ -645,7 +645,12 @@
       "win_prob": 0.284,
       "ou_prob": null,
       "home_qb": "Patrick Mahomes",
-      "away_qb": "Tommy DeVito"
+      "away_qb": "Tommy DeVito",
+      "result": {
+        "home_score": 20,
+        "away_score": 23,
+        "ats": "win"
+      }
     }
   ]
 }
