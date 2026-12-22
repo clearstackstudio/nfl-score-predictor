@@ -13944,7 +13944,7 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
+      "graded": true,
       "complete": false,
       "picks": [
         {
@@ -13972,7 +13972,8 @@
             "away": "Philadelphia 76ers -1.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "New York Knicks",
@@ -13999,7 +14000,8 @@
             "away": "New York Knicks +2.5"
           },
           "cover_prob": 0.5,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Sacramento Kings",
@@ -14026,7 +14028,8 @@
             "away": "Sacramento Kings +11"
           },
           "cover_prob": 0.505,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Portland Trail Blazers",
@@ -14053,7 +14056,8 @@
             "away": "Portland Trail Blazers -6.5"
           },
           "cover_prob": 0.501,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Chicago Bulls",
@@ -14080,7 +14084,8 @@
             "away": "Chicago Bulls +7.5"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Memphis Grizzlies",
@@ -14107,7 +14112,8 @@
             "away": "Memphis Grizzlies -3.5"
           },
           "cover_prob": 0.51,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Phoenix Suns",
@@ -14134,7 +14140,8 @@
             "away": "Phoenix Suns +9.5"
           },
           "cover_prob": 0.517,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Indiana Pacers",
@@ -14161,7 +14168,8 @@
             "away": "Indiana Pacers +10"
           },
           "cover_prob": null,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Denver Nuggets",
@@ -14188,10 +14196,12 @@
             "away": "Denver Nuggets -9.5"
           },
           "cover_prob": 0.517,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-21 23:48 PST"
     },
     "2026-12-22": {
       "date": "2026-12-22",
