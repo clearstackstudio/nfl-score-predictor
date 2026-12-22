@@ -13945,7 +13945,7 @@
       "warming_up": false,
       "experimental_note": null,
       "graded": true,
-      "complete": false,
+      "complete": true,
       "picks": [
         {
           "away": "Philadelphia 76ers",
@@ -13973,7 +13973,11 @@
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 107.0,
+            "away_score": 96.0,
+            "ats": "win"
+          }
         },
         {
           "away": "New York Knicks",
@@ -14001,7 +14005,11 @@
           },
           "cover_prob": 0.5,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 107.0,
+            "away_score": 100.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Sacramento Kings",
@@ -14029,7 +14037,11 @@
           },
           "cover_prob": 0.505,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 136.0,
+            "away_score": 103.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Portland Trail Blazers",
@@ -14057,7 +14069,11 @@
           },
           "cover_prob": 0.501,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 112.0,
+            "away_score": 95.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Chicago Bulls",
@@ -14085,7 +14101,10 @@
           },
           "cover_prob": null,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 128.0,
+            "away_score": 122.0
+          }
         },
         {
           "away": "Memphis Grizzlies",
@@ -14113,7 +14132,11 @@
           },
           "cover_prob": 0.51,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 90.0,
+            "away_score": 102.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Phoenix Suns",
@@ -14141,7 +14164,11 @@
           },
           "cover_prob": 0.517,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 113.0,
+            "away_score": 119.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Indiana Pacers",
@@ -14169,7 +14196,10 @@
           },
           "cover_prob": null,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 109.0,
+            "away_score": 108.0
+          }
         },
         {
           "away": "Denver Nuggets",
@@ -14197,11 +14227,15 @@
           },
           "cover_prob": 0.517,
           "ou_prob": null,
-          "result": null
+          "result": {
+            "home_score": 88.0,
+            "away_score": 126.0,
+            "ats": "loss"
+          }
         }
       ],
       "parlay": null,
-      "graded_at": "2026-12-21 23:48 PST"
+      "graded_at": "2026-12-22 06:49 PST"
     },
     "2026-12-22": {
       "date": "2026-12-22",
