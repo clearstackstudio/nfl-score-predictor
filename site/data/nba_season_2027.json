@@ -14243,7 +14243,7 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
+      "graded": true,
       "complete": false,
       "picks": [
         {
@@ -14271,7 +14271,8 @@
             "away": "Pick'em"
           },
           "cover_prob": 0.503,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Detroit Pistons",
@@ -14298,7 +14299,8 @@
             "away": "Detroit Pistons +2.5"
           },
           "cover_prob": 0.502,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         },
         {
           "away": "Dallas Mavericks",
@@ -14325,10 +14327,12 @@
             "away": "Dallas Mavericks +3.5"
           },
           "cover_prob": 0.51,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": null
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-22 23:50 PST"
     },
     "2026-12-23": {
       "date": "2026-12-23",
