@@ -274,7 +274,12 @@
       },
       "cover_prob": 0.511,
       "win_prob": 0.538,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 28,
+        "away_score": 9,
+        "ats": "win"
+      }
     },
     {
       "away": "Toledo",
@@ -303,7 +308,13 @@
       },
       "cover_prob": 0.502,
       "win_prob": 0.766,
-      "ou_prob": 0.516
+      "ou_prob": 0.516,
+      "result": {
+        "home_score": 21,
+        "away_score": 13,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Arizona State",
@@ -332,7 +343,13 @@
       },
       "cover_prob": 0.502,
       "win_prob": 0.72,
-      "ou_prob": 0.5
+      "ou_prob": 0.5,
+      "result": {
+        "home_score": 41,
+        "away_score": 23,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "Louisiana",
