@@ -15217,8 +15217,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "St. Louis Blues",
@@ -15244,7 +15244,16 @@
           "pick_label": "Tampa Bay Lightning -240",
           "pick_prob": 0.6326,
           "edge_pp": -4.7,
-          "result": null
+          "result": {
+            "home_score": 1,
+            "away_score": 2,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.372222,
+            "brier_cal": 0.400183,
+            "market_brier": 0.461313,
+            "total_error": 3.365
+          }
         },
         {
           "away": "Boston Bruins",
@@ -15270,7 +15279,16 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": 0.9,
-          "result": null
+          "result": {
+            "home_score": 5,
+            "away_score": 2,
+            "su": null,
+            "model_correct": true,
+            "brier_raw": 0.238339,
+            "brier_cal": 0.241966,
+            "market_brier": 0.251101,
+            "total_error": -0.0371
+          }
         },
         {
           "away": "New Jersey Devils",
@@ -15296,7 +15314,16 @@
           "pick_label": "New Jersey Devils -159",
           "pick_prob": 0.6108,
           "edge_pp": -2.1,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 2,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.33884,
+            "brier_cal": 0.373077,
+            "market_brier": 0.347628,
+            "total_error": 1.5502
+          }
         },
         {
           "away": "Buffalo Sabres",
@@ -15322,7 +15349,16 @@
           "pick_label": "Pittsburgh Penguins -102",
           "pick_prob": 0.563,
           "edge_pp": 7.7,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 4,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.307914,
+            "brier_cal": 0.316969,
+            "market_brier": 0.235807,
+            "total_error": -0.0049
+          }
         },
         {
           "away": "Montreal Canadiens",
@@ -15348,7 +15384,16 @@
           "pick_label": "Montreal Canadiens -160",
           "pick_prob": 0.5481,
           "edge_pp": 4.6,
-          "result": null
+          "result": {
+            "home_score": 4,
+            "away_score": 3,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.283343,
+            "brier_cal": 0.300414,
+            "market_brier": 0.353192,
+            "total_error": -0.4734
+          }
         },
         {
           "away": "Toronto Maple Leafs",
@@ -15374,7 +15419,16 @@
           "pick_label": "Detroit Red Wings -150",
           "pick_prob": 0.6219,
           "edge_pp": 4.4,
-          "result": null
+          "result": {
+            "home_score": 6,
+            "away_score": 3,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.158723,
+            "brier_cal": 0.14296,
+            "market_brier": 0.178337,
+            "total_error": -2.826
+          }
         },
         {
           "away": "Winnipeg Jets",
@@ -15400,7 +15454,16 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": 1.0,
-          "result": null
+          "result": {
+            "home_score": 2,
+            "away_score": 3,
+            "su": null,
+            "model_correct": false,
+            "brier_raw": 0.33028,
+            "brier_cal": 0.345862,
+            "market_brier": 0.333737,
+            "total_error": 1.6311
+          }
         },
         {
           "away": "Calgary Flames",
@@ -15426,7 +15489,16 @@
           "pick_label": "Dallas Stars -240",
           "pick_prob": 0.7019,
           "edge_pp": 2.3,
-          "result": null
+          "result": {
+            "home_score": 5,
+            "away_score": 2,
+            "su": "win",
+            "model_correct": true,
+            "brier_raw": 0.111089,
+            "brier_cal": 0.088864,
+            "market_brier": 0.102913,
+            "total_error": -0.6329
+          }
         },
         {
           "away": "Los Angeles Kings",
@@ -15452,7 +15524,16 @@
           "pick_label": "Minnesota Wild -193",
           "pick_prob": 0.6843,
           "edge_pp": 4.9,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 9,
+            "su": "loss",
+            "model_correct": false,
+            "brier_raw": 0.425365,
+            "brier_cal": 0.468266,
+            "market_brier": 0.403098,
+            "total_error": -5.8794
+          }
         },
         {
           "away": "Vegas Golden Knights",
@@ -15478,7 +15559,16 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": -1.0,
-          "result": null
+          "result": {
+            "home_score": 3,
+            "away_score": 1,
+            "su": null,
+            "model_correct": false,
+            "brier_raw": 0.27092,
+            "brier_cal": 0.284196,
+            "market_brier": 0.273529,
+            "total_error": 2.6245
+          }
         },
         {
           "away": "San Jose Sharks",
@@ -15504,10 +15594,20 @@
           "pick_label": null,
           "pick_prob": null,
           "edge_pp": -1.5,
-          "result": null
+          "result": {
+            "home_score": 2,
+            "away_score": 5,
+            "su": null,
+            "model_correct": true,
+            "brier_raw": 0.222124,
+            "brier_cal": 0.208392,
+            "market_brier": 0.222312,
+            "total_error": -0.7276
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-23 06:41 PST"
     }
   }
 }
