@@ -14762,6 +14762,153 @@
         }
       ],
       "parlay": null
+    },
+    "2026-12-25": {
+      "date": "2026-12-25",
+      "generated": "2026-12-23 21:39 PST",
+      "preseason": false,
+      "warming_up": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "San Antonio Spurs",
+          "home": "New York Knicks",
+          "away_abbr": "San Antonio Spurs",
+          "home_abbr": "New York Knicks",
+          "gameday": "2026-12-25",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -3.5,
+          "line_total": 214.5,
+          "our_spread": -4.1,
+          "our_total": 213.2,
+          "spread_edge": -0.6,
+          "total_edge": -1.3,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "San Antonio Spurs -3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "New York Knicks +3.5",
+            "away": "San Antonio Spurs -3.5"
+          },
+          "cover_prob": 0.506,
+          "ou_prob": null
+        },
+        {
+          "away": "Miami Heat",
+          "home": "Boston Celtics",
+          "away_abbr": "Miami Heat",
+          "home_abbr": "Boston Celtics",
+          "gameday": "2026-12-25",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 6.5,
+          "line_total": 228.5,
+          "our_spread": 6.5,
+          "our_total": 235.3,
+          "spread_edge": 0.0,
+          "total_edge": 6.8,
+          "pick_spread": null,
+          "pick_total": null,
+          "pick_spread_label": null,
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Boston Celtics -6.5",
+            "away": "Miami Heat +6.5"
+          },
+          "cover_prob": null,
+          "ou_prob": null
+        },
+        {
+          "away": "Philadelphia 76ers",
+          "home": "Los Angeles Lakers",
+          "away_abbr": "Philadelphia 76ers",
+          "home_abbr": "Los Angeles Lakers",
+          "gameday": "2026-12-25",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 3.5,
+          "line_total": 223.5,
+          "our_spread": 9.9,
+          "our_total": 227.7,
+          "spread_edge": 6.4,
+          "total_edge": 4.2,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Los Angeles Lakers -3.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Los Angeles Lakers -3.5",
+            "away": "Philadelphia 76ers +3.5"
+          },
+          "cover_prob": 0.52,
+          "ou_prob": null
+        },
+        {
+          "away": "Oklahoma City Thunder",
+          "home": "Minnesota Timberwolves",
+          "away_abbr": "Oklahoma City Thunder",
+          "home_abbr": "Minnesota Timberwolves",
+          "gameday": "2026-12-25",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 4.5,
+          "line_total": 226.5,
+          "our_spread": 5.1,
+          "our_total": 233.4,
+          "spread_edge": 0.6,
+          "total_edge": 6.9,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Minnesota Timberwolves -4.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Minnesota Timberwolves -4.5",
+            "away": "Oklahoma City Thunder +4.5"
+          },
+          "cover_prob": 0.505,
+          "ou_prob": null
+        },
+        {
+          "away": "Denver Nuggets",
+          "home": "Golden State Warriors",
+          "away_abbr": "Denver Nuggets",
+          "home_abbr": "Golden State Warriors",
+          "gameday": "2026-12-25",
+          "weekday": "Friday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -2.5,
+          "line_total": 235.5,
+          "our_spread": -2.3,
+          "our_total": 235.8,
+          "spread_edge": 0.2,
+          "total_edge": 0.3,
+          "pick_spread": null,
+          "pick_total": null,
+          "pick_spread_label": null,
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Golden State Warriors +2.5",
+            "away": "Denver Nuggets -2.5"
+          },
+          "cover_prob": null,
+          "ou_prob": null
+        }
+      ],
+      "parlay": null
     }
   }
 }
