@@ -42122,8 +42122,8 @@
       "generated": "2026-12-22 21:39 PST",
       "preseason": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "NJIT",
@@ -42152,7 +42152,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.679,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 69.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Ohio",
@@ -42181,7 +42186,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.506,
           "win_prob": 0.295,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 74.0,
+            "away_score": 92.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Georgetown",
@@ -42210,7 +42221,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.507,
           "win_prob": 0.717,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 87.0,
+            "away_score": 63.0,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Boise State",
@@ -42239,7 +42256,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.546,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 73.0,
+            "away_score": 61.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Marquette",
@@ -42268,7 +42290,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.504,
           "win_prob": 0.313,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 77.0,
+            "away_score": 80.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "Santa Clara",
@@ -42297,7 +42325,13 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.905,
-          "top_confidence": true
+          "top_confidence": true,
+          "result": {
+            "home_score": 85.0,
+            "away_score": 100.0,
+            "ats": "loss",
+            "tier": "loss"
+          }
         },
         {
           "away": "SE Louisiana",
@@ -42326,7 +42360,13 @@
           "cover_prob": 0.5,
           "ou_prob": 0.505,
           "win_prob": 0.878,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 71.0,
+            "away_score": 54.0,
+            "ats": "push",
+            "ou": "loss"
+          }
         },
         {
           "away": "Idaho",
@@ -42355,7 +42395,12 @@
           "cover_prob": 0.5,
           "ou_prob": null,
           "win_prob": 0.87,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 72.0,
+            "away_score": 60.0,
+            "ats": "win"
+          }
         },
         {
           "away": "St. John's",
@@ -42384,10 +42429,17 @@
           "cover_prob": 0.5,
           "ou_prob": 0.508,
           "win_prob": 0.617,
-          "top_confidence": false
+          "top_confidence": false,
+          "result": {
+            "home_score": 68.0,
+            "away_score": 75.0,
+            "ats": "win",
+            "ou": "loss"
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-24 06:40 PST"
     }
   }
 }
