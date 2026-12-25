@@ -1,13 +1,13 @@
 {
   "sport": "ncaab",
   "season": 2027,
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "preseason": false,
   "experimental_note": null,
-  "generated": "2026-12-23 21:39 PST",
+  "generated": "2026-12-24 21:39 PST",
   "disclaimer": "Model probabilities for entertainment. Our backtest shows no proven edge vs the closing line \u2014 track record published openly.",
   "parlay": null,
   "picks": [],
-  "pending_reason": "No NCAAB games with logged lines on 2026-12-23 or 2026-12-24. (Regular season starts Nov 1, 2026.)",
-  "odds_snapshot": "2026-12-23"
+  "pending_reason": "No NCAAB games with logged lines on 2026-12-24 or 2026-12-25. (Regular season starts Nov 1, 2026.)",
+  "odds_snapshot": "2026-12-24"
 }
