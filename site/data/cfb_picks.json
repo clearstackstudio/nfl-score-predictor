@@ -515,7 +515,12 @@
       },
       "cover_prob": null,
       "win_prob": null,
-      "ou_prob": 0.521
+      "ou_prob": 0.521,
+      "result": {
+        "home_score": 26,
+        "away_score": 34,
+        "ou": "win"
+      }
     },
     {
       "away": "San Diego State",
@@ -544,7 +549,12 @@
       },
       "cover_prob": null,
       "win_prob": null,
-      "ou_prob": 0.502
+      "ou_prob": 0.502,
+      "result": {
+        "home_score": 47,
+        "away_score": 25,
+        "ou": "loss"
+      }
     },
     {
       "away": "Virginia",
