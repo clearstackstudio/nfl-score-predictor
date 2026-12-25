@@ -7022,7 +7022,13 @@
           "win_prob": 0.746,
           "ou_prob": 0.518,
           "home_qb": "Tanner McKee",
-          "away_qb": "C.J. Stroud"
+          "away_qb": "C.J. Stroud",
+          "result": {
+            "home_score": 13,
+            "away_score": 17,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Green Bay Packers",
