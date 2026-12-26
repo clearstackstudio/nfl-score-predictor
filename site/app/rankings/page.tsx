@@ -13,6 +13,8 @@ type Team = {
   team: string;
   abbr: string;
   rating: number;
+  off: number;
+  def: number;
   prev_rank: number | null;
 };
 
@@ -59,6 +61,8 @@ export default function Rankings() {
               <th className="px-4 py-3 font-semibold">#</th>
               <th className="px-4 py-3 font-semibold">Team</th>
               <th className="px-4 py-3 text-right font-semibold">Rating</th>
+              <th className="px-4 py-3 text-right font-semibold">Offense</th>
+              <th className="px-4 py-3 text-right font-semibold">Defense</th>
               <th className="px-4 py-3 text-right font-semibold">Trend</th>
             </tr>
           </thead>
@@ -90,6 +94,14 @@ export default function Rankings() {
                     {t.rating > 0 ? "+" : ""}
                     {t.rating.toFixed(1)}
                   </td>
+                  <td className="px-4 py-2.5 text-right font-mono text-zinc-300 light:text-zinc-700">
+                    {t.off > 0 ? "+" : ""}
+                    {t.off.toFixed(1)}
+                  </td>
+                  <td className="px-4 py-2.5 text-right font-mono text-zinc-300 light:text-zinc-700">
+                    {t.def > 0 ? "+" : ""}
+                    {t.def.toFixed(1)}
+                  </td>
                   <td className={`px-4 py-2.5 text-right font-mono text-xs font-bold ${m.cls}`} title={m.label}>
                     {m.arrow}
                   </td>
@@ -103,6 +115,9 @@ export default function Rankings() {
       <p className="mt-6 max-w-2xl text-sm leading-relaxed text-zinc-500 light:text-zinc-600">
         Ratings refresh with each weekly model run. A positive rating means the model
         would favor the team on a neutral field; negative means it would be an underdog.
+        The rating splits into its two halves: Offense is points per game scored above
+        a league-average offense, and Defense is points per game prevented versus an
+        average offense — positive is better on both, and the two add up to the rating.
         For how the ratings are built, see the methodology page. For whether they beat
         Vegas, see the track record — 45 seasons, nothing hidden.
       </p>

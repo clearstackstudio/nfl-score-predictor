@@ -245,6 +245,12 @@ def export_power_rankings(off: dict, deff: dict, week: int) -> None:
             "team": ABBR_TO_FULL[abbr],
             "abbr": abbr,
             "rating": pts,
+            # Split ratings (additive, 2026-12-25): offensive pts/game above
+            # average = off * PLAYS_PER_GAME; defensive pts/game prevented
+            # vs average = -deff * PLAYS_PER_GAME (deff is negative for a
+            # good defense -- it is added to the opponent's expected output).
+            "off": round(off[abbr] * PLAYS_PER_GAME, 1),
+            "def": round(-deff[abbr] * PLAYS_PER_GAME, 1),
             "prev_rank": prev_ranks.get(abbr),
         }
         for i, (pts, abbr) in enumerate(rows)
