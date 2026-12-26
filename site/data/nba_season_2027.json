@@ -14845,8 +14845,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "San Antonio Spurs",
@@ -14873,7 +14873,12 @@
             "away": "San Antonio Spurs -5.5"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 91.0,
+            "away_score": 93.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Miami Heat",
@@ -14900,7 +14905,12 @@
             "away": "Miami Heat +6.5"
           },
           "cover_prob": 0.509,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 131.0,
+            "away_score": 85.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Philadelphia 76ers",
@@ -14927,7 +14937,12 @@
             "away": "Philadelphia 76ers -1"
           },
           "cover_prob": 0.513,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 104.0,
+            "away_score": 126.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Oklahoma City Thunder",
@@ -14954,7 +14969,12 @@
             "away": "Oklahoma City Thunder +5.5"
           },
           "cover_prob": 0.51,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 107.0,
+            "away_score": 114.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Denver Nuggets",
@@ -14981,10 +15001,16 @@
             "away": "Denver Nuggets -4.5"
           },
           "cover_prob": 0.506,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 108.0,
+            "away_score": 116.0,
+            "ats": "loss"
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2026-12-26 06:46 PST"
     },
     "2026-12-26": {
       "date": "2026-12-26",
