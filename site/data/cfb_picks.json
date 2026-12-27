@@ -35,7 +35,12 @@
       },
       "cover_prob": 0.507,
       "win_prob": 0.636,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 20,
+        "away_score": 14,
+        "ats": "win"
+      }
     },
     {
       "away": "James Madison",
@@ -64,7 +69,12 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.791,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 17,
+        "away_score": 31,
+        "ats": "win"
+      }
     },
     {
       "away": "Illinois",
@@ -93,7 +103,12 @@
       },
       "cover_prob": 0.502,
       "win_prob": 0.703,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 14,
+        "away_score": 35,
+        "ats": "loss"
+      }
     },
     {
       "away": "Marshall",
@@ -122,7 +137,13 @@
       },
       "cover_prob": 0.503,
       "win_prob": 0.475,
-      "ou_prob": 0.521
+      "ou_prob": 0.521,
+      "result": {
+        "home_score": 24,
+        "away_score": 41,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Minnesota",
@@ -151,7 +172,12 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.606,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 24,
+        "away_score": 3,
+        "ats": "win"
+      }
     },
     {
       "away": "Army",
