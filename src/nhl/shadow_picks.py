@@ -19,7 +19,9 @@ and each snapshot uses only games strictly before the target date.
 own predictions parquet.
 """
 import argparse
+import fcntl
 import json
+import os
 import statistics
 import sys
 import urllib.request
@@ -175,7 +177,7 @@ def rest_days(team: str, season: int, target: date,
     return (target - date.fromisoformat(max(prev))).days
 
 
-def fetch_odds() -> list[dict]:
+def _fetch_odds_live() -> list[dict]:
     base = ("https://api.the-odds-api.com/v4/sports/icehockey_nhl/odds/"
             "?regions=us&markets=h2h,totals&oddsFormat=american")
     url = url_with_surrogate_query_param(
@@ -184,6 +186,50 @@ def fetch_odds() -> list[dict]:
     req = urllib.request.Request(url, headers={"User-Agent": "honest-line/1.0"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         return read_json_response(resp)
+
+
+ODDS_CACHE = DATA / "odds_cache"
+ODDS_CACHE_MAX_AGE = timedelta(hours=3)
+
+
+def _read_odds_cache(path: Path) -> list[dict] | None:
+    try:
+        payload = json.loads(path.read_text())
+        fetched = datetime.fromisoformat(payload["fetched_at_utc"])
+        games = payload["games"]
+    except Exception:
+        return None
+    if datetime.now(timezone.utc) - fetched > ODDS_CACHE_MAX_AGE:
+        return None
+    return games if isinstance(games, list) else None
+
+
+def fetch_odds() -> list[dict]:
+    """NHL odds, fetched ONCE per evening and shared by the shadow freeze
+    and the published board (both reach this via build_picks): the first
+    caller populates a dated cache, the second reads it, so the pair costs
+    2 Odds API credits instead of 4 (quota trim approved by Bryant
+    2026-12-27). A flock serializes the two evening jobs so a cold cache
+    still costs only one fetch. A failed fetch propagates exactly as
+    before — a stale cache is never served."""
+    ODDS_CACHE.mkdir(parents=True, exist_ok=True)
+    path = ODDS_CACHE / f"{datetime.now(PT).date().isoformat()}.json"
+    games = _read_odds_cache(path)
+    if games is not None:
+        return games
+    with open(ODDS_CACHE / ".fetch.lock", "w") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        games = _read_odds_cache(path)
+        if games is not None:
+            return games
+        games = _fetch_odds_live()
+        tmp = path.with_suffix(".tmp")
+        tmp.write_text(json.dumps({
+            "fetched_at_utc": datetime.now(timezone.utc).isoformat(),
+            "games": games,
+        }))
+        os.replace(tmp, path)
+        return games
 
 
 def consensus_lines(game: dict) -> dict:
