@@ -7177,7 +7177,13 @@
           "win_prob": 0.34,
           "ou_prob": 0.532,
           "home_qb": "Anthony Richardson",
-          "away_qb": "Joe Burrow"
+          "away_qb": "Joe Burrow",
+          "result": {
+            "home_score": 23,
+            "away_score": 41,
+            "ats": "loss",
+            "ou": "loss"
+          }
         },
         {
           "away": "Washington Commanders",
@@ -7210,7 +7216,12 @@
           "win_prob": 0.37,
           "ou_prob": null,
           "home_qb": "Kirk Cousins",
-          "away_qb": "Jayden Daniels"
+          "away_qb": "Jayden Daniels",
+          "result": {
+            "home_score": 10,
+            "away_score": 17,
+            "ats": "win"
+          }
         },
         {
           "away": "Tampa Bay Buccaneers",
