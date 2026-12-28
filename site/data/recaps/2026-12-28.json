@@ -1,0 +1,157 @@
+{
+  "id": "2026-12-28",
+  "title": "Weekly recap \u2014 Dec 28, 2026",
+  "period_label": "NFL Week 15 \u00b7 NBA 2026-12-26 \u00b7 NCAAB 2026-12-23",
+  "published": "2026-12-28",
+  "covers": [
+    {
+      "sport": "nfl",
+      "period": "15"
+    },
+    {
+      "sport": "nba",
+      "period": "2026-12-26"
+    },
+    {
+      "sport": "ncaab",
+      "period": "2026-12-23"
+    }
+  ],
+  "overall": {
+    "ats": [
+      17,
+      13,
+      1
+    ],
+    "ou": [
+      7,
+      7,
+      0
+    ]
+  },
+  "sports": [
+    {
+      "sport": "nfl",
+      "label": "NFL",
+      "period": "Week 15",
+      "ats": [
+        9,
+        6,
+        0
+      ],
+      "ou": [
+        6,
+        3,
+        0
+      ],
+      "n_picks": 16
+    },
+    {
+      "sport": "nba",
+      "label": "NBA",
+      "period": "2026-12-26",
+      "ats": [
+        4,
+        3,
+        0
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ],
+      "n_picks": 8
+    },
+    {
+      "sport": "ncaab",
+      "label": "NCAAB",
+      "period": "2026-12-23",
+      "ats": [
+        4,
+        4,
+        1
+      ],
+      "ou": [
+        1,
+        4,
+        0
+      ],
+      "n_picks": 9
+    }
+  ],
+  "best_call": {
+    "label": "Seton Hall +8.5",
+    "kind": "spread",
+    "edge": 12.6,
+    "prob": 0.5,
+    "game": "St. John's at Seton Hall",
+    "score": "75.0\u201368.0",
+    "sport": "NCAAB",
+    "period": "2026-12-23"
+  },
+  "worst_miss": {
+    "label": "Under 45.5",
+    "kind": "total",
+    "edge": -4.5,
+    "prob": 0.529,
+    "game": "DEN at LV",
+    "score": "31\u201330",
+    "sport": "NFL",
+    "period": "Week 15"
+  },
+  "observation": "About what you'd expect from a coin-flip operation: 24-20. Totals detail: NFL totals 6-3; NCAAB totals 1-4.",
+  "season_to_date": {
+    "nfl": {
+      "label": "NFL",
+      "ats": [
+        78,
+        92,
+        7
+      ],
+      "ou": [
+        61,
+        50,
+        1
+      ]
+    },
+    "cfb": {
+      "label": "CFB",
+      "ats": [
+        231,
+        212,
+        26
+      ],
+      "ou": [
+        148,
+        161,
+        15
+      ]
+    },
+    "nba": {
+      "label": "NBA",
+      "ats": [
+        189,
+        182,
+        1
+      ],
+      "ou": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ncaab": {
+      "label": "NCAAB",
+      "ats": [
+        561,
+        569,
+        36
+      ],
+      "ou": [
+        430,
+        419,
+        26
+      ]
+    }
+  }
+}
