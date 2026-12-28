@@ -34,6 +34,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import csv
 import datetime
 import json
 import math
@@ -81,6 +82,14 @@ TOTAL_PICK_MIN = 1.0   # |total edge| needed to publish a total pick
 # Total circuit breaker (mirrors the NBA pipeline): if our total is more
 # than this many points from the market total, publish no total pick.
 TOTAL_CIRCUIT = 8.5
+
+# N3 totals shrinkage, adopted 2026-12-28 (see n3_shrink_total and the
+# application point in main): every published total is the raw model
+# total shrunk toward the expanding league-average actual total with
+# s = 0.75 -- total' = anchor + 0.75 * (total - anchor). The factor is
+# Study #2's walk-forward modal choice, frozen by pre-registration;
+# it is NOT re-fit per season. Spreads are not shrunk.
+TOTAL_SHRINKAGE_S = 0.75
 
 # Regular-season openers by ending-year season. A game tipping before its
 # season's opener is preseason/exhibition: excluded from training, flagged
@@ -250,6 +259,57 @@ def load_training_rows(yesterday: datetime.date) -> pd.DataFrame:
                 })
     df = pd.DataFrame(rows).sort_values("date").reset_index(drop=True)
     return df
+
+
+def compute_lg_total_prior(cutoff: datetime.date) -> tuple[float, int, int, int]:
+    """(anchor, n_hist, n_merged, n_total) -- the N3 shrinkage anchor:
+    the expanding mean of actual totals over the training corpus
+    through the cutoff. Mirrors shadow_n3.compute_lg_total_prior
+    EXACTLY (the corpus the Study #2 pre-registration specifies):
+    games.csv rows with a recorded spread AND total dated on or
+    before the cutoff, plus merged finals dated on or before the
+    cutoff with preseason/exhibition finals excluded. Keep the two
+    implementations in sync -- the Dec 27, 2026 final settle that
+    Bryant adopted N3 on was graded against this definition."""
+    tot_sum, n_hist = 0.0, 0
+    with open(DATA / "games.csv", newline="") as f:
+        for r in csv.DictReader(f):
+            if not r["spread"] or not r["total"]:
+                continue  # the frame's lined-games filter
+            if r["date"] > cutoff.isoformat():
+                continue
+            tot_sum += float(r["home_score"]) + float(r["away_score"])
+            n_hist += 1
+    n_merged = 0
+    merged_dir = DATA / "merged"
+    if merged_dir.is_dir():
+        for p in sorted(merged_dir.glob("*.json")):
+            stem = p.stem
+            if len(stem) != 10 or stem > cutoff.isoformat():
+                continue
+            day = json.loads(p.read_text())
+            for g in day.get("games", []):
+                fin = g.get("final")
+                if not fin:
+                    continue
+                commence = datetime.datetime.fromisoformat(
+                    g["commence_time"]).date()
+                if is_preseason(commence):
+                    continue
+                tot_sum += (float(fin["home_score"])
+                            + float(fin["away_score"]))
+                n_merged += 1
+    n = n_hist + n_merged
+    return (round(tot_sum / n, 4) if n else float("nan"),
+            n_hist, n_merged, n)
+
+
+def n3_shrink_total(our_total: float, lg_prior: float) -> float:
+    """The N3 transform (identical to shadow_n3.n3_arm's total):
+    shrink a total toward the league anchor. The input is the
+    published-basis total -- the raw model total already rounded to
+    0.1, the same basis the shadow arm was defined and graded on."""
+    return round(lg_prior + TOTAL_SHRINKAGE_S * (our_total - lg_prior), 1)
 
 
 def train(df: pd.DataFrame, roll_to_season: int | None = None
@@ -568,6 +628,19 @@ def main() -> None:
 
     canon = canonical_teams(season)
     export_power_rankings(model, season, canon)
+
+    # N3 anchor for this run: the expanding league-average actual
+    # total over the training corpus through yesterday -- the same
+    # "through yesterday" boundary load_training_rows trains on, and
+    # the cutoff the shadow's frozen per-day anchors used.
+    lg_prior, _n_hist, _n_merged, n_anchor = compute_lg_total_prior(
+        yesterday)
+    if not math.isfinite(lg_prior):
+        print("WARNING: N3 anchor unavailable (empty training corpus); "
+              "totals will be published unshrunk")
+    print(f"N3 totals anchor: {lg_prior} (mean actual total over "
+          f"{n_anchor:,} corpus games through {yesterday})")
+
     seen = set()
     picks = []
     ml_prices: dict[str, dict] = {}
@@ -611,7 +684,18 @@ def main() -> None:
                                                 mean_days=REST_MEAN_DAYS)
 
         spread_edge = our_margin - line_margin
-        total_edge = our_total - line_total
+        # N3 totals shrinkage s=0.75, adopted 2026-12-28 on the Dec 27
+        # final settle (RMSE 17.48 vs 17.58; +1.63 O/U winners/week).
+        # The raw model total, rounded to 0.1 (the published basis the
+        # shadow arm was defined on), is shrunk 25% toward the league
+        # anchor, and the pick rules and ou_prob below see the shrunk
+        # total's edge rounded to 0.1 -- exactly as shadow_n3.n3_arm
+        # computed it. Spreads, win_prob and the parlay are untouched.
+        if math.isfinite(lg_prior):
+            our_total = n3_shrink_total(round(our_total, 1), lg_prior)
+            total_edge = round(our_total - line_total, 1)
+        else:
+            total_edge = our_total - line_total
 
         pick_side = ("home" if spread_edge > 0 else "away") \
             if abs(spread_edge) >= SPREAD_PICK_MIN else None

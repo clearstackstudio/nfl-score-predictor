@@ -41,6 +41,19 @@ export default function NcaabMethodology() {
             picks, nothing more selective.
           </p>
           <p>
+            One correction is applied to the total before it is published
+            (adopted December 28, 2026): the raw model total is{" "}
+            <span className="font-semibold text-zinc-100 light:text-zinc-900">shrunk 25% toward the
+            league-average total</span> — the expanding mean of actual totals
+            across every lined game in the training data. A pre-registered
+            study found our totals were systematically over-dispersed (spread
+            too far from the league norm), and a live shadow run graded on
+            identical games through December 27, 2026 confirmed the correction
+            out of sample: totals RMSE 17.48 vs 17.58 unshrunk, and +1.63 more
+            over/under winners per week. Only totals are shrunk; spreads are
+            published exactly as the ratings produce them.
+          </p>
+          <p>
             The betting line is <span className="font-semibold text-zinc-100 light:text-zinc-900">never</span> an
             input to the model. It is only the benchmark we measure against.
           </p>
