@@ -7254,7 +7254,12 @@
           "win_prob": 0.494,
           "ou_prob": null,
           "home_qb": "Daniel Jones",
-          "away_qb": "Baker Mayfield"
+          "away_qb": "Baker Mayfield",
+          "result": {
+            "home_score": 9,
+            "away_score": 26,
+            "ats": "loss"
+          }
         },
         {
           "away": "Cleveland Browns",
@@ -7287,7 +7292,13 @@
           "win_prob": 0.456,
           "ou_prob": 0.517,
           "home_qb": "Jacoby Brissett",
-          "away_qb": "Shedeur Sanders"
+          "away_qb": "Shedeur Sanders",
+          "result": {
+            "home_score": 23,
+            "away_score": 20,
+            "ats": "push",
+            "ou": "loss"
+          }
         },
         {
           "away": "Los Angeles Chargers",
@@ -7320,7 +7331,13 @@
           "win_prob": 0.698,
           "ou_prob": 0.527,
           "home_qb": "Malik Willis",
-          "away_qb": "Justin Herbert"
+          "away_qb": "Justin Herbert",
+          "result": {
+            "home_score": 20,
+            "away_score": 22,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Arizona Cardinals",
@@ -7353,7 +7370,13 @@
           "win_prob": 0.69,
           "ou_prob": 0.51,
           "home_qb": "Spencer Rattler",
-          "away_qb": "Carson Beck"
+          "away_qb": "Carson Beck",
+          "result": {
+            "home_score": 41,
+            "away_score": 16,
+            "ats": "win",
+            "ou": "loss"
+          }
         },
         {
           "away": "New England Patriots",
@@ -7386,7 +7409,12 @@
           "win_prob": 0.671,
           "ou_prob": null,
           "home_qb": "Geno Smith",
-          "away_qb": "Tommy DeVito"
+          "away_qb": "Tommy DeVito",
+          "result": {
+            "home_score": 34,
+            "away_score": 0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Carolina Panthers",
@@ -7419,7 +7447,12 @@
           "win_prob": null,
           "ou_prob": 0.505,
           "home_qb": "Will Howard",
-          "away_qb": "Bryce Young"
+          "away_qb": "Bryce Young",
+          "result": {
+            "home_score": 6,
+            "away_score": 16,
+            "ou": "loss"
+          }
         },
         {
           "away": "Tennessee Titans",
@@ -7452,7 +7485,12 @@
           "win_prob": 0.579,
           "ou_prob": null,
           "home_qb": "Fernando Mendoza",
-          "away_qb": "Cam Ward"
+          "away_qb": "Cam Ward",
+          "result": {
+            "home_score": 16,
+            "away_score": 10,
+            "ats": "loss"
+          }
         },
         {
           "away": "San Francisco 49ers",
@@ -7485,7 +7523,13 @@
           "win_prob": 0.653,
           "ou_prob": 0.51,
           "home_qb": "Patrick Mahomes",
-          "away_qb": "Brock Purdy"
+          "away_qb": "Brock Purdy",
+          "result": {
+            "home_score": 20,
+            "away_score": 9,
+            "ats": "loss",
+            "ou": "win"
+          }
         },
         {
           "away": "Jacksonville Jaguars",
@@ -7518,7 +7562,12 @@
           "win_prob": 0.733,
           "ou_prob": null,
           "home_qb": "Dak Prescott",
-          "away_qb": "Trevor Lawrence"
+          "away_qb": "Trevor Lawrence",
+          "result": {
+            "home_score": 24,
+            "away_score": 30,
+            "ats": "win"
+          }
         },
         {
           "away": "New York Giants",
