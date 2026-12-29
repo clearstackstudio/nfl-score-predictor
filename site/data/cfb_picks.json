@@ -206,7 +206,13 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.752,
-      "ou_prob": 0.527
+      "ou_prob": 0.527,
+      "result": {
+        "home_score": 18,
+        "away_score": 34,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Duke",
@@ -235,7 +241,12 @@
       },
       "cover_prob": 0.506,
       "win_prob": 0.449,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 24,
+        "away_score": 14,
+        "ats": "loss"
+      }
     },
     {
       "away": "East Carolina",
