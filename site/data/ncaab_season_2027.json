@@ -42440,6 +42440,153 @@
       ],
       "parlay": null,
       "graded_at": "2026-12-24 06:40 PST"
+    },
+    "2026-12-29": {
+      "date": "2026-12-29",
+      "generated": "2026-12-28 21:39 PST",
+      "preseason": false,
+      "experimental_note": null,
+      "graded": false,
+      "complete": false,
+      "picks": [
+        {
+          "away": "Virginia",
+          "home": "Clemson",
+          "away_abbr": "Virginia",
+          "home_abbr": "Clemson",
+          "gameday": "2026-12-29",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": -10.5,
+          "line_total": 140.5,
+          "our_spread": -9.4,
+          "our_total": 133.1,
+          "spread_edge": 1.1,
+          "total_edge": -7.4,
+          "pick_spread": "home",
+          "pick_total": "under",
+          "pick_spread_label": "Clemson +10.5",
+          "pick_total_label": "Under 140.5",
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Clemson +10.5",
+            "away": "Virginia -10.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": 0.504,
+          "win_prob": 0.247,
+          "top_confidence": false
+        },
+        {
+          "away": "Syracuse",
+          "home": "Florida State",
+          "away_abbr": "Syracuse",
+          "home_abbr": "Florida State",
+          "gameday": "2026-12-29",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 1.5,
+          "line_total": 160.5,
+          "our_spread": -16.1,
+          "our_total": 151.9,
+          "spread_edge": -17.6,
+          "total_edge": -8.6,
+          "pick_spread": "away",
+          "pick_total": null,
+          "pick_spread_label": "Syracuse +1.5",
+          "pick_total_label": null,
+          "pick_total_note": "No play -- our total is too far from the market to trust.",
+          "spread_labels": {
+            "home": "Florida State -1.5",
+            "away": "Syracuse +1.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null,
+          "win_prob": 0.121,
+          "top_confidence": false
+        },
+        {
+          "away": "NC State",
+          "home": "Miami",
+          "away_abbr": "NC State",
+          "home_abbr": "Miami",
+          "gameday": "2026-12-29",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 10.5,
+          "line_total": 156.5,
+          "our_spread": 19.4,
+          "our_total": 157.2,
+          "spread_edge": 8.9,
+          "total_edge": 0.7,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "Miami -10.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "Miami -10.5",
+            "away": "NC State +10.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null,
+          "win_prob": 0.921,
+          "top_confidence": true
+        },
+        {
+          "away": "San Diego State",
+          "home": "UCLA",
+          "away_abbr": "San Diego State",
+          "home_abbr": "UCLA",
+          "gameday": "2026-12-29",
+          "weekday": "Tuesday",
+          "neutral": false,
+          "preseason": false,
+          "line_spread": 9.5,
+          "line_total": 148.5,
+          "our_spread": 19.6,
+          "our_total": 149.3,
+          "spread_edge": 10.1,
+          "total_edge": 0.8,
+          "pick_spread": "home",
+          "pick_total": null,
+          "pick_spread_label": "UCLA -9.5",
+          "pick_total_label": null,
+          "pick_total_note": null,
+          "spread_labels": {
+            "home": "UCLA -9.5",
+            "away": "San Diego State +9.5"
+          },
+          "cover_prob": 0.5,
+          "ou_prob": null,
+          "win_prob": 0.923,
+          "top_confidence": true
+        }
+      ],
+      "parlay": {
+        "legs": [
+          {
+            "game": "San Diego State @ UCLA",
+            "market": "moneyline",
+            "label": "UCLA ML",
+            "prob": 0.923,
+            "team": "UCLA"
+          },
+          {
+            "game": "NC State @ Miami",
+            "market": "moneyline",
+            "label": "Miami ML",
+            "prob": 0.921,
+            "team": "Miami"
+          }
+        ],
+        "combined_prob": 0.85,
+        "fair_odds": "-567",
+        "book_pays": "-280"
+      }
     }
   }
 }
