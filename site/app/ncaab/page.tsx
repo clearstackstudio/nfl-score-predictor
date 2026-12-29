@@ -9,6 +9,7 @@ import AdSlot from "../lib/ad-slot";
 
 type Pick = {
   away: string; home: string; away_abbr: string; home_abbr: string;
+  away_logo?: string | null; home_logo?: string | null;
   gameday: string; weekday: string; neutral?: boolean;
   line_spread: number; line_total: number;
   our_spread: number; our_total: number;
@@ -177,11 +178,11 @@ function GameCard({ p }: { p: Pick }) {
       <div className="flex flex-wrap items-center justify-between gap-2">
         <h2 className="flex flex-wrap items-center gap-x-2.5 text-[17px] font-bold tracking-tight">
           <span className="inline-flex items-center gap-2">
-            <NcaabTeamLogo abbr={p.away_abbr} name={p.away} size={26} />{p.away}
+            <NcaabTeamLogo abbr={p.away_abbr} name={p.away} logo={p.away_logo} size={26} />{p.away}
           </span>
           <span className="text-sm font-medium text-zinc-600 light:text-zinc-400">{p.neutral ? "vs" : "@"}</span>
           <span className="inline-flex items-center gap-2">
-            <NcaabTeamLogo abbr={p.home_abbr} name={p.home} size={26} />{p.home}
+            <NcaabTeamLogo abbr={p.home_abbr} name={p.home} logo={p.home_logo} size={26} />{p.home}
           </span>
         </h2>
         <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-xs font-medium text-zinc-400 light:border-zinc-200 light:bg-zinc-100 light:text-zinc-600">

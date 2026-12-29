@@ -27,6 +27,7 @@ type Season = {
 
 type GradedPick = {
   away: string; home: string; away_abbr?: string; home_abbr?: string;
+  away_logo?: string | null; home_logo?: string | null;
   line_spread: number; line_total: number;
   our_spread: number; our_total: number;
   pick_spread: "home" | "away" | null;
@@ -402,11 +403,11 @@ function LiveSeason({ log }: { log: SeasonLog }) {
                   <tr key={`${p.away}-${p.home}`} className="border-t border-zinc-800 light:border-zinc-200">
                     <td className="px-4 py-3 font-semibold">
                       <span className="inline-flex items-center gap-1.5">
-                        <NcaabTeamLogo abbr={p.away_abbr ?? p.away} name={p.away} size={20} />{p.away}
+                        <NcaabTeamLogo abbr={p.away_abbr ?? p.away} name={p.away} logo={p.away_logo} size={20} />{p.away}
                       </span>
                       <span className="text-zinc-500"> @ </span>
                       <span className="inline-flex items-center gap-1.5">
-                        <NcaabTeamLogo abbr={p.home_abbr ?? p.home} name={p.home} size={20} />{p.home}
+                        <NcaabTeamLogo abbr={p.home_abbr ?? p.home} name={p.home} logo={p.home_logo} size={20} />{p.home}
                       </span>
                     </td>
                     <td className="px-4 py-3 font-mono">{p.result ? `${p.result.away_score}-${p.result.home_score}` : "—"}</td>

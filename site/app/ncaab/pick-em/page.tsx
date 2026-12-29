@@ -20,6 +20,8 @@ type Game = {
   home: string;
   away_abbr: string;
   home_abbr: string;
+  away_logo?: string | null;
+  home_logo?: string | null;
   gameday: string;
   weekday: string;
   neutral?: boolean;
@@ -360,6 +362,7 @@ export default function NcaabPickEm() {
               const active = selAts === side;
               const name = side === "home" ? g.home : g.away;
               const abbr = side === "home" ? g.home_abbr : g.away_abbr;
+              const logo = side === "home" ? g.home_logo : g.away_logo;
               return (
                 <button
                   key={side}
@@ -371,7 +374,7 @@ export default function NcaabPickEm() {
                   }`}
                 >
                   <div className={`flex items-center gap-2 font-mono text-lg font-bold ${active ? "text-red-300 light:text-red-700" : "text-zinc-100 light:text-zinc-900"}`}>
-                    <NcaabTeamLogo abbr={abbr} name={name} size={28} />
+                    <NcaabTeamLogo abbr={abbr} name={name} logo={logo} size={28} />
                     {spreadLabel(g, side)}
                   </div>
                   <div className="text-xs text-zinc-500">
@@ -407,6 +410,7 @@ export default function NcaabPickEm() {
               const active = selSu === side;
               const name = side === "home" ? g.home : g.away;
               const abbr = side === "home" ? g.home_abbr : g.away_abbr;
+              const logo = side === "home" ? g.home_logo : g.away_logo;
               return (
                 <button
                   key={side}
@@ -418,7 +422,7 @@ export default function NcaabPickEm() {
                   }`}
                 >
                   <div className={`flex items-center gap-2 font-mono text-lg font-bold ${active ? "text-red-300 light:text-red-700" : "text-zinc-100 light:text-zinc-900"}`}>
-                    <NcaabTeamLogo abbr={abbr} name={name} size={28} />
+                    <NcaabTeamLogo abbr={abbr} name={name} logo={logo} size={28} />
                     {name}
                   </div>
                   <div className="text-xs text-zinc-500">
@@ -433,12 +437,12 @@ export default function NcaabPickEm() {
                 <div className="flex items-baseline justify-between">
                   <h3 className="flex flex-wrap items-center gap-x-2 font-bold">
                     <span className="inline-flex items-center gap-1.5">
-                      <NcaabTeamLogo abbr={g.away_abbr} name={g.away} size={22} />
+                      <NcaabTeamLogo abbr={g.away_abbr} name={g.away} logo={g.away_logo} size={22} />
                       {g.away}
                     </span>
                     <span className="font-medium text-zinc-500">{g.neutral ? "vs" : "@"}</span>
                     <span className="inline-flex items-center gap-1.5">
-                      <NcaabTeamLogo abbr={g.home_abbr} name={g.home} size={22} />
+                      <NcaabTeamLogo abbr={g.home_abbr} name={g.home} logo={g.home_logo} size={22} />
                       {g.home}
                     </span>
                     {g.neutral && (

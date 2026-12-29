@@ -51,6 +51,7 @@ sys.path.append(str(Path(__file__).resolve().parent.parent))
 from efficiency import NCAABEfficiency, HOME_EDGE_PTS, sanitize_poss
 from features import apply_rest_adjustment, apply_rest_adjustment_total
 from teams import normalize_team, NON_D1_TEAMS
+from logos import logo_path
 from top_confidence import tier_fields
 from recalibration import recalibrate
 
@@ -718,6 +719,9 @@ def main() -> None:
         picks.append({
             "away": away, "home": home,
             "away_abbr": away, "home_abbr": home,
+            # Presentation only: locally hosted logo path (null when the
+            # team's logo has not been fetched -- see logos.py).
+            "away_logo": logo_path(away), "home_logo": logo_path(home),
             "gameday": ct.strftime("%Y-%m-%d"),
             "weekday": ct.strftime("%A"),
             "neutral": neutral,
