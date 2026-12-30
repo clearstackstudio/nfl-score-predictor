@@ -275,7 +275,13 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.438,
-      "ou_prob": 0.513
+      "ou_prob": 0.513,
+      "result": {
+        "home_score": 35,
+        "away_score": 27,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "Oklahoma State",
@@ -304,7 +310,13 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.745,
-      "ou_prob": 0.506
+      "ou_prob": 0.506,
+      "result": {
+        "home_score": 21,
+        "away_score": 44,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "Houston",
@@ -333,7 +345,11 @@
       },
       "cover_prob": null,
       "win_prob": null,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 38,
+        "away_score": 16
+      }
     },
     {
       "away": "Louisville",
