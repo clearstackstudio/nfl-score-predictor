@@ -378,7 +378,13 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.623,
-      "ou_prob": 0.505
+      "ou_prob": 0.505,
+      "result": {
+        "home_score": 61,
+        "away_score": 17,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Penn State",
@@ -407,7 +413,12 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.591,
-      "ou_prob": null
+      "ou_prob": null,
+      "result": {
+        "home_score": 20,
+        "away_score": 27,
+        "ats": "win"
+      }
     },
     {
       "away": "Miami",
@@ -436,7 +447,13 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.554,
-      "ou_prob": 0.5
+      "ou_prob": 0.5,
+      "result": {
+        "home_score": 35,
+        "away_score": 18,
+        "ats": "loss",
+        "ou": "loss"
+      }
     },
     {
       "away": "Florida",
