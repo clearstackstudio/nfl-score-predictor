@@ -30,6 +30,24 @@ function pct(x: number | null): string {
   return `${Math.round(x * 100)}%`;
 }
 
+/** Per-sport owner token, generated once and kept in this browser. It is
+ *  sent with each submit so the server can bind a display name to the
+ *  browser that first claimed it (the server stores only a hash of it). */
+function ownerTokenFor(sport: Sport): string {
+  const key = `hl_pickem_owner_${sport}`;
+  try {
+    const existing = localStorage.getItem(key);
+    if (existing) return existing;
+    const fresh = crypto.randomUUID();
+    localStorage.setItem(key, fresh);
+    return fresh;
+  } catch {
+    // Storage unavailable — an ephemeral token still lets this submit
+    // through; the card just can't be updated from another session.
+    return crypto.randomUUID();
+  }
+}
+
 export default function PickemLeaderboard({
   sport,
   lsKey,
@@ -99,7 +117,12 @@ export default function PickemLeaderboard({
       const r = await fetch("/api/pickem/submit", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ sport, name: clean, picks: myPicks }),
+        body: JSON.stringify({
+          sport,
+          name: clean,
+          picks: myPicks,
+          ownerToken: ownerTokenFor(sport),
+        }),
       });
       const d = await r.json();
       if (r.ok) {
@@ -129,7 +152,7 @@ export default function PickemLeaderboard({
       <p className="mt-1 max-w-2xl text-sm text-zinc-400 light:text-zinc-600">
         Display names only — no accounts, no emails. One card per name per{" "}
         {sport === "nfl" || sport === "cfb" ? "week" : "day"}; you can update it
-        until games start.
+        from this browser until games start.
       </p>
 
       {loading ? (

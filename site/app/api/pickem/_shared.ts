@@ -2,7 +2,12 @@
  *  Storage: Vercel Blob, one file per entry:
  *    pickem/{sport}/{season}/{period}/{slug}.json
  *  Overwriting a file = updating that name's entry (one entry per name per period).
+ *  Entries are owner-bound: the entry carries the SHA-256 hash of the
+ *  submitting browser's owner token (see owner.ts) so a name can only be
+ *  updated by the browser that first claimed it.
  */
+import { createHash } from "node:crypto";
+
 import { head, list, put } from "@vercel/blob";
 
 import nflPicks from "../../../data/picks.json";
@@ -108,7 +113,16 @@ export type Entry = {
   name: string;
   picks: Record<string, "home" | "away">;
   updatedAt: string;
+  /** SHA-256 hash of the owning browser's owner token. Server-side only —
+   *  API responses must never include it. Absent on pre-binding entries. */
+  ownerHash?: string;
 };
+
+/** Hash a browser owner token for storage/comparison. The raw token is
+ *  never stored. */
+export function hashOwnerToken(token: string): string {
+  return createHash("sha256").update(token, "utf8").digest("hex");
+}
 
 export async function readEntry(
   sport: Sport,

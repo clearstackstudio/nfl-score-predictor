@@ -5,12 +5,15 @@ import {
   clientIp,
   gameKey,
   getSlate,
+  hashOwnerToken,
   isLocked,
   rateLimited,
+  readEntry,
   slugify,
   writeEntry,
   type Sport,
 } from "../_shared";
+import { decideEntryWrite } from "../owner";
 
 export const runtime = "nodejs";
 
@@ -18,6 +21,7 @@ type Body = {
   sport?: string;
   name?: string;
   picks?: Record<string, string>;
+  ownerToken?: string;
 };
 
 export async function POST(req: Request) {
@@ -92,11 +96,31 @@ export async function POST(req: Request) {
     }
   }
 
+  // Owner binding: a name already on the board can only be updated by the
+  // browser that claimed it. The client sends a per-sport random token;
+  // only its SHA-256 hash is compared and stored — never the raw token.
+  const rawToken = body.ownerToken;
+  const presentedHash =
+    typeof rawToken === "string" && rawToken.length >= 8 && rawToken.length <= 200
+      ? hashOwnerToken(rawToken)
+      : null;
+  const existing = await readEntry(slate.sport, slate.season, slate.period, slug);
+  const decision = decideEntryWrite(existing, presentedHash);
+  if (!decision.allow) {
+    return NextResponse.json(
+      {
+        error: `That name is already in use for ${slate.periodLabel} — pick a different name, or submit from the browser you first used.`,
+      },
+      { status: 409 }
+    );
+  }
+
   const now = new Date().toISOString();
   await writeEntry(slate.sport, slate.season, slate.period, slug, {
     name,
     picks: clean,
     updatedAt: now,
+    ...(decision.ownerHash ? { ownerHash: decision.ownerHash } : {}),
   });
 
   return NextResponse.json({ ok: true, name, period: slate.periodLabel });
