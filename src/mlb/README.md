@@ -8,12 +8,12 @@ are the real numbers -- including the verdict.
 
 ## Headline backtest results (2012-2021, 22,765 games)
 
-- Straight-up: **55.3%** (home teams won 53.5%; model picks home 55.8% of the time)
-- Brier: model **0.2456** vs closing line **0.2402** -- the line is sharper
+- Straight-up: **55.6%**
+- Brier: model **0.2444** vs closing line **0.2402** -- the line is sharper
 - Flat $100 moneyline, bet only when |model_prob - implied_prob| >= 0.05:
-  **5061-6308 (44.5%), -$24,959, -2.2% ROI** over 11,369 bets
+  **4201-5880 (41.7%), -$24,887, -2.5% ROI** over 10,081 bets
 - Totals: model RMSE 4.42 vs line 4.37; O/U at a 0.5-run threshold:
-  6582-6472 (50.4%), -$47,939, -3.7% ROI
+  6226-5967 (51.1%), -$32,380, -2.7% ROI
 - **Verdict: competent forecaster, no betting edge.** Team strength alone does
   not beat the closing MLB line. (Full numbers: `backtest_results.json`.)
 

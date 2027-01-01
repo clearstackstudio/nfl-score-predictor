@@ -23,9 +23,13 @@ export default function MlbMethodology() {
           <p>
             From the predicted run differential the model converts to a win probability
             with a <span className="font-semibold text-zinc-100 light:text-zinc-900">Normal CDF, sigma 4.135</span> fitted
-            on tuning residuals. Calibration is honest: predicted 0.40 → actual 0.465,
-            0.50 → 0.53, 0.60 → 0.60, 0.73 → 0.70 — slightly under-confident on
-            underdogs, otherwise well-calibrated.
+            on tuning residuals. The raw probabilities were already close to honest:
+            in the walk-forward, predicted 0.40 → actual 0.465, 0.50 → 0.53,
+            0.60 → 0.60, 0.73 → 0.70 — slightly under-confident on underdogs,
+            otherwise well-calibrated. Those bins describe the raw model; since
+            October 10, 2026 the published probabilities also pass through a Platt
+            recalibration (see §05) fitted against the tail overconfidence the raw
+            values still showed.
           </p>
           <p>
             Thirty <span className="font-semibold text-zinc-100 light:text-zinc-900">neutral-site games</span> get
@@ -45,7 +49,7 @@ export default function MlbMethodology() {
       title: "What’s different from the other models",
       list: [
         [<span key="k" className="font-semibold text-zinc-100 light:text-zinc-900">Moneyline, not spread:</span>, " baseball doesn’t have a meaningful point spread, so picks and the moneyline evaluation are purely on win probability — we bet only where |model probability − implied probability| ≥ 0.05."],
-        [<span key="k" className="font-semibold text-zinc-100 light:text-zinc-900">No ties:</span>, " every game ends with a winner, so there are no pushes on the moneyline — only on totals (680 over/under pushes in the backtest)."],
+        [<span key="k" className="font-semibold text-zinc-100 light:text-zinc-900">No ties:</span>, " every game ends with a winner, so there are no pushes on the moneyline — only on totals (618 over/under pushes in the backtest)."],
         [<span key="k" className="font-semibold text-zinc-100 light:text-zinc-900">Park-adjusted, not pace-adjusted:</span>, " where the NBA model adjusts for pace, the MLB model adjusts for park — the same kind of context normalization, fit for baseball."],
         [<span key="k" className="font-semibold text-zinc-100 light:text-zinc-900">Pitcher adjustment is designed, not tested:</span>, " the historical data has no pitcher column, so the backtest is team-level only. A design exists (see pitcher.py) for live picks to adjust for probable pitchers from the free MLB Stats API with a league-average fallback — it was never called by the backtest and claims nothing until it’s measured."],
       ],
@@ -69,20 +73,20 @@ export default function MlbMethodology() {
           <p>
             The verdict is plain: <span className="font-semibold text-zinc-100 light:text-zinc-900">competent forecaster, no betting edge</span>.
             Walk-forward over 2012–2021 (22,765 games), the model picks the winner{" "}
-            <span className="font-semibold text-zinc-100 light:text-zinc-900">55.3%</span> straight up —
-            barely above the 53.5% the home team won on its own. The Brier score is{" "}
-            <span className="font-semibold text-zinc-100 light:text-zinc-900">0.2456 vs the closing line&rsquo;s 0.2402</span> —
+            <span className="font-semibold text-zinc-100 light:text-zinc-900">55.6%</span> straight up.
+            The Brier score is{" "}
+            <span className="font-semibold text-zinc-100 light:text-zinc-900">0.2444 vs the closing line&rsquo;s 0.2402</span> —
             the line remains the sharper probability.
           </p>
           <p>
             Flat $100 moneyline bets at the 0.05 edge threshold went{" "}
-            <span className="font-semibold text-zinc-100 light:text-zinc-900">5,061-6,308 (44.5%)</span> for{" "}
-            <span className="font-semibold text-zinc-100 light:text-zinc-900">−$24,959 (−2.2% ROI)</span> over
-            11,369 bets; on the post-tuning 2016–2021 slice it was{" "}
-            <span className="font-semibold text-zinc-100 light:text-zinc-900">3,018-3,713 (−1.0% ROI)</span>.
+            <span className="font-semibold text-zinc-100 light:text-zinc-900">4,201-5,880 (41.7%)</span> for{" "}
+            <span className="font-semibold text-zinc-100 light:text-zinc-900">−$24,887 (−2.5% ROI)</span> over
+            10,081 bets; on the post-tuning 2016–2021 slice it was{" "}
+            <span className="font-semibold text-zinc-100 light:text-zinc-900">2,512-3,557 (−$8,227, −1.4% ROI)</span>.
             Totals: model RMSE 4.42 vs the line&rsquo;s 4.37, and over/under bets at
             a 0.5-run threshold went{" "}
-            <span className="font-semibold text-zinc-100 light:text-zinc-900">6,582-6,472 (50.4%, −$47,939, −3.7% ROI)</span>.
+            <span className="font-semibold text-zinc-100 light:text-zinc-900">6,226-5,967 (51.1%, −$32,380, −2.7% ROI)</span>.
           </p>
           <p>
             This model is a decent forecaster — well-calibrated probabilities that
@@ -95,8 +99,10 @@ export default function MlbMethodology() {
             anything.
           </p>
           <p>
-            And it never needed recalibration to earn that sentence: a published 57% won 57% —
-            see the bins on the <a href="/calibration" className="font-semibold text-emerald-400 underline decoration-emerald-400/40 underline-offset-4 hover:decoration-emerald-400 light:text-emerald-700">calibration page</a>.
+            The one recalibration it does carry is deliberately small: the Platt
+            scaling added on October 10, 2026 (see §05) improved the Brier score
+            by 0.00128 on untouched 2022–2026 data — and the raw model&rsquo;s
+            behavior, bin by bin, is on the <a href="/calibration" className="font-semibold text-emerald-400 underline decoration-emerald-400/40 underline-offset-4 hover:decoration-emerald-400 light:text-emerald-700">calibration page</a>.
           </p>
         </>
       ),
@@ -118,9 +124,12 @@ export default function MlbMethodology() {
             The σ is fitted, not assumed: it is the standard deviation of the
             model&rsquo;s own prediction errors on the tuning split. Worked:{" "}
             <span className="font-semibold text-zinc-100 light:text-zinc-900">Φ(1.5 ÷ 4.135) = Φ(0.36) ≈ 64%</span>.
-            Unlike the other models, this number is published exactly as the
-            formula gives it — the raw probabilities tested honest (a published
-            57% won 57%), so no calibration map sits on top.
+            One step does sit on top of the formula: since October 10, 2026, the
+            raw probability passes through a Platt recalibration (intercept
+            +0.110, slope 0.711, fitted on the 2012–2021 walk-forward) that
+            corrects the raw values&rsquo; tail overconfidence — a small,
+            deliberate correction, validated at +0.00128 Brier on untouched
+            2022–2026 data.
           </p>
         </>
       ),

@@ -10,6 +10,7 @@ const routes = [
   "/disclaimer",
   "/how-it-works",
   "/live",
+  "/methodology-overview",
   "/pick-em",
   "/privacy",
   "/rankings",

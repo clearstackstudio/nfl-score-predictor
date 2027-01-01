@@ -130,6 +130,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
                   ["College track record", "/cfb/track-record"],
                   ["Weekly recaps", "/recaps"],
                   ["How it works", "/how-it-works"],
+                  ["How the models work", "/methodology-overview"],
                   ["About", "/about"],
                 ].map(([label, href]) => (
                   <li key={href}>

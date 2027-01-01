@@ -26,11 +26,16 @@ export default function CfbMethodology() {
             One correction we apply on purpose: our raw totals run hot. When we tested
             the model across twelve backtest seasons (October 2026), the further our
             total sat from the sport&rsquo;s scoring average, the more likely we — not
-            the market — were the wrong ones. So every predicted total is pulled 30% of
-            the way back toward that average before we compare it to the line. In
-            walk-forward testing that single change improved total accuracy in 11 of 11
-            seasons. It does not manufacture an edge — our totals picks still grade
-            about 50% — it just makes the number we publish closer to the truth.
+            the market — were the wrong ones. So every predicted total is pulled back
+            toward that average before we compare it to the line. The original version
+            pulled it 30% of the way back, and in walk-forward testing that single
+            change improved total accuracy in 11 of 11 seasons. Since December 11,
+            2026 the pull is stronger — change C1, adopted after a pre-registered
+            live shadow run over Weeks 10–14: a predicted total now keeps only 40%
+            of its deviation from the scoring average (a 60% pull toward it), which
+            in the shadow cut totals RMSE from 16.17 to 15.93. It does not
+            manufacture an edge — our totals picks still grade about 50% — it just
+            makes the number we publish closer to the truth.
           </p>
           <p>
             From those ratings the model generates its own spread and total for each

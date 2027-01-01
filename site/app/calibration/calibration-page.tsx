@@ -429,14 +429,15 @@ function SportSection({ sport }: { sport: CalSport }) {
       {sport.id === "mlb" && (
         <div className="mt-5 max-w-3xl rounded-2xl border border-emerald-400/25 bg-emerald-400/[0.06] p-6 light:bg-emerald-50">
           <div className="font-display text-xl font-semibold uppercase tracking-wide text-emerald-300 light:text-emerald-700">
-            The contrast: already honest
+            The contrast: nearly honest
           </div>
           <p className="mt-2 text-[15px] leading-relaxed text-zinc-300 light:text-zinc-700">
-            Baseball is the one sport where the textbook formula survived contact with reality.
-            A published 57% won 57%; the bins sit on the diagonal with no fitted curve needed.
-            Its Brier score (0.2456 vs the closing line&rsquo;s 0.2402) still says the line is
-            sharper — but at least the probabilities mean what they claim. Every other sport
-            on this site needed recalibration to earn that sentence.
+            Baseball is the one sport where the textbook formula nearly survived contact with
+            reality: the raw model&rsquo;s bins sit close to the diagonal — in the original
+            walk-forward, a published 57% won 57%. Its Brier score (0.2444 vs the closing
+            line&rsquo;s 0.2402) still says the line is sharper. Since October 2026 the
+            published probabilities also carry a light Platt recalibration for the tails —
+            the smallest correction on this site; every other sport needed a heavier one.
           </p>
         </div>
       )}

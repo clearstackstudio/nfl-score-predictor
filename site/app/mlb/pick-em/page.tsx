@@ -52,11 +52,10 @@ export default function MlbPickEm() {
             honest question in a baseball game is simply who wins. Pick&rsquo;em asks
             exactly that: every game on the card, one winner, locked before first
             pitch, graded against the finals. And it is a harder question than it
-            looks. In the model&rsquo;s own 2012–2021 walk-forward backtest, the home
-            team won just 53.5% of games, and a full park-adjusted ratings model —
-            ten seasons, 22,765 games of evidence — managed 55.6%. The gap between
-            &ldquo;pick the home team&rdquo; and a real forecaster is about two games
-            in a hundred. A season of pick&rsquo;em is a genuine test of whether your
+            looks. In the model&rsquo;s own 2012–2021 walk-forward backtest — ten
+            seasons, 22,765 games of evidence — a full park-adjusted ratings model
+            managed 55.6% of winners straight up. A season of pick&rsquo;em is a
+            genuine test of whether your
             reads clear that bar, and the model itself is the standing opponent: it
             publishes its own pick for every game on the picks page, so your card can
             always be compared against it.
