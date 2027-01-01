@@ -482,7 +482,13 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.587,
-      "ou_prob": 0.515
+      "ou_prob": 0.515,
+      "result": {
+        "home_score": 22,
+        "away_score": 18,
+        "ats": "win",
+        "ou": "loss"
+      }
     },
     {
       "away": "SMU",
@@ -511,7 +517,13 @@
       },
       "cover_prob": 0.511,
       "win_prob": 0.701,
-      "ou_prob": 0.5
+      "ou_prob": 0.5,
+      "result": {
+        "home_score": 30,
+        "away_score": 0,
+        "ats": "win",
+        "ou": "win"
+      }
     },
     {
       "away": "USC",
@@ -540,7 +552,13 @@
       },
       "cover_prob": 0.5,
       "win_prob": 0.671,
-      "ou_prob": 0.5
+      "ou_prob": 0.5,
+      "result": {
+        "home_score": 35,
+        "away_score": 24,
+        "ats": "loss",
+        "ou": "win"
+      }
     },
     {
       "away": "Baylor",
@@ -569,7 +587,13 @@
       },
       "cover_prob": 0.512,
       "win_prob": 0.56,
-      "ou_prob": 0.527
+      "ou_prob": 0.527,
+      "result": {
+        "home_score": 31,
+        "away_score": 28,
+        "ats": "push",
+        "ou": "win"
+      }
     },
     {
       "away": "Iowa",
