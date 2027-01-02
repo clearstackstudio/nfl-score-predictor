@@ -15286,8 +15286,8 @@
       "preseason": false,
       "warming_up": false,
       "experimental_note": null,
-      "graded": false,
-      "complete": false,
+      "graded": true,
+      "complete": true,
       "picks": [
         {
           "away": "San Antonio Spurs",
@@ -15314,7 +15314,12 @@
             "away": "San Antonio Spurs -12.5"
           },
           "cover_prob": 0.502,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 101.0,
+            "away_score": 120.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Orlando Magic",
@@ -15341,7 +15346,12 @@
             "away": "Orlando Magic +7.5"
           },
           "cover_prob": 0.521,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 119.0,
+            "away_score": 104.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Los Angeles Clippers",
@@ -15368,7 +15378,12 @@
             "away": "Los Angeles Clippers +8.5"
           },
           "cover_prob": 0.522,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 130.0,
+            "away_score": 95.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Philadelphia 76ers",
@@ -15395,7 +15410,12 @@
             "away": "Philadelphia 76ers -11.5"
           },
           "cover_prob": 0.506,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 101.0,
+            "away_score": 113.0,
+            "ats": "loss"
+          }
         },
         {
           "away": "Dallas Mavericks",
@@ -15422,7 +15442,12 @@
             "away": "Dallas Mavericks +15"
           },
           "cover_prob": 0.513,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 104.0,
+            "away_score": 114.0,
+            "ats": "win"
+          }
         },
         {
           "away": "Boston Celtics",
@@ -15449,10 +15474,16 @@
             "away": "Boston Celtics -7.5"
           },
           "cover_prob": 0.504,
-          "ou_prob": null
+          "ou_prob": null,
+          "result": {
+            "home_score": 107.0,
+            "away_score": 121.0,
+            "ats": "win"
+          }
         }
       ],
-      "parlay": null
+      "parlay": null,
+      "graded_at": "2027-01-01 23:40 PST"
     },
     "2027-01-02": {
       "date": "2027-01-02",
