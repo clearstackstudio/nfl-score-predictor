@@ -52,7 +52,7 @@ from efficiency import NCAABEfficiency, HOME_EDGE_PTS, sanitize_poss
 from features import apply_rest_adjustment, apply_rest_adjustment_total
 from teams import normalize_team, NON_D1_TEAMS
 from logos import logo_path
-from top_confidence import tier_fields
+from top_confidence import su_fields, tier_fields
 from recalibration import recalibrate
 
 REPO = Path(__file__).resolve().parent.parent.parent
@@ -520,6 +520,11 @@ def validate_picks(picks: list[dict]) -> None:
                 assert fav >= 0.895, p
             else:
                 assert fav <= 0.905, p
+        # Straight-up pick (2027-01-01): checked only when present --
+        # boards published before the fields existed must still validate.
+        if p.get("su_pick") is not None:
+            assert p["su_pick"] == ("home" if p["our_spread"] >= 0 else "away"), p
+            assert abs(p["su_prob"] - max(p["win_prob"], 1.0 - p["win_prob"])) < 0.0011, p
 
 
 def main() -> None:
@@ -745,6 +750,9 @@ def main() -> None:
             "ou_prob": round(ou_prob, 3) if pick_total else None,
             "win_prob": tc["win_prob"],
             "top_confidence": tc["top_confidence"],
+            # Straight-up pick for every game (2027-01-01): the model
+            # favorite + its win probability, from the same win_prob.
+            **su_fields(round(our_margin, 1)),
         })
         # Market moneyline prices for the parlay's book_pays, keyed by
         # canonical team name; empty when no book lists an h2h market.

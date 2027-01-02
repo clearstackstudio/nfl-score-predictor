@@ -187,6 +187,17 @@ def main() -> None:
                                  "cfb", "ats")
         ou_prob = recalibrate(normal_cdf(abs(total_edge) / total_sd),
                               "cfb", "totals")
+        # Mirror the primary generator's fields exactly (schema parity,
+        # 2027-01-01): win_prob is the ATS-picked team's straight-up win
+        # probability (null on no-play games); su_pick/su_prob are the
+        # model favorite in every game with its win probability.
+        win_prob = None
+        if pick_side:
+            picked_margin = (1 if pick_side == "home" else -1) \
+                * round(our_margin, 1)
+            win_prob = normal_cdf(picked_margin / margin_sd)
+        su_pick = "home" if our_margin >= 0 else "away"
+        su_prob = normal_cdf(abs(round(our_margin, 1)) / margin_sd)
         total_note = None
         if pick_total and abs(total_edge) > TOTAL_CIRCUIT:
             pick_total = None
@@ -216,6 +227,9 @@ def main() -> None:
                 "away": pick_spread_label("away", line_margin, home, away),
             },
             "cover_prob": round(cover_prob, 3) if pick_side else None,
+            "win_prob": round(win_prob, 3) if pick_side else None,
+            "su_pick": su_pick,
+            "su_prob": round(su_prob, 3),
             "ou_prob": round(ou_prob, 3) if pick_total else None,
             "_kickoff_utc": e.get("date", ""),
         })

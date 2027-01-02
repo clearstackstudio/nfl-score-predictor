@@ -50,6 +50,12 @@ def grade_pick(p: dict, home_score: float, away_score: float) -> dict:
         r["ou"] = ("push" if abs(diff) < 0.01
                    else ("win" if (diff > 0) == (p["pick_total"] == "over")
                          else "loss"))
+    # Straight-up result (2027-01-01): recorded only for picks published
+    # with an su_pick (boards from the SU go-live forward). Older picks
+    # keep their exact published shape -- no retroactive SU record.
+    if p.get("su_pick"):
+        r["su"] = ("win" if (actual_margin > 0) == (p["su_pick"] == "home")
+                   else "loss")
     return r
 
 
@@ -85,6 +91,7 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
     our_se = line_se = 0.0
     ats_w = ats_l = ats_p = 0
     ou_w = ou_l = ou_p = 0
+    su_pick_w = su_pick_l = 0
     graded_days = []
     for day_key in sorted(days):
         day = days[day_key]
@@ -98,6 +105,13 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
             games += 1
             actual_margin = r["home_score"] - r["away_score"]
             su += (p["our_spread"] > 0) == (actual_margin > 0)
+            # Published straight-up pick record: only picks graded with
+            # an su result (boards published with su_pick, from the
+            # 2027-01-01 go-live forward) count -- never backfilled.
+            if r.get("su") == "win":
+                su_pick_w += 1
+            elif r.get("su") == "loss":
+                su_pick_l += 1
             our_se += (p["our_spread"] - actual_margin) ** 2
             line_se += (p["line_spread"] - actual_margin) ** 2
             if p["pick_spread"]:
@@ -116,11 +130,17 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
                     ou_p += 1
     ats_dec = ats_w + ats_l
     ou_dec = ou_w + ou_l
+    su_pick_dec = su_pick_w + su_pick_l
     return {
         "season": season,
         "days": graded_days,
         "games": games,
+        # All-games diagnostic: how often the model's favorite won,
+        # counted over every graded game. NOT a published-pick record --
+        # that is su_pick_* below, which starts at the SU go-live.
         "straight_up_pct": round(su / games, 4) if games else None,
+        "su_pick_w": su_pick_w, "su_pick_l": su_pick_l,
+        "su_pick_pct": round(su_pick_w / su_pick_dec, 4) if su_pick_dec else None,
         "our_rmse": round(math.sqrt(our_se / games), 2) if games else None,
         "line_rmse": round(math.sqrt(line_se / games), 2) if games else None,
         "ats_w": ats_w, "ats_l": ats_l, "ats_p": ats_p,

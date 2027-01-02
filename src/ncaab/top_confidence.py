@@ -56,6 +56,18 @@ def tier_fields(our_spread: float) -> dict:
     }
 
 
+def su_fields(our_spread: float) -> dict:
+    """Straight-up pick fields (added 2027-01-01, Bryant-requested): the
+    model favorite in every game, surfaced from the same win_prob the
+    tier is built on -- su_pick is the favored side and su_prob its win
+    probability (always >= 0.5). Frozen at generation like the tier
+    fields; grading records the result under "su" for every game."""
+    return {
+        "su_pick": "home" if our_spread >= 0 else "away",
+        "su_prob": round(fav_win_prob(our_spread), 3),
+    }
+
+
 def tier_result(pick: dict, home_score: float, away_score: float) -> str:
     """Grade a frozen tier pick: did the model's favorite win SU?"""
     actual_margin = home_score - away_score

@@ -20,7 +20,8 @@ type Pick = {
   pick_total_note?: string | null;
   spread_labels?: { home: string; away: string };
   cover_prob: number | null; ou_prob: number | null;
-  result?: { home_score: number; away_score: number; ats?: string; ou?: string } | null;
+  su_pick?: "home" | "away" | null; su_prob?: number | null;
+  result?: { home_score: number; away_score: number; ats?: string; ou?: string; su?: string } | null;
 };
 
 type PicksFile = {
@@ -164,6 +165,31 @@ function PickStrip({ active, note, children }: { active: boolean; note?: string 
   return <div className="px-4 py-2.5 text-[13px] text-zinc-600 light:text-zinc-500">No play — we agree with Vegas here.</div>;
 }
 
+function SuStrip({ p }: { p: Pick }) {
+  // Straight-up pick (2027-01-01): published for every game on boards
+  // generated with su_pick; older boards simply don't render the strip.
+  if (!p.su_pick || p.su_prob == null) return null;
+  const team = p.su_pick === "home" ? p.home : p.away;
+  const r = p.result?.su;
+  return (
+    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/5 bg-zinc-950/70 px-4 py-2.5 light:border-zinc-200 light:bg-zinc-50">
+      <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Straight-up pick</span>
+      <span className="flex items-center gap-2 text-sm font-semibold text-zinc-200 light:text-zinc-800">
+        {team} · {fmtPct(p.su_prob)} to win outright
+        {r && (
+          <span className={`rounded-full px-2 py-0.5 text-xs font-semibold ${
+            r === "win"
+              ? "bg-emerald-400/15 text-emerald-300 light:bg-emerald-600/10 light:text-emerald-700"
+              : "bg-rose-400/15 text-rose-300 light:bg-rose-600/10 light:text-rose-700"
+          }`}>
+            {r === "win" ? "✓ Won" : "✗ Lost"}
+          </span>
+        )}
+      </span>
+    </div>
+  );
+}
+
 function GameCard({ p }: { p: Pick }) {
   return (
     <article className="rounded-2xl border border-white/10 bg-gradient-to-b from-zinc-900/70 to-zinc-900/30 p-5 transition-colors hover:border-white/20 light:border-zinc-200 light:from-white light:to-zinc-50 light:hover:border-zinc-300">
@@ -192,6 +218,7 @@ function GameCard({ p }: { p: Pick }) {
         edgeCaption="pts of disagreement"
         pick={<PickStrip active={!!p.pick_spread}>{p.pick_spread ? spreadPickText(p) : null}</PickStrip>}
       />
+      <SuStrip p={p} />
       <div className="border-t border-white/5 px-4 py-3 light:border-zinc-200">
         <div className="text-[10px] font-bold uppercase tracking-[0.16em] text-zinc-500 light:text-zinc-500">Total — not published</div>
         <p className="mt-1 text-[13px] leading-relaxed text-zinc-500 light:text-zinc-500">
@@ -265,15 +292,21 @@ function winPct(w: number, l: number): number | null {
 
 function SeasonRecord({ days, href }: { days: DayView[]; href: string }) {
   let aw = 0, al = 0, ap = 0;
+  let sw = 0, sl = 0;
   for (const d of days)
     for (const p of d.picks) {
       const r = p.result;
       if (r?.ats === "win") aw++; else if (r?.ats === "loss") al++; else if (r?.ats === "push") ap++;
+      if (r?.su === "win") sw++; else if (r?.su === "loss") sl++;
     }
   if (aw + al === 0) return null;
+  // Published straight-up record: only games graded with an su result
+  // (boards published with SU picks, from Jan 2027 forward) count. The
+  // card appears once the first SU result grades -- never backfilled.
+  const hasSu = sw + sl > 0;
   const card = "rounded-xl border border-white/10 bg-zinc-900/50 p-4 transition-colors hover:border-red-500/40 light:border-zinc-200 light:bg-white";
   return (
-    <a href={href} className="mb-8 grid max-w-2xl grid-cols-1 gap-3 sm:grid-cols-2" aria-label="Season record — full track record">
+    <a href={href} className={`mb-8 grid max-w-2xl grid-cols-1 gap-3 ${hasSu ? "sm:grid-cols-3" : "sm:grid-cols-2"}`} aria-label="Season record — full track record">
       <div className={card}>
         <div className="tnum text-xl font-extrabold">
           {aw}-{al}-{ap}
@@ -281,6 +314,15 @@ function SeasonRecord({ days, href }: { days: DayView[]; href: string }) {
         </div>
         <div className="mt-1 text-xs text-zinc-500">ATS this season →</div>
       </div>
+      {hasSu && (
+        <div className={card}>
+          <div className="tnum text-xl font-extrabold">
+            {sw}-{sl}
+            <span className="ml-2 text-sm font-semibold text-zinc-400 light:text-zinc-600">{fmtPct(winPct(sw, sl))}</span>
+          </div>
+          <div className="mt-1 text-xs text-zinc-500">Straight-up picks · since Jan 2027 →</div>
+        </div>
+      )}
       <div className="rounded-xl border border-white/10 bg-zinc-900/50 p-4 light:border-zinc-200 light:bg-white">
         <div className="text-xl font-extrabold text-zinc-400 light:text-zinc-600">No totals</div>
         <div className="mt-1 text-xs leading-relaxed text-zinc-500">

@@ -425,6 +425,14 @@ def main() -> None:
                 * round(our_margin, 1)
             win_prob = normal_cdf(picked_margin / margin_sd)
 
+        # Straight-up pick (added 2027-01-01, Bryant-requested; mirrors
+        # the NFL fields): the model favorite in EVERY game, spread pick
+        # or not, with Phi(|our_spread| / margin_sd) as its win
+        # probability. Distinct from win_prob, which is the ATS-picked
+        # team's win probability and stays null on no-play games.
+        su_pick = "home" if our_margin >= 0 else "away"
+        su_prob = normal_cdf(abs(round(our_margin, 1)) / margin_sd)
+
         # Total circuit breaker: extreme disagreement with the market is a
         # model-error signal, not an edge. Suppress the pick but still show
         # both numbers so the disagreement is visible.
@@ -460,6 +468,8 @@ def main() -> None:
             },
             "cover_prob": round(cover_prob, 3) if pick_side else None,
             "win_prob": round(win_prob, 3) if pick_side else None,
+            "su_pick": su_pick,
+            "su_prob": round(su_prob, 3),
             "ou_prob": round(ou_prob, 3) if pick_total else None,
         })
 

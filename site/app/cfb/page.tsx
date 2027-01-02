@@ -19,7 +19,8 @@ type Pick = {
   pick_total_label: string | null;
   pick_total_note?: string | null;
   cover_prob: number | null; ou_prob: number | null; win_prob?: number | null;
-  result?: { home_score: number; away_score: number; ats?: string; ou?: string } | null;
+  su_pick?: "home" | "away" | null; su_prob?: number | null;
+  result?: { home_score: number; away_score: number; ats?: string; ou?: string; su?: string } | null;
 };
 
 type PicksFile = {
@@ -171,6 +172,22 @@ function PickStrip({ active, note, result, children }: { active: boolean; note?:
   return <div className="px-4 py-2.5 text-[13px] text-zinc-600 light:text-zinc-500">No play — we agree with Vegas here.</div>;
 }
 
+function SuStrip({ p }: { p: Pick }) {
+  // Straight-up pick (2027-01-01): published for every game on boards
+  // generated with su_pick; older boards simply don't render the strip.
+  if (!p.su_pick || p.su_prob == null) return null;
+  const team = p.su_pick === "home" ? p.home : p.away;
+  return (
+    <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/5 bg-zinc-950/70 px-4 py-2.5 light:border-zinc-200 light:bg-zinc-50">
+      <span className="text-[11px] font-semibold uppercase tracking-wider text-zinc-500">Straight-up pick</span>
+      <span className="flex items-center gap-2 text-sm font-semibold text-zinc-200 light:text-zinc-800">
+        {team} · {fmtPct(p.su_prob)} to win outright
+        {p.result?.su && <ResultBadge r={p.result.su as "win" | "loss" | "push"} />}
+      </span>
+    </div>
+  );
+}
+
 function GameCard({ p }: { p: Pick }) {
   return (
     <article className="rounded-2xl border border-white/10 bg-gradient-to-b from-zinc-900/70 to-zinc-900/30 p-5 transition-colors hover:border-white/20 light:border-zinc-200 light:from-white light:to-zinc-50 light:hover:border-zinc-300">
@@ -199,6 +216,7 @@ function GameCard({ p }: { p: Pick }) {
         edgeCaption="pts of disagreement"
         pick={<PickStrip active={!!p.pick_spread} result={(p.result?.ats as "win" | "loss" | "push") ?? null}>{p.pick_spread ? spreadPickText(p) : null}</PickStrip>}
       />
+      <SuStrip p={p} />
       <MarketPanel
         name="Total"
         ourLabel={trim(p.our_total)}
@@ -282,16 +300,22 @@ function winPct(w: number, l: number): number | null {
 
 function SeasonRecord({ weeks, href }: { weeks: WeekView[]; href: string }) {
   let aw = 0, al = 0, ap = 0, ow = 0, ol = 0, op = 0;
+  let sw = 0, sl = 0, sp = 0;
   for (const w of weeks)
     for (const p of w.picks) {
       const r = p.result;
       if (r?.ats === "win") aw++; else if (r?.ats === "loss") al++; else if (r?.ats === "push") ap++;
       if (r?.ou === "win") ow++; else if (r?.ou === "loss") ol++; else if (r?.ou === "push") op++;
+      if (r?.su === "win") sw++; else if (r?.su === "loss") sl++; else if (r?.su === "push") sp++;
     }
   if (aw + al + ow + ol === 0) return null;
+  // Published straight-up record: only games graded with an su result
+  // (boards published with SU picks, from Jan 2027 forward) count. The
+  // card appears once the first SU result grades -- never backfilled.
+  const hasSu = sw + sl + sp > 0;
   const card = "rounded-xl border border-white/10 bg-zinc-900/50 p-4 transition-colors hover:border-red-500/40 light:border-zinc-200 light:bg-white";
   return (
-    <a href={href} className="mb-8 grid max-w-2xl grid-cols-2 gap-3" aria-label="Season record — full track record">
+    <a href={href} className={`mb-8 grid max-w-2xl gap-3 ${hasSu ? "grid-cols-3" : "grid-cols-2"}`} aria-label="Season record — full track record">
       <div className={card}>
         <div className="tnum text-xl font-extrabold">
           {aw}-{al}-{ap}
@@ -306,6 +330,15 @@ function SeasonRecord({ weeks, href }: { weeks: WeekView[]; href: string }) {
         </div>
         <div className="mt-1 text-xs text-zinc-500">O/U this season →</div>
       </div>
+      {hasSu && (
+        <div className={card}>
+          <div className="tnum text-xl font-extrabold">
+            {sw}-{sl}-{sp}
+            <span className="ml-2 text-sm font-semibold text-zinc-400 light:text-zinc-600">{fmtPct(winPct(sw, sl))}</span>
+          </div>
+          <div className="mt-1 text-xs text-zinc-500">Straight-up picks · since Jan 2027 →</div>
+        </div>
+      )}
     </a>
   );
 }

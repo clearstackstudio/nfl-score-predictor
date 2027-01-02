@@ -59,6 +59,13 @@ def grade_pick(p: dict, home_score: float, away_score: float) -> dict:
         # daily_picks.py; never recomputed here). Straight-up only:
         # did the model's favorite win the game?
         r["tier"] = tier_result(p, home_score, away_score)
+    # Straight-up result for EVERY game (2027-01-01): recorded only for
+    # picks published with an su_pick (boards from the SU go-live
+    # forward). Older picks keep their exact published shape -- the
+    # published SU record is never backfilled.
+    if p.get("su_pick"):
+        r["su"] = ("win" if (actual_margin > 0) == (p["su_pick"] == "home")
+                   else "loss")
     return r
 
 
@@ -105,6 +112,7 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
     ats_w = ats_l = ats_p = 0
     ou_w = ou_l = ou_p = 0
     tier_w = tier_l = 0
+    su_pick_w = su_pick_l = 0
     graded_days = []
     for day_key in sorted(days):
         day = days[day_key]
@@ -138,14 +146,27 @@ def season_aggregate(season: int, days: dict[str, dict]) -> dict:
                 tier_w += 1
             elif r.get("tier") == "loss":
                 tier_l += 1
+            # Published straight-up pick record: only picks graded with
+            # an su result (boards published with su_pick, from the
+            # 2027-01-01 go-live forward) count -- never backfilled.
+            if r.get("su") == "win":
+                su_pick_w += 1
+            elif r.get("su") == "loss":
+                su_pick_l += 1
     ats_dec = ats_w + ats_l
     ou_dec = ou_w + ou_l
     tier_dec = tier_w + tier_l
+    su_pick_dec = su_pick_w + su_pick_l
     return {
         "season": season,
         "days": graded_days,
         "games": games,
+        # All-games diagnostic: how often the model's favorite won,
+        # counted over every graded game. NOT a published-pick record --
+        # that is su_pick_* below, which starts at the SU go-live.
         "straight_up_pct": round(su / games, 4) if games else None,
+        "su_pick_w": su_pick_w, "su_pick_l": su_pick_l,
+        "su_pick_pct": round(su_pick_w / su_pick_dec, 4) if su_pick_dec else None,
         "our_rmse": round(math.sqrt(our_se / games), 2) if games else None,
         "line_rmse": round(math.sqrt(line_se / games), 2) if games else None,
         "ats_w": ats_w, "ats_l": ats_l, "ats_p": ats_p,

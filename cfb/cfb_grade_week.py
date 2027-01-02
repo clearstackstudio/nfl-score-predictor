@@ -35,6 +35,13 @@ def grade_pick(p: dict, home_score: int, away_score: int) -> dict:
         diff = actual_total - p["line_total"]
         r["ou"] = ("push" if abs(diff) < 0.01
                    else ("win" if (diff > 0) == (p["pick_total"] == "over") else "loss"))
+    # Straight-up result (2027-01-01): recorded only for picks published
+    # with an su_pick (boards from the SU go-live forward). Older picks
+    # keep their exact published shape -- no retroactive SU record.
+    if p.get("su_pick"):
+        r["su"] = ("push" if actual_margin == 0
+                   else ("win" if (actual_margin > 0) == (p["su_pick"] == "home")
+                         else "loss"))
     return r
 
 

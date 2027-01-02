@@ -386,6 +386,16 @@ def validate_picks(picks: list[dict], parlay: dict | None,
         else:
             assert abs(se) < 0.5 and p["cover_prob"] is None
             assert p.get("win_prob") is None
+        # Straight-up pick (2027-01-01): checked only when present --
+        # frozen cards published before the fields existed keep their
+        # exact published shape and must still validate.
+        if p.get("su_pick") is not None:
+            assert p["su_pick"] == ("home" if p["our_spread"] >= 0 else "away"), \
+                "su_pick disagrees with the sign of our_spread"
+            assert 0.5 <= p["su_prob"] < 1.0, "su_prob out of [0.5, 1)"
+            assert abs(p["su_prob"]
+                       - round(normal_cdf(abs(p["our_spread"]) / MARGIN_SD), 3)) < 0.0011, \
+                "su_prob disagrees with |our_spread| / MARGIN_SD"
         if p["pick_total"]:
             assert abs(te) >= 1.0, "total pick below 1pt threshold"
             assert (te > 0) == (p["pick_total"] == "over"), "total pick wrong side"
@@ -578,6 +588,15 @@ def main() -> None:
                 * round(our_margin, 1)
             win_prob = normal_cdf(picked_margin / MARGIN_SD)
 
+        # Straight-up pick (added 2027-01-01, Bryant-requested): the model
+        # favorite in EVERY game, spread pick or not -- the side our number
+        # favors outright, with Phi(|our_spread| / MARGIN_SD) as its win
+        # probability. Distinct from win_prob above, which is the ATS-picked
+        # team's win probability and stays null on no-play games. RAW, like
+        # win_prob: the recalibration curves map cover probabilities.
+        su_pick = "home" if our_margin >= 0 else "away"
+        su_prob = normal_cdf(abs(round(our_margin, 1)) / MARGIN_SD)
+
         pick = {
             "away": ABBR_TO_FULL.get(away, away),
             "home": ABBR_TO_FULL.get(home, home),
@@ -608,6 +627,8 @@ def main() -> None:
             },
             "cover_prob": round(cover_prob, 3) if pick_side else None,
             "win_prob": round(win_prob, 3) if pick_side else None,
+            "su_pick": su_pick,
+            "su_prob": round(su_prob, 3),
             "ou_prob": round(ou_prob, 3) if pick_total else None,
             "home_qb": qb_over_names.get(g["home_team"]) or g.get("home_qb_name"),
             "away_qb": qb_over_names.get(g["away_team"]) or g.get("away_qb_name"),

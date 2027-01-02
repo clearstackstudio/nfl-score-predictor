@@ -23,6 +23,7 @@ type Season = {
   our_rmse: number; line_rmse: number;
   ats_w: number; ats_l: number; ats_p: number; ats_pct: number | null;
   ou_w?: number; ou_l?: number; ou_p?: number; ou_pct?: number | null;
+  su_pick_w?: number; su_pick_l?: number; su_pick_pct?: number | null;
 };
 
 type GradedPick = {
@@ -34,9 +35,11 @@ type GradedPick = {
   pick_spread_label: string | null;
   pick_total_label: string | null;
   cover_prob: number | null; ou_prob: number | null;
+  su_pick?: "home" | "away" | null; su_prob?: number | null;
   result: {
     home_score: number; away_score: number;
     ats?: "win" | "loss" | "push"; ou?: "win" | "loss" | "push";
+    su?: "win" | "loss" | "push";
   } | null;
 };
 
@@ -119,7 +122,7 @@ export default function NbaTrackRecord() {
             {[
               { label: "Seasons backtested", value: "2008–2023" },
               { label: "Games", value: overall.games.toLocaleString() },
-              { label: "Straight-up", value: fmtPct(overall.straight_up_pct) },
+              { label: "Model favorite · all games", value: fmtPct(overall.straight_up_pct) },
               { label: "ATS (≥1.5pt edge)", value: `${fmtWlp(overall.ats)} · ${fmtPct(overall.ats_pct)}` },
             ].map((c) => (
               <div key={c.label} className="rounded-xl border border-white/10 bg-zinc-900/50 p-4 light:border-zinc-200 light:bg-white">
@@ -212,7 +215,7 @@ export default function NbaTrackRecord() {
                   <th className="px-4 py-3">Era</th>
                   <th className="px-4 py-3">ATS %</th>
                   <th className="px-4 py-3">O/U %</th>
-                  <th className="px-4 py-3">Straight-up</th>
+                  <th className="px-4 py-3">Favorite · all games</th>
                   <th className="px-4 py-3">Our RMSE</th>
                   <th className="px-4 py-3">Line RMSE</th>
                 </tr>
@@ -251,7 +254,8 @@ export default function NbaTrackRecord() {
                 <tr className="bg-zinc-900 text-left text-xs uppercase tracking-wider text-zinc-400 light:bg-zinc-100 light:text-zinc-600">
                   <th className="px-4 py-3">Season</th>
                   <th className="px-4 py-3">Games</th>
-                  <th className="px-4 py-3">Straight-up</th>
+                  <th className="px-4 py-3">Favorite · all games</th>
+                  <th className="px-4 py-3">SU picks (published)</th>
                   <th className="px-4 py-3">Our RMSE</th>
                   <th className="px-4 py-3">Line RMSE</th>
                   <th className="px-4 py-3">ATS record</th>
@@ -264,6 +268,11 @@ export default function NbaTrackRecord() {
                     <td className="px-4 py-3 font-semibold">{s.season}</td>
                     <td className="px-4 py-3 font-mono">{s.games}</td>
                     <td className="px-4 py-3 font-mono">{fmtPct(s.straight_up_pct)}</td>
+                    <td className="px-4 py-3 font-mono">
+                      {s.su_pick_w != null && s.su_pick_l != null && s.su_pick_w + s.su_pick_l > 0
+                        ? `${s.su_pick_w}-${s.su_pick_l} · ${fmtPct(s.su_pick_pct ?? null)}`
+                        : "—"}
+                    </td>
                     <td className="px-4 py-3 font-mono text-zinc-400 light:text-zinc-600">{s.our_rmse.toFixed(2)}</td>
                     <td className="px-4 py-3 font-mono text-zinc-400 light:text-zinc-600">{s.line_rmse.toFixed(2)}</td>
                     <td className="px-4 py-3 font-mono">{s.ats_w}-{s.ats_l}-{s.ats_p}</td>
@@ -275,6 +284,15 @@ export default function NbaTrackRecord() {
               </tbody>
             </table>
           </div>
+          <p className="mt-2 max-w-2xl text-xs leading-relaxed text-zinc-500">
+            Two different straight-up numbers, kept separate on purpose: “Favorite ·
+            all games” is a forecasting diagnostic — how often the model&rsquo;s favorite
+            won, counted over every graded game, backtest included. “SU picks
+            (published)” is the record of the straight-up pick printed on every game
+            card, counted only from the first board published with it (January 2027)
+            and never backfilled; earlier seasons show “—” because those picks were
+            never published.
+          </p>
         </>
       ) : (
         <div className="mt-4 rounded-2xl border border-red-500/25 bg-red-500/[0.06] p-6 text-center light:bg-red-50">
@@ -304,10 +322,12 @@ function LiveSeason({ log }: { log: SeasonLog }) {
   if (days.length === 0) return null;
 
   let aw = 0, al = 0, ap = 0;
+  let sw = 0, sl = 0;
   let pw = 0, pl = 0, pp = 0;
   for (const [, w] of days) {
     for (const p of w.picks) {
       if (p.result?.ats === "win") aw++; else if (p.result?.ats === "loss") al++; else if (p.result?.ats === "push") ap++;
+      if (p.result?.su === "win") sw++; else if (p.result?.su === "loss") sl++;
     }
     if (w.parlay?.result === "win") pw++;
     else if (w.parlay?.result === "loss") pl++;
@@ -325,11 +345,26 @@ function LiveSeason({ log }: { log: SeasonLog }) {
       <p className="mt-1 text-sm text-zinc-400 light:text-zinc-600">
         This season&rsquo;s picks, graded as games go final. Nothing hidden, nothing rewritten.
       </p>
-      <div className="mt-4 grid grid-cols-2 gap-4">
+      <div className="mt-4 grid grid-cols-2 gap-4 sm:grid-cols-3">
         <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4 light:border-zinc-200 light:bg-white">
           <div className="text-2xl font-extrabold">{aw}-{al}-{ap}</div>
           <div className="mt-0.5 text-sm font-semibold text-zinc-400 light:text-zinc-600">{fmtPct(winPct(aw, al))}</div>
           <div className="mt-1 text-xs text-zinc-500">Against the spread</div>
+        </div>
+        <div className="rounded-xl border border-zinc-800 bg-zinc-900/50 p-4 light:border-zinc-200 light:bg-white">
+          {sw + sl > 0 ? (
+            <>
+              <div className="text-2xl font-extrabold">{sw}-{sl}</div>
+              <div className="mt-0.5 text-sm font-semibold text-zinc-400 light:text-zinc-600">{fmtPct(winPct(sw, sl))}</div>
+              <div className="mt-1 text-xs text-zinc-500">Straight-up picks · published from Jan 2027</div>
+            </>
+          ) : (
+            <>
+              <div className="text-2xl font-extrabold">—</div>
+              <div className="mt-0.5 text-sm font-semibold text-zinc-400 light:text-zinc-600">Starts with the next board</div>
+              <div className="mt-1 text-xs text-zinc-500">Straight-up picks · published from Jan 2027, never backfilled</div>
+            </>
+          )}
         </div>
         <div className="rounded-xl border border-red-500/25 bg-red-500/[0.06] p-4 light:bg-red-50">
           <div className="text-2xl font-extrabold">{pw}-{pl}-{pp}</div>
@@ -368,6 +403,8 @@ function LiveSeason({ log }: { log: SeasonLog }) {
                   <th className="px-4 py-3">Score</th>
                   <th className="px-4 py-3">Spread pick</th>
                   <th className="px-4 py-3">ATS</th>
+                  <th className="px-4 py-3">SU pick</th>
+                  <th className="px-4 py-3">SU</th>
                 </tr>
               </thead>
               <tbody>
@@ -387,6 +424,12 @@ function LiveSeason({ log }: { log: SeasonLog }) {
                       {p.pick_spread ? `${p.pick_spread_label ?? p.pick_spread} (${fmtPct(p.cover_prob)})` : "No play"}
                     </td>
                     <td className="px-4 py-3">{resultBadge(p.result?.ats)}</td>
+                    <td className="px-4 py-3 text-zinc-400 light:text-zinc-600">
+                      {p.su_pick
+                        ? `${p.su_pick === "home" ? p.home : p.away} (${fmtPct(p.su_prob ?? null)})`
+                        : "—"}
+                    </td>
+                    <td className="px-4 py-3">{resultBadge(p.result?.su)}</td>
                   </tr>
                 ))}
               </tbody>

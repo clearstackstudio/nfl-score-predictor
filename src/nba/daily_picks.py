@@ -487,6 +487,13 @@ def validate_picks(picks: list[dict]) -> None:
             assert 0.5 <= p["ou_prob"] <= 1.0, p
         else:
             assert p["ou_prob"] is None, p
+        # Straight-up pick (2027-01-01): checked only when present --
+        # boards published before the fields existed must still validate.
+        if p.get("su_pick") is not None:
+            assert p["su_pick"] == ("home" if p["our_spread"] >= 0 else "away"), p
+            assert 0.5 <= p["su_prob"] < 1.0, p
+            assert abs(p["su_prob"]
+                       - round(normal_cdf(abs(p["our_spread"]) / MARGIN_SD), 3)) < 0.0011, p
 
 
 def main() -> None:
@@ -665,6 +672,15 @@ def main() -> None:
         ou_prob = recalibrate(normal_cdf(abs(total_edge) / TOTAL_SD),
                               "nba", "totals")
 
+        # Straight-up pick (added 2027-01-01, Bryant-requested): the model
+        # favorite in EVERY game, spread pick or not -- the side our number
+        # favors outright, with Phi(|our_spread| / MARGIN_SD) as its win
+        # probability. RAW, like the other sports' SU fields: the
+        # recalibration curves map cover probabilities, a different
+        # question.
+        su_pick = "home" if our_margin >= 0 else "away"
+        su_prob = normal_cdf(abs(round(our_margin, 1)) / MARGIN_SD)
+
         ct = datetime.datetime.fromisoformat(g["commence_time"]).astimezone(PT)
         picks.append({
             "away": away, "home": home,
@@ -692,6 +708,8 @@ def main() -> None:
             },
             "cover_prob": round(cover_prob, 3) if pick_side else None,
             "ou_prob": round(ou_prob, 3) if pick_total else None,
+            "su_pick": su_pick,
+            "su_prob": round(su_prob, 3),
         })
 
     parlay = build_parlay(picks)
